@@ -16,6 +16,7 @@ from time import perf_counter, clock_gettime
 import torch
 import copy
 import gc
+import math
 import numpy as np
 import sympy as sp
 from scipy import stats
@@ -1006,6 +1007,29 @@ class SingleScenApp:
         state["best_loss"] = ckpt["best_loss"]
         if "v1_best_loss" in ckpt:
             state[ScenAppStateKeys.v1_best_loss] = ckpt["v1_best_loss"]
+        # Optional: reset V3 for frozen-target training (FOSSIL_RESET_V3=1). The frozen
+        # u1/V1, the trajectory data and the compression set are untouched; only V3's
+        # weights, optimizer moments and its best-loss baseline are re-initialised so
+        # it learns a certificate from scratch against the stationary controller.
+        if getattr(self.config, "RESET_V3", False):
+            # The learner registers its weights as bare Parameters ("W1","b1",...), so
+            # nn.Linear.reset_parameters is not reachable; re-init manually with the
+            # same scheme nn.Linear uses (kaiming_uniform a=sqrt(5) weights, uniform
+            # bias bounded by 1/sqrt(fan_in)).
+            fan_in = None
+            for name, p in self.learner[2].named_parameters():
+                with torch.no_grad():
+                    if name.startswith("W"):
+                        torch.nn.init.kaiming_uniform_(p, a=math.sqrt(5))
+                        fan_in = p.shape[1]
+                    else:
+                        bound = 1.0 / math.sqrt(fan_in) if fan_in else 0.0
+                        torch.nn.init.uniform_(p, -bound, bound)
+            self.optimizer[2].state.clear()
+            best_nets = (best_nets[0], best_nets[1], copy.deepcopy(self.learner[2]))
+            state["best_net"] = best_nets
+            state["best_loss"] = np.inf
+            scenapp_log.info("V3 reset for frozen-target training (fresh weights + optimizer state)")
         # Trajectory dataset: restore self.S / self.S_traj / self.init_S, then re-derive
         # the state dict's S/Sdot/S_inds/times/f/g views exactly as solve() does at entry.
         self.S = ckpt["S"]

@@ -28,12 +28,15 @@ def _checkpoint_opts():
     FOSSIL_CHECKPOINT_NAME base name for the checkpoint file
     FOSSIL_CHECKPOINT_EVERY outer iterations between periodic checkpoints
     FOSSIL_RESUME          path to a checkpoint to resume from
+    FOSSIL_RESET_V3        "1" re-initialises V3 on resume (fresh weights/optimizer) for
+                           fixed-controller training; V1/u1/data/compression set preserved
     """
     return {
         "CHECKPOINT_DIR": os.environ.get("FOSSIL_CHECKPOINT_DIR"),
         "CHECKPOINT_NAME": os.environ.get("FOSSIL_CHECKPOINT_NAME"),
         "CHECKPOINT_EVERY": int(os.environ["FOSSIL_CHECKPOINT_EVERY"]) if os.environ.get("FOSSIL_CHECKPOINT_EVERY") else 50,
         "RESUME_PATH": os.environ.get("FOSSIL_RESUME"),
+        "RESET_V3": os.environ.get("FOSSIL_RESET_V3") == "1",
     }
 
 def solve(systems, sets, n_data, activations, hidden_neurons, data):

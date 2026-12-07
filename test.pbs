@@ -14,4 +14,5 @@ conda activate neural
 export FOSSIL_CHECKPOINT_DIR=checkpoints
 export FOSSIL_CHECKPOINT_NAME=invpend10
 export FOSSIL_CHECKPOINT_EVERY=50
+export FOSSIL_RESUME=checkpoints/invpend10_latest.pt
 python3 -m experiments.inv_pendulum

@@ -1,0 +1,5 @@
+Learner times: total=220794.21100984607s,min=3407.303011261858s,max=6530.720427229069s,avg=4088.78168536752s, N=54
+Direct Property scenario approach risk: 0.10875
+Certificate violation rate: 1.000
+Property violation rate: 0.000
+Direct property guarantee time: 3.41272s

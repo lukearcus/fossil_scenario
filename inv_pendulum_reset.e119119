@@ -1,0 +1,2099 @@
+2026-12-07 08:51:53,619 - fossil.scenapp - INFO - Resumed from checkpoints/invpend10_latest.pt (iter 116, best_loss=0.0507435836, elapsed=220806.7s)
+2026-12-07 08:51:53,633 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 08:51:53,633 - fossil.scenapp - INFO - Controller update off (supp-acc=100.0%, V3=0.050744)
+2026-12-07 08:51:53,633 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 08:51:54,437 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 08:52:06,290 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 08:52:06,291 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 08:52:06,291 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 08:52:06,291 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 08:52:06,695 - fossil.certificate - DEBUG - v3 train: 0.052640 at step 0 (best=0.052640)
+2026-12-07 08:55:04,599 - fossil.certificate - DEBUG - v3 train: 0.051502 at step 500 (best=0.051028)
+2026-12-07 08:57:56,915 - fossil.certificate - DEBUG - v3 train: 0.051602 at step 1000 (best=0.050906)
+2026-12-07 09:01:09,542 - fossil.certificate - DEBUG - v3 train: 0.051504 at step 1500 (best=0.050877)
+2026-12-07 09:04:16,202 - fossil.certificate - DEBUG - v3 train: 0.052057 at step 2000 (best=0.050877)
+2026-12-07 09:07:49,163 - fossil.certificate - DEBUG - v3 train: 0.052360 at step 2500 (best=0.050877)
+2026-12-07 09:10:54,701 - fossil.certificate - DEBUG - v3 train: 0.051070 at step 3000 (best=0.050846)
+2026-12-07 09:13:48,875 - fossil.certificate - DEBUG - v3 train: 0.051467 at step 3500 (best=0.050846)
+2026-12-07 09:17:05,820 - fossil.certificate - DEBUG - v3 train: 0.051052 at step 4000 (best=0.050842)
+2026-12-07 09:19:47,074 - fossil.certificate - DEBUG - v3 train: 0.051623 at step 4500 (best=0.050842)
+2026-12-07 09:22:39,915 - fossil.certificate - DEBUG - v3 train: 0.051594 at step 5000 (best=0.050826)
+2026-12-07 09:25:26,329 - fossil.certificate - DEBUG - v3 train: 0.052139 at step 5500 (best=0.050826)
+2026-12-07 09:28:18,141 - fossil.certificate - DEBUG - v3 train: 0.090002 at step 6000 (best=0.050809)
+2026-12-07 09:31:05,787 - fossil.certificate - DEBUG - v3 train: 0.051374 at step 6500 (best=0.050809)
+2026-12-07 09:33:54,364 - fossil.certificate - DEBUG - v3 train: 0.051984 at step 7000 (best=0.050755)
+2026-12-07 09:36:43,544 - fossil.certificate - DEBUG - v3 train: 0.051431 at step 7500 (best=0.050755)
+2026-12-07 09:39:44,475 - fossil.certificate - DEBUG - v3 train: 0.075685 at step 8000 (best=0.050755)
+2026-12-07 09:42:49,418 - fossil.certificate - DEBUG - v3 train: 0.051316 at step 8500 (best=0.050755)
+2026-12-07 09:45:42,999 - fossil.certificate - DEBUG - v3 train: 0.051507 at step 9000 (best=0.050755)
+2026-12-07 09:48:31,148 - fossil.certificate - DEBUG - v3 train: 0.051271 at step 9500 (best=0.050755)
+2026-12-07 09:51:49,062 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 09:51:49,574 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 09:51:49,575 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 09:51:49,575 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 09:51:49,587 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 09:51:49,588 - fossil.scenapp - INFO - V3 best loss: 0.0507552698
+2026-12-07 09:51:49,588 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 09:51:49,588 - fossil.scenapp - DEBUG - Param delta (rel): 6.170866e+00 / 6.609943e-02
+2026-12-07 09:51:49,599 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 09:51:49,599 - fossil.scenapp - INFO - Iteration: 117
+2026-12-07 09:51:49,599 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 09:51:49,793 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 09:51:49,794 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 09:51:50,362 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 09:52:03,444 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 09:52:03,444 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 09:52:03,444 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 09:52:03,444 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 09:52:03,882 - fossil.certificate - DEBUG - v3 train: 0.051219 at step 0 (best=0.051219)
+2026-12-07 09:55:10,531 - fossil.certificate - DEBUG - v3 train: 0.051093 at step 500 (best=0.050843)
+2026-12-07 09:57:59,694 - fossil.certificate - DEBUG - v3 train: 0.051259 at step 1000 (best=0.050843)
+2026-12-07 10:00:37,832 - fossil.certificate - DEBUG - v3 train: 0.051036 at step 1500 (best=0.050843)
+2026-12-07 10:03:26,036 - fossil.certificate - DEBUG - v3 train: 0.051076 at step 2000 (best=0.050781)
+2026-12-07 10:06:34,096 - fossil.certificate - DEBUG - v3 train: 0.051456 at step 2500 (best=0.050771)
+2026-12-07 10:09:33,468 - fossil.certificate - DEBUG - v3 train: 0.051602 at step 3000 (best=0.050771)
+2026-12-07 10:12:27,513 - fossil.certificate - DEBUG - v3 train: 0.051380 at step 3500 (best=0.050771)
+2026-12-07 10:15:20,894 - fossil.certificate - DEBUG - v3 train: 0.055691 at step 4000 (best=0.050771)
+2026-12-07 10:18:05,577 - fossil.certificate - DEBUG - v3 train: 0.050986 at step 4500 (best=0.050768)
+2026-12-07 10:20:53,767 - fossil.certificate - DEBUG - v3 train: 0.051522 at step 5000 (best=0.050768)
+2026-12-07 10:24:08,319 - fossil.certificate - DEBUG - v3 train: 0.051149 at step 5500 (best=0.050768)
+2026-12-07 10:27:10,529 - fossil.certificate - DEBUG - v3 train: 0.057645 at step 6000 (best=0.050768)
+2026-12-07 10:30:02,948 - fossil.certificate - DEBUG - v3 train: 0.051082 at step 6500 (best=0.050768)
+2026-12-07 10:33:21,433 - fossil.certificate - DEBUG - v3 train: 0.051160 at step 7000 (best=0.050768)
+2026-12-07 10:36:14,147 - fossil.certificate - DEBUG - v3 train: 0.051533 at step 7500 (best=0.050768)
+2026-12-07 10:39:05,079 - fossil.certificate - DEBUG - v3 train: 0.053456 at step 8000 (best=0.050768)
+2026-12-07 10:42:00,868 - fossil.certificate - DEBUG - v3 train: 0.051294 at step 8500 (best=0.050753)
+2026-12-07 10:44:40,644 - fossil.certificate - DEBUG - v3 train: 0.051445 at step 9000 (best=0.050753)
+2026-12-07 10:47:23,230 - fossil.certificate - DEBUG - v3 train: 0.051351 at step 9500 (best=0.050753)
+2026-12-07 10:50:51,137 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 10:50:51,603 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 10:50:51,603 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 10:50:51,603 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 10:50:51,620 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 10:50:51,621 - fossil.scenapp - INFO - V3 best loss: 0.0507031009
+2026-12-07 10:50:51,621 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 10:50:51,621 - fossil.scenapp - DEBUG - Param delta (rel): 8.545092e+00 / 6.701883e-02
+2026-12-07 10:50:51,633 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 10:50:51,634 - fossil.scenapp - INFO - Iteration: 118
+2026-12-07 10:50:51,634 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 10:50:51,843 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 10:50:51,845 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 10:50:52,504 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 10:51:10,046 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 10:51:10,046 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 10:51:10,047 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 10:51:10,047 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 10:51:10,506 - fossil.certificate - DEBUG - v3 train: 0.050931 at step 0 (best=0.050931)
+2026-12-07 10:53:56,175 - fossil.certificate - DEBUG - v3 train: 0.051198 at step 500 (best=0.050750)
+2026-12-07 10:56:37,387 - fossil.certificate - DEBUG - v3 train: 0.051618 at step 1000 (best=0.050750)
+2026-12-07 10:59:26,457 - fossil.certificate - DEBUG - v3 train: 0.051855 at step 1500 (best=0.050750)
+2026-12-07 11:02:21,097 - fossil.certificate - DEBUG - v3 train: 0.051447 at step 2000 (best=0.050750)
+2026-12-07 11:05:12,120 - fossil.certificate - DEBUG - v3 train: 0.051678 at step 2500 (best=0.050750)
+2026-12-07 11:07:49,817 - fossil.certificate - DEBUG - v3 train: 0.051637 at step 3000 (best=0.050750)
+2026-12-07 11:10:28,795 - fossil.certificate - DEBUG - v3 train: 0.052072 at step 3500 (best=0.050750)
+2026-12-07 11:13:10,667 - fossil.certificate - DEBUG - v3 train: 0.051956 at step 4000 (best=0.050750)
+2026-12-07 11:15:51,534 - fossil.certificate - DEBUG - v3 train: 0.051618 at step 4500 (best=0.050750)
+2026-12-07 11:18:31,623 - fossil.certificate - DEBUG - v3 train: 0.051196 at step 5000 (best=0.050750)
+2026-12-07 11:21:13,758 - fossil.certificate - DEBUG - v3 train: 0.054888 at step 5500 (best=0.050750)
+2026-12-07 11:24:00,602 - fossil.certificate - DEBUG - v3 train: 0.051580 at step 6000 (best=0.050750)
+2026-12-07 11:27:05,716 - fossil.certificate - DEBUG - v3 train: 0.051284 at step 6500 (best=0.050750)
+2026-12-07 11:30:08,367 - fossil.certificate - DEBUG - v3 train: 0.051427 at step 7000 (best=0.050750)
+2026-12-07 11:33:04,830 - fossil.certificate - DEBUG - v3 train: 0.050915 at step 7500 (best=0.050750)
+2026-12-07 11:36:17,624 - fossil.certificate - DEBUG - v3 train: 0.051158 at step 8000 (best=0.050750)
+2026-12-07 11:39:21,463 - fossil.certificate - DEBUG - v3 train: 0.051092 at step 8500 (best=0.050750)
+2026-12-07 11:42:19,571 - fossil.certificate - DEBUG - v3 train: 0.051461 at step 9000 (best=0.050750)
+2026-12-07 11:45:20,730 - fossil.certificate - DEBUG - v3 train: 0.051530 at step 9500 (best=0.050750)
+2026-12-07 11:48:23,928 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 11:48:24,461 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 11:48:24,461 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 11:48:24,461 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 11:48:24,474 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 11:48:24,474 - fossil.scenapp - INFO - V3 best loss: 0.0507503748
+2026-12-07 11:48:24,474 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 11:48:24,475 - fossil.scenapp - DEBUG - Param delta (rel): 4.575839e-01 / 6.635098e-02
+2026-12-07 11:48:24,485 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 11:48:24,485 - fossil.scenapp - INFO - Iteration: 119
+2026-12-07 11:48:24,485 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 11:48:24,643 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 11:48:24,644 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 11:48:25,192 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 11:48:35,536 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 11:48:35,536 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 11:48:35,536 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 11:48:35,536 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 11:48:35,880 - fossil.certificate - DEBUG - v3 train: 0.051170 at step 0 (best=0.051170)
+2026-12-07 11:51:29,053 - fossil.certificate - DEBUG - v3 train: 0.051281 at step 500 (best=0.050754)
+2026-12-07 11:54:15,661 - fossil.certificate - DEBUG - v3 train: 0.052467 at step 1000 (best=0.050754)
+2026-12-07 11:57:17,623 - fossil.certificate - DEBUG - v3 train: 0.050904 at step 1500 (best=0.050754)
+2026-12-07 12:00:12,088 - fossil.certificate - DEBUG - v3 train: 0.051846 at step 2000 (best=0.050754)
+2026-12-07 12:03:02,335 - fossil.certificate - DEBUG - v3 train: 0.050804 at step 2500 (best=0.050705)
+2026-12-07 12:05:34,949 - fossil.certificate - DEBUG - v3 train: 0.051268 at step 3000 (best=0.050705)
+2026-12-07 12:08:56,031 - fossil.certificate - DEBUG - v3 train: 0.052736 at step 3500 (best=0.050705)
+2026-12-07 12:12:09,395 - fossil.certificate - DEBUG - v3 train: 0.051043 at step 4000 (best=0.050705)
+2026-12-07 12:15:05,004 - fossil.certificate - DEBUG - v3 train: 0.051301 at step 4500 (best=0.050705)
+2026-12-07 12:17:59,145 - fossil.certificate - DEBUG - v3 train: 0.052092 at step 5000 (best=0.050705)
+2026-12-07 12:21:28,370 - fossil.certificate - DEBUG - v3 train: 0.052240 at step 5500 (best=0.050705)
+2026-12-07 12:25:02,063 - fossil.certificate - DEBUG - v3 train: 0.051582 at step 6000 (best=0.050705)
+2026-12-07 12:28:20,927 - fossil.certificate - DEBUG - v3 train: 0.051386 at step 6500 (best=0.050705)
+2026-12-07 12:31:18,136 - fossil.certificate - DEBUG - v3 train: 0.051101 at step 7000 (best=0.050705)
+2026-12-07 12:34:08,869 - fossil.certificate - DEBUG - v3 train: 0.051646 at step 7500 (best=0.050705)
+2026-12-07 12:36:57,045 - fossil.certificate - DEBUG - v3 train: 0.052178 at step 8000 (best=0.050705)
+2026-12-07 12:39:45,916 - fossil.certificate - DEBUG - v3 train: 0.051663 at step 8500 (best=0.050705)
+2026-12-07 12:42:27,322 - fossil.certificate - DEBUG - v3 train: 0.055403 at step 9000 (best=0.050705)
+2026-12-07 12:44:58,985 - fossil.certificate - DEBUG - v3 train: 0.051019 at step 9500 (best=0.050705)
+2026-12-07 12:47:49,613 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 12:47:50,147 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 12:47:50,148 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 12:47:50,148 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 12:47:50,163 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 12:47:50,164 - fossil.scenapp - INFO - V3 best loss: 0.0507000498
+2026-12-07 12:47:50,164 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 12:47:50,164 - fossil.scenapp - DEBUG - Param delta (rel): 1.321269e+01 / 6.601064e-02
+2026-12-07 12:47:50,175 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 12:47:50,175 - fossil.scenapp - INFO - Iteration: 120
+2026-12-07 12:47:50,175 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 12:47:50,440 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 12:47:50,442 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 12:47:51,148 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 12:48:03,679 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 12:48:03,679 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 12:48:03,679 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 12:48:03,679 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 12:48:04,119 - fossil.certificate - DEBUG - v3 train: 0.051617 at step 0 (best=0.051617)
+2026-12-07 12:51:32,991 - fossil.certificate - DEBUG - v3 train: 0.051361 at step 500 (best=0.050760)
+2026-12-07 12:54:31,053 - fossil.certificate - DEBUG - v3 train: 0.052341 at step 1000 (best=0.050760)
+2026-12-07 12:57:11,801 - fossil.certificate - DEBUG - v3 train: 0.051933 at step 1500 (best=0.050760)
+2026-12-07 13:00:14,141 - fossil.certificate - DEBUG - v3 train: 0.136579 at step 2000 (best=0.050760)
+2026-12-07 13:02:58,999 - fossil.certificate - DEBUG - v3 train: 0.051653 at step 2500 (best=0.050760)
+2026-12-07 13:05:53,931 - fossil.certificate - DEBUG - v3 train: 0.050828 at step 3000 (best=0.050760)
+2026-12-07 13:08:45,365 - fossil.certificate - DEBUG - v3 train: 0.051406 at step 3500 (best=0.050760)
+2026-12-07 13:11:24,469 - fossil.certificate - DEBUG - v3 train: 0.053422 at step 4000 (best=0.050760)
+2026-12-07 13:14:06,744 - fossil.certificate - DEBUG - v3 train: 0.051060 at step 4500 (best=0.050760)
+2026-12-07 13:16:52,881 - fossil.certificate - DEBUG - v3 train: 0.051002 at step 5000 (best=0.050760)
+2026-12-07 13:19:40,280 - fossil.certificate - DEBUG - v3 train: 0.051244 at step 5500 (best=0.050760)
+2026-12-07 13:22:16,392 - fossil.certificate - DEBUG - v3 train: 0.051375 at step 6000 (best=0.050760)
+2026-12-07 13:25:10,774 - fossil.certificate - DEBUG - v3 train: 0.050899 at step 6500 (best=0.050760)
+2026-12-07 13:27:56,412 - fossil.certificate - DEBUG - v3 train: 0.051442 at step 7000 (best=0.050760)
+2026-12-07 13:31:56,176 - fossil.certificate - DEBUG - v3 train: 0.051277 at step 7500 (best=0.050760)
+2026-12-07 13:34:44,477 - fossil.certificate - DEBUG - v3 train: 0.051020 at step 8000 (best=0.050760)
+2026-12-07 13:38:09,798 - fossil.certificate - DEBUG - v3 train: 0.052046 at step 8500 (best=0.050760)
+2026-12-07 13:41:13,295 - fossil.certificate - DEBUG - v3 train: 0.050949 at step 9000 (best=0.050760)
+2026-12-07 13:44:09,344 - fossil.certificate - DEBUG - v3 train: 0.051281 at step 9500 (best=0.050760)
+2026-12-07 13:47:15,045 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 13:47:15,453 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 13:47:15,453 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 13:47:15,453 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 13:47:15,465 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 13:47:15,465 - fossil.scenapp - INFO - V3 best loss: 0.0507603064
+2026-12-07 13:47:15,465 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 13:47:15,465 - fossil.scenapp - DEBUG - Param delta (rel): 3.549891e-01 / 6.609530e-02
+2026-12-07 13:47:15,475 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 13:47:15,475 - fossil.scenapp - INFO - Iteration: 121
+2026-12-07 13:47:15,475 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 13:47:15,574 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 13:47:15,575 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 13:47:16,096 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 13:47:31,570 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 13:47:31,570 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 13:47:31,570 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 13:47:31,571 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 13:47:32,014 - fossil.certificate - DEBUG - v3 train: 0.051025 at step 0 (best=0.051025)
+2026-12-07 13:50:21,127 - fossil.certificate - DEBUG - v3 train: 0.051467 at step 500 (best=0.050799)
+2026-12-07 13:52:55,147 - fossil.certificate - DEBUG - v3 train: 0.051202 at step 1000 (best=0.050799)
+2026-12-07 13:56:00,784 - fossil.certificate - DEBUG - v3 train: 0.052287 at step 1500 (best=0.050799)
+2026-12-07 13:58:54,405 - fossil.certificate - DEBUG - v3 train: 0.051314 at step 2000 (best=0.050799)
+2026-12-07 14:02:30,973 - fossil.certificate - DEBUG - v3 train: 0.051139 at step 2500 (best=0.050799)
+2026-12-07 14:05:10,182 - fossil.certificate - DEBUG - v3 train: 0.053290 at step 3000 (best=0.050799)
+2026-12-07 14:07:53,513 - fossil.certificate - DEBUG - v3 train: 0.060933 at step 3500 (best=0.050799)
+2026-12-07 14:10:29,718 - fossil.certificate - DEBUG - v3 train: 0.051247 at step 4000 (best=0.050797)
+2026-12-07 14:13:21,922 - fossil.certificate - DEBUG - v3 train: 0.051491 at step 4500 (best=0.050797)
+2026-12-07 14:16:18,413 - fossil.certificate - DEBUG - v3 train: 0.050958 at step 5000 (best=0.050797)
+2026-12-07 14:19:12,656 - fossil.certificate - DEBUG - v3 train: 0.051134 at step 5500 (best=0.050797)
+2026-12-07 14:22:46,597 - fossil.certificate - DEBUG - v3 train: 0.051043 at step 6000 (best=0.050797)
+2026-12-07 14:25:41,171 - fossil.certificate - DEBUG - v3 train: 0.050930 at step 6500 (best=0.050797)
+2026-12-07 14:28:34,557 - fossil.certificate - DEBUG - v3 train: 0.051479 at step 7000 (best=0.050797)
+2026-12-07 14:31:22,193 - fossil.certificate - DEBUG - v3 train: 0.051744 at step 7500 (best=0.050797)
+2026-12-07 14:34:12,332 - fossil.certificate - DEBUG - v3 train: 0.051278 at step 8000 (best=0.050797)
+2026-12-07 14:37:38,669 - fossil.certificate - DEBUG - v3 train: 0.051791 at step 8500 (best=0.050797)
+2026-12-07 14:40:34,210 - fossil.certificate - DEBUG - v3 train: 0.051407 at step 9000 (best=0.050797)
+2026-12-07 14:43:24,264 - fossil.certificate - DEBUG - v3 train: 0.052171 at step 9500 (best=0.050797)
+2026-12-07 14:46:28,406 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 14:46:28,877 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 14:46:28,877 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 14:46:28,877 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 14:46:28,889 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 14:46:28,889 - fossil.scenapp - INFO - V3 best loss: 0.0507974811
+2026-12-07 14:46:28,889 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 14:46:28,889 - fossil.scenapp - DEBUG - Param delta (rel): 7.826434e+00 / 6.585827e-02
+2026-12-07 14:46:28,899 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 14:46:28,899 - fossil.scenapp - INFO - Iteration: 122
+2026-12-07 14:46:28,899 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 14:46:29,017 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 14:46:29,018 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 14:46:29,542 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 14:46:38,396 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 14:46:38,396 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 14:46:38,396 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 14:46:38,396 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 14:46:38,727 - fossil.certificate - DEBUG - v3 train: 0.059764 at step 0 (best=0.059764)
+2026-12-07 14:49:29,450 - fossil.certificate - DEBUG - v3 train: 0.050855 at step 500 (best=0.050855)
+2026-12-07 14:52:15,462 - fossil.certificate - DEBUG - v3 train: 0.051629 at step 1000 (best=0.050794)
+2026-12-07 14:55:19,674 - fossil.certificate - DEBUG - v3 train: 0.051193 at step 1500 (best=0.050790)
+2026-12-07 14:58:13,673 - fossil.certificate - DEBUG - v3 train: 0.050884 at step 2000 (best=0.050790)
+2026-12-07 15:00:59,605 - fossil.certificate - DEBUG - v3 train: 0.051722 at step 2500 (best=0.050790)
+2026-12-07 15:04:09,512 - fossil.certificate - DEBUG - v3 train: 0.051590 at step 3000 (best=0.050790)
+2026-12-07 15:06:56,080 - fossil.certificate - DEBUG - v3 train: 0.051660 at step 3500 (best=0.050781)
+2026-12-07 15:09:49,556 - fossil.certificate - DEBUG - v3 train: 0.051476 at step 4000 (best=0.050781)
+2026-12-07 15:12:28,491 - fossil.certificate - DEBUG - v3 train: 0.051234 at step 4500 (best=0.050781)
+2026-12-07 15:15:03,161 - fossil.certificate - DEBUG - v3 train: 0.051198 at step 5000 (best=0.050781)
+2026-12-07 15:18:08,472 - fossil.certificate - DEBUG - v3 train: 0.051077 at step 5500 (best=0.050777)
+2026-12-07 15:20:59,407 - fossil.certificate - DEBUG - v3 train: 0.051450 at step 6000 (best=0.050777)
+2026-12-07 15:23:56,491 - fossil.certificate - DEBUG - v3 train: 0.051774 at step 6500 (best=0.050777)
+2026-12-07 15:26:53,144 - fossil.certificate - DEBUG - v3 train: 0.051465 at step 7000 (best=0.050777)
+2026-12-07 15:29:43,652 - fossil.certificate - DEBUG - v3 train: 0.051269 at step 7500 (best=0.050777)
+2026-12-07 15:32:25,694 - fossil.certificate - DEBUG - v3 train: 0.050912 at step 8000 (best=0.050777)
+2026-12-07 15:35:03,276 - fossil.certificate - DEBUG - v3 train: 0.052314 at step 8500 (best=0.050777)
+2026-12-07 15:37:49,872 - fossil.certificate - DEBUG - v3 train: 0.051170 at step 9000 (best=0.050777)
+2026-12-07 15:40:48,805 - fossil.certificate - DEBUG - v3 train: 0.050925 at step 9500 (best=0.050777)
+2026-12-07 15:44:01,654 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 15:44:02,042 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 15:44:02,042 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 15:44:02,042 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 15:44:02,056 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 15:44:02,057 - fossil.scenapp - INFO - V3 best loss: 0.0507769324
+2026-12-07 15:44:02,057 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 15:44:02,057 - fossil.scenapp - DEBUG - Param delta (rel): 9.313859e+00 / 6.692598e-02
+2026-12-07 15:44:02,068 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 15:44:02,068 - fossil.scenapp - INFO - Iteration: 123
+2026-12-07 15:44:02,068 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 15:44:02,208 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 15:44:02,209 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 15:44:02,741 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 15:44:10,325 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 15:44:10,325 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 15:44:10,325 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 15:44:10,325 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 15:44:10,692 - fossil.certificate - DEBUG - v3 train: 0.055187 at step 0 (best=0.055187)
+2026-12-07 15:46:46,293 - fossil.certificate - DEBUG - v3 train: 0.051072 at step 500 (best=0.050882)
+2026-12-07 15:49:36,761 - fossil.certificate - DEBUG - v3 train: 0.050931 at step 1000 (best=0.050822)
+2026-12-07 15:52:24,806 - fossil.certificate - DEBUG - v3 train: 0.051186 at step 1500 (best=0.050822)
+2026-12-07 15:55:11,389 - fossil.certificate - DEBUG - v3 train: 0.050968 at step 2000 (best=0.050822)
+2026-12-07 15:57:54,493 - fossil.certificate - DEBUG - v3 train: 0.066838 at step 2500 (best=0.050806)
+2026-12-07 16:00:51,658 - fossil.certificate - DEBUG - v3 train: 0.051494 at step 3000 (best=0.050806)
+2026-12-07 16:03:30,164 - fossil.certificate - DEBUG - v3 train: 0.051735 at step 3500 (best=0.050806)
+2026-12-07 16:06:09,827 - fossil.certificate - DEBUG - v3 train: 0.050954 at step 4000 (best=0.050780)
+2026-12-07 16:08:52,485 - fossil.certificate - DEBUG - v3 train: 0.051021 at step 4500 (best=0.050777)
+2026-12-07 16:11:36,326 - fossil.certificate - DEBUG - v3 train: 0.051001 at step 5000 (best=0.050777)
+2026-12-07 16:14:27,186 - fossil.certificate - DEBUG - v3 train: 0.051072 at step 5500 (best=0.050777)
+2026-12-07 16:17:16,402 - fossil.certificate - DEBUG - v3 train: 0.052528 at step 6000 (best=0.050777)
+2026-12-07 16:19:54,213 - fossil.certificate - DEBUG - v3 train: 0.051209 at step 6500 (best=0.050777)
+2026-12-07 16:22:24,794 - fossil.certificate - DEBUG - v3 train: 0.051279 at step 7000 (best=0.050777)
+2026-12-07 16:25:07,402 - fossil.certificate - DEBUG - v3 train: 0.052018 at step 7500 (best=0.050777)
+2026-12-07 16:28:05,348 - fossil.certificate - DEBUG - v3 train: 0.051136 at step 8000 (best=0.050777)
+2026-12-07 16:31:03,418 - fossil.certificate - DEBUG - v3 train: 0.053983 at step 8500 (best=0.050777)
+2026-12-07 16:34:00,450 - fossil.certificate - DEBUG - v3 train: 0.051185 at step 9000 (best=0.050777)
+2026-12-07 16:36:57,453 - fossil.certificate - DEBUG - v3 train: 0.051252 at step 9500 (best=0.050777)
+2026-12-07 16:40:06,362 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 16:40:06,835 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 16:40:06,835 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 16:40:06,835 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 16:40:06,850 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 16:40:06,850 - fossil.scenapp - INFO - V3 best loss: 0.0507770926
+2026-12-07 16:40:06,850 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 16:40:06,851 - fossil.scenapp - DEBUG - Param delta (rel): 8.661100e+00 / 6.639992e-02
+2026-12-07 16:40:06,860 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 16:40:06,860 - fossil.scenapp - INFO - Iteration: 124
+2026-12-07 16:40:06,860 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 16:40:07,075 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 16:40:07,076 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 16:40:07,640 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 16:40:23,065 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 16:40:23,065 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 16:40:23,065 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 16:40:23,066 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 16:40:23,481 - fossil.certificate - DEBUG - v3 train: 0.051723 at step 0 (best=0.051723)
+2026-12-07 16:43:13,726 - fossil.certificate - DEBUG - v3 train: 0.051316 at step 500 (best=0.050879)
+2026-12-07 16:47:38,568 - fossil.certificate - DEBUG - v3 train: 0.052674 at step 1000 (best=0.050819)
+2026-12-07 16:50:31,741 - fossil.certificate - DEBUG - v3 train: 0.051218 at step 1500 (best=0.050819)
+2026-12-07 16:53:29,986 - fossil.certificate - DEBUG - v3 train: 0.051708 at step 2000 (best=0.050811)
+2026-12-07 16:56:22,312 - fossil.certificate - DEBUG - v3 train: 0.051201 at step 2500 (best=0.050811)
+2026-12-07 16:59:13,300 - fossil.certificate - DEBUG - v3 train: 0.051353 at step 3000 (best=0.050811)
+2026-12-07 17:02:25,346 - fossil.certificate - DEBUG - v3 train: 0.051165 at step 3500 (best=0.050800)
+2026-12-07 17:05:59,611 - fossil.certificate - DEBUG - v3 train: 0.053491 at step 4000 (best=0.050754)
+2026-12-07 17:08:52,268 - fossil.certificate - DEBUG - v3 train: 0.051329 at step 4500 (best=0.050754)
+2026-12-07 17:11:42,143 - fossil.certificate - DEBUG - v3 train: 0.050903 at step 5000 (best=0.050754)
+2026-12-07 17:14:30,849 - fossil.certificate - DEBUG - v3 train: 0.058498 at step 5500 (best=0.050754)
+2026-12-07 17:17:17,596 - fossil.certificate - DEBUG - v3 train: 0.051562 at step 6000 (best=0.050754)
+2026-12-07 17:20:08,562 - fossil.certificate - DEBUG - v3 train: 0.051146 at step 6500 (best=0.050754)
+2026-12-07 17:23:01,098 - fossil.certificate - DEBUG - v3 train: 0.051667 at step 7000 (best=0.050754)
+2026-12-07 17:25:44,754 - fossil.certificate - DEBUG - v3 train: 0.051253 at step 7500 (best=0.050754)
+2026-12-07 17:28:28,914 - fossil.certificate - DEBUG - v3 train: 0.051343 at step 8000 (best=0.050754)
+2026-12-07 17:31:07,597 - fossil.certificate - DEBUG - v3 train: 0.051340 at step 8500 (best=0.050754)
+2026-12-07 17:33:46,139 - fossil.certificate - DEBUG - v3 train: 0.052169 at step 9000 (best=0.050754)
+2026-12-07 17:36:30,732 - fossil.certificate - DEBUG - v3 train: 0.051153 at step 9500 (best=0.050754)
+2026-12-07 17:39:16,365 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 17:39:16,761 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 17:39:16,761 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 17:39:16,761 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 17:39:16,774 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 17:39:16,774 - fossil.scenapp - INFO - V3 best loss: 0.0507537276
+2026-12-07 17:39:16,774 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 17:39:16,774 - fossil.scenapp - DEBUG - Param delta (rel): 1.081547e+01 / 7.079017e-02
+2026-12-07 17:39:16,784 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 17:39:16,784 - fossil.scenapp - INFO - Iteration: 125
+2026-12-07 17:39:16,784 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 17:39:16,925 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 17:39:16,926 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 17:39:17,459 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 17:39:25,955 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 17:39:25,955 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 17:39:25,955 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 17:39:25,955 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 17:39:26,285 - fossil.certificate - DEBUG - v3 train: 0.052273 at step 0 (best=0.052273)
+2026-12-07 17:42:00,014 - fossil.certificate - DEBUG - v3 train: 0.051506 at step 500 (best=0.050965)
+2026-12-07 17:44:34,736 - fossil.certificate - DEBUG - v3 train: 0.051375 at step 1000 (best=0.050965)
+2026-12-07 17:47:53,665 - fossil.certificate - DEBUG - v3 train: 0.051074 at step 1500 (best=0.050965)
+2026-12-07 17:50:37,452 - fossil.certificate - DEBUG - v3 train: 0.051607 at step 2000 (best=0.050965)
+2026-12-07 17:53:23,967 - fossil.certificate - DEBUG - v3 train: 0.051207 at step 2500 (best=0.050919)
+2026-12-07 17:56:08,337 - fossil.certificate - DEBUG - v3 train: 0.051190 at step 3000 (best=0.050878)
+2026-12-07 17:58:46,533 - fossil.certificate - DEBUG - v3 train: 0.055278 at step 3500 (best=0.050849)
+2026-12-07 18:01:22,842 - fossil.certificate - DEBUG - v3 train: 0.051293 at step 4000 (best=0.050849)
+2026-12-07 18:04:00,094 - fossil.certificate - DEBUG - v3 train: 0.051148 at step 4500 (best=0.050849)
+2026-12-07 18:06:59,563 - fossil.certificate - DEBUG - v3 train: 0.051774 at step 5000 (best=0.050849)
+2026-12-07 18:09:42,200 - fossil.certificate - DEBUG - v3 train: 0.051035 at step 5500 (best=0.050811)
+2026-12-07 18:12:27,591 - fossil.certificate - DEBUG - v3 train: 0.051968 at step 6000 (best=0.050779)
+2026-12-07 18:15:07,556 - fossil.certificate - DEBUG - v3 train: 0.051351 at step 6500 (best=0.050779)
+2026-12-07 18:17:42,819 - fossil.certificate - DEBUG - v3 train: 0.051106 at step 7000 (best=0.050779)
+2026-12-07 18:20:19,691 - fossil.certificate - DEBUG - v3 train: 0.053042 at step 7500 (best=0.050779)
+2026-12-07 18:23:21,670 - fossil.certificate - DEBUG - v3 train: 0.051558 at step 8000 (best=0.050779)
+2026-12-07 18:26:11,396 - fossil.certificate - DEBUG - v3 train: 0.051212 at step 8500 (best=0.050779)
+2026-12-07 18:28:45,169 - fossil.certificate - DEBUG - v3 train: 0.053257 at step 9000 (best=0.050779)
+2026-12-07 18:31:20,158 - fossil.certificate - DEBUG - v3 train: 0.051157 at step 9500 (best=0.050779)
+2026-12-07 18:34:11,798 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 18:34:12,163 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 18:34:12,163 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 18:34:12,163 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 18:34:12,175 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 18:34:12,175 - fossil.scenapp - INFO - V3 best loss: 0.0507785492
+2026-12-07 18:34:12,175 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 18:34:12,176 - fossil.scenapp - DEBUG - Param delta (rel): 7.587551e+00 / 6.482374e-02
+2026-12-07 18:34:12,185 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 18:34:12,185 - fossil.scenapp - INFO - Iteration: 126
+2026-12-07 18:34:12,185 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 18:34:12,300 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 18:34:12,301 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 18:34:12,841 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 18:34:21,402 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 18:34:21,402 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 18:34:21,402 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 18:34:21,402 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 18:34:21,747 - fossil.certificate - DEBUG - v3 train: 0.051126 at step 0 (best=0.051126)
+2026-12-07 18:37:01,032 - fossil.certificate - DEBUG - v3 train: 0.052545 at step 500 (best=0.050815)
+2026-12-07 18:39:37,952 - fossil.certificate - DEBUG - v3 train: 0.051226 at step 1000 (best=0.050713)
+2026-12-07 18:42:31,777 - fossil.certificate - DEBUG - v3 train: 0.051624 at step 1500 (best=0.050713)
+2026-12-07 18:45:12,947 - fossil.certificate - DEBUG - v3 train: 0.051051 at step 2000 (best=0.050713)
+2026-12-07 18:47:52,270 - fossil.certificate - DEBUG - v3 train: 0.050934 at step 2500 (best=0.050713)
+2026-12-07 18:50:35,541 - fossil.certificate - DEBUG - v3 train: 0.051043 at step 3000 (best=0.050713)
+2026-12-07 18:53:23,264 - fossil.certificate - DEBUG - v3 train: 0.051767 at step 3500 (best=0.050713)
+2026-12-07 18:56:03,005 - fossil.certificate - DEBUG - v3 train: 0.051330 at step 4000 (best=0.050713)
+2026-12-07 18:58:32,653 - fossil.certificate - DEBUG - v3 train: 0.051104 at step 4500 (best=0.050713)
+2026-12-07 19:01:06,199 - fossil.certificate - DEBUG - v3 train: 0.051163 at step 5000 (best=0.050713)
+2026-12-07 19:03:50,874 - fossil.certificate - DEBUG - v3 train: 0.053017 at step 5500 (best=0.050713)
+2026-12-07 19:06:29,836 - fossil.certificate - DEBUG - v3 train: 0.050970 at step 6000 (best=0.050713)
+2026-12-07 19:09:14,070 - fossil.certificate - DEBUG - v3 train: 0.051231 at step 6500 (best=0.050713)
+2026-12-07 19:12:00,336 - fossil.certificate - DEBUG - v3 train: 0.051187 at step 7000 (best=0.050713)
+2026-12-07 19:14:40,571 - fossil.certificate - DEBUG - v3 train: 0.057427 at step 7500 (best=0.050713)
+2026-12-07 19:17:12,990 - fossil.certificate - DEBUG - v3 train: 0.051045 at step 8000 (best=0.050713)
+2026-12-07 19:19:56,393 - fossil.certificate - DEBUG - v3 train: 0.063034 at step 8500 (best=0.050713)
+2026-12-07 19:22:39,954 - fossil.certificate - DEBUG - v3 train: 0.051203 at step 9000 (best=0.050713)
+2026-12-07 19:25:18,756 - fossil.certificate - DEBUG - v3 train: 0.052956 at step 9500 (best=0.050713)
+2026-12-07 19:28:00,499 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 19:28:00,868 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 19:28:00,868 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 19:28:00,868 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 19:28:00,880 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 19:28:00,880 - fossil.scenapp - INFO - V3 best loss: 0.0507125594
+2026-12-07 19:28:00,880 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 19:28:00,880 - fossil.scenapp - DEBUG - Param delta (rel): 7.458900e+00 / 6.583512e-02
+2026-12-07 19:28:00,890 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (30 supps)
+2026-12-07 19:28:00,890 - fossil.scenapp - INFO - Iteration: 127
+2026-12-07 19:28:00,890 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 19:28:01,023 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 19:28:01,023 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 19:28:01,540 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 19:28:11,483 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 19:28:11,484 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 19:28:11,484 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 19:28:11,484 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 19:28:11,820 - fossil.certificate - DEBUG - v3 train: 0.051365 at step 0 (best=0.051365)
+2026-12-07 19:30:50,207 - fossil.certificate - DEBUG - v3 train: 0.050990 at step 500 (best=0.050830)
+2026-12-07 19:33:23,664 - fossil.certificate - DEBUG - v3 train: 0.050941 at step 1000 (best=0.050790)
+2026-12-07 19:36:09,315 - fossil.certificate - DEBUG - v3 train: 0.051130 at step 1500 (best=0.050790)
+2026-12-07 19:38:51,555 - fossil.certificate - DEBUG - v3 train: 0.051292 at step 2000 (best=0.050790)
+2026-12-07 19:41:31,317 - fossil.certificate - DEBUG - v3 train: 0.054264 at step 2500 (best=0.050790)
+2026-12-07 19:44:09,440 - fossil.certificate - DEBUG - v3 train: 0.051333 at step 3000 (best=0.050790)
+2026-12-07 19:46:56,919 - fossil.certificate - DEBUG - v3 train: 0.073407 at step 3500 (best=0.050790)
+2026-12-07 19:49:38,593 - fossil.certificate - DEBUG - v3 train: 0.051087 at step 4000 (best=0.050790)
+2026-12-07 19:52:20,747 - fossil.certificate - DEBUG - v3 train: 0.051121 at step 4500 (best=0.050790)
+2026-12-07 19:55:05,923 - fossil.certificate - DEBUG - v3 train: 0.051753 at step 5000 (best=0.050790)
+2026-12-07 19:57:49,655 - fossil.certificate - DEBUG - v3 train: 0.052198 at step 5500 (best=0.050790)
+2026-12-07 20:00:42,158 - fossil.certificate - DEBUG - v3 train: 0.055553 at step 6000 (best=0.050790)
+2026-12-07 20:03:54,226 - fossil.certificate - DEBUG - v3 train: 0.051541 at step 6500 (best=0.050790)
+2026-12-07 20:07:15,866 - fossil.certificate - DEBUG - v3 train: 0.051221 at step 7000 (best=0.050790)
+2026-12-07 20:10:13,590 - fossil.certificate - DEBUG - v3 train: 0.051343 at step 7500 (best=0.050790)
+2026-12-07 20:13:08,275 - fossil.certificate - DEBUG - v3 train: 0.051577 at step 8000 (best=0.050790)
+2026-12-07 20:15:50,396 - fossil.certificate - DEBUG - v3 train: 0.051071 at step 8500 (best=0.050790)
+2026-12-07 20:18:27,710 - fossil.certificate - DEBUG - v3 train: 0.053739 at step 9000 (best=0.050790)
+2026-12-07 20:21:07,531 - fossil.certificate - DEBUG - v3 train: 0.051269 at step 9500 (best=0.050790)
+2026-12-07 20:23:59,407 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 20:23:59,755 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 20:23:59,755 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 20:23:59,755 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 20:23:59,766 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 20:23:59,766 - fossil.scenapp - INFO - V3 best loss: 0.0507900007
+2026-12-07 20:23:59,766 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 20:23:59,767 - fossil.scenapp - DEBUG - Param delta (rel): 8.508295e+00 / 6.592587e-02
+2026-12-07 20:23:59,776 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (31 supps)
+2026-12-07 20:23:59,776 - fossil.scenapp - INFO - Iteration: 128
+2026-12-07 20:23:59,776 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 20:23:59,879 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 20:23:59,879 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 20:24:00,399 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 20:24:08,879 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 20:24:08,879 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 20:24:08,879 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 20:24:08,879 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 20:24:09,195 - fossil.certificate - DEBUG - v3 train: 0.051381 at step 0 (best=0.051381)
+2026-12-07 20:26:39,300 - fossil.certificate - DEBUG - v3 train: 0.051431 at step 500 (best=0.050850)
+2026-12-07 20:29:09,817 - fossil.certificate - DEBUG - v3 train: 0.051420 at step 1000 (best=0.050850)
+2026-12-07 20:31:50,001 - fossil.certificate - DEBUG - v3 train: 0.051362 at step 1500 (best=0.050850)
+2026-12-07 20:34:50,835 - fossil.certificate - DEBUG - v3 train: 0.051992 at step 2000 (best=0.050850)
+2026-12-07 20:37:41,180 - fossil.certificate - DEBUG - v3 train: 0.051086 at step 2500 (best=0.050850)
+2026-12-07 20:40:19,703 - fossil.certificate - DEBUG - v3 train: 0.052000 at step 3000 (best=0.050850)
+2026-12-07 20:42:47,539 - fossil.certificate - DEBUG - v3 train: 0.051328 at step 3500 (best=0.050850)
+2026-12-07 20:45:30,233 - fossil.certificate - DEBUG - v3 train: 0.052930 at step 4000 (best=0.050850)
+2026-12-07 20:48:36,193 - fossil.certificate - DEBUG - v3 train: 0.051254 at step 4500 (best=0.050849)
+2026-12-07 20:51:39,737 - fossil.certificate - DEBUG - v3 train: 0.051415 at step 5000 (best=0.050849)
+2026-12-07 20:54:39,202 - fossil.certificate - DEBUG - v3 train: 0.051196 at step 5500 (best=0.050849)
+2026-12-07 20:57:33,339 - fossil.certificate - DEBUG - v3 train: 0.051282 at step 6000 (best=0.050849)
+2026-12-07 21:00:27,711 - fossil.certificate - DEBUG - v3 train: 0.069198 at step 6500 (best=0.050849)
+2026-12-07 21:04:09,177 - fossil.certificate - DEBUG - v3 train: 0.051503 at step 7000 (best=0.050849)
+2026-12-07 21:07:02,406 - fossil.certificate - DEBUG - v3 train: 0.051429 at step 7500 (best=0.050776)
+2026-12-07 21:09:49,308 - fossil.certificate - DEBUG - v3 train: 0.051083 at step 8000 (best=0.050776)
+2026-12-07 21:12:31,772 - fossil.certificate - DEBUG - v3 train: 0.051402 at step 8500 (best=0.050776)
+2026-12-07 21:15:12,860 - fossil.certificate - DEBUG - v3 train: 0.051800 at step 9000 (best=0.050776)
+2026-12-07 21:18:20,914 - fossil.certificate - DEBUG - v3 train: 0.051219 at step 9500 (best=0.050776)
+2026-12-07 21:21:20,603 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 21:21:20,942 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 21:21:20,942 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 21:21:20,942 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 21:21:20,954 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 21:21:20,954 - fossil.scenapp - INFO - V3 best loss: 0.0507764518
+2026-12-07 21:21:20,954 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 21:21:20,954 - fossil.scenapp - DEBUG - Param delta (rel): 9.172525e+00 / 6.455951e-02
+2026-12-07 21:21:20,964 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (31 supps)
+2026-12-07 21:21:20,964 - fossil.scenapp - INFO - Iteration: 129
+2026-12-07 21:21:20,964 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 21:21:21,068 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 21:21:21,069 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 21:21:21,585 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 21:21:30,914 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 21:21:30,914 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 21:21:30,914 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 21:21:30,914 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 21:21:31,234 - fossil.certificate - DEBUG - v3 train: 0.051116 at step 0 (best=0.051116)
+2026-12-07 21:24:20,429 - fossil.certificate - DEBUG - v3 train: 0.055683 at step 500 (best=0.050830)
+2026-12-07 21:27:36,960 - fossil.certificate - DEBUG - v3 train: 0.051294 at step 1000 (best=0.050830)
+2026-12-07 21:31:19,615 - fossil.certificate - DEBUG - v3 train: 0.051376 at step 1500 (best=0.050830)
+2026-12-07 21:34:36,426 - fossil.certificate - DEBUG - v3 train: 0.051416 at step 2000 (best=0.050830)
+2026-12-07 21:37:26,850 - fossil.certificate - DEBUG - v3 train: 0.052980 at step 2500 (best=0.050830)
+2026-12-07 21:40:27,659 - fossil.certificate - DEBUG - v3 train: 0.051898 at step 3000 (best=0.050830)
+2026-12-07 21:43:30,022 - fossil.certificate - DEBUG - v3 train: 0.051805 at step 3500 (best=0.050827)
+2026-12-07 21:46:15,375 - fossil.certificate - DEBUG - v3 train: 0.052829 at step 4000 (best=0.050827)
+2026-12-07 21:48:54,379 - fossil.certificate - DEBUG - v3 train: 0.051451 at step 4500 (best=0.050827)
+2026-12-07 21:51:34,412 - fossil.certificate - DEBUG - v3 train: 0.051572 at step 5000 (best=0.050827)
+2026-12-07 21:55:06,028 - fossil.certificate - DEBUG - v3 train: 0.051508 at step 5500 (best=0.050803)
+2026-12-07 21:58:16,830 - fossil.certificate - DEBUG - v3 train: 0.051328 at step 6000 (best=0.050803)
+2026-12-07 22:01:07,850 - fossil.certificate - DEBUG - v3 train: 0.051223 at step 6500 (best=0.050803)
+2026-12-07 22:03:51,193 - fossil.certificate - DEBUG - v3 train: 0.051035 at step 7000 (best=0.050803)
+2026-12-07 22:06:38,897 - fossil.certificate - DEBUG - v3 train: 0.051722 at step 7500 (best=0.050803)
+2026-12-07 22:10:29,426 - fossil.certificate - DEBUG - v3 train: 0.051248 at step 8000 (best=0.050803)
+2026-12-07 22:13:31,183 - fossil.certificate - DEBUG - v3 train: 0.051462 at step 8500 (best=0.050803)
+2026-12-07 22:16:26,974 - fossil.certificate - DEBUG - v3 train: 0.068926 at step 9000 (best=0.050803)
+2026-12-07 22:19:09,520 - fossil.certificate - DEBUG - v3 train: 0.051225 at step 9500 (best=0.050803)
+2026-12-07 22:22:11,922 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 22:22:12,406 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 22:22:12,406 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 22:22:12,406 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 22:22:12,420 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 22:22:12,420 - fossil.scenapp - INFO - V3 best loss: 0.0508028157
+2026-12-07 22:22:12,420 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 22:22:12,420 - fossil.scenapp - DEBUG - Param delta (rel): 7.417702e+00 / 6.366079e-02
+2026-12-07 22:22:12,430 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (31 supps)
+2026-12-07 22:22:12,430 - fossil.scenapp - INFO - Iteration: 130
+2026-12-07 22:22:12,430 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 22:22:12,644 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 22:22:12,645 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 22:22:13,195 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 22:22:29,445 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 22:22:29,445 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 22:22:29,445 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 22:22:29,445 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 22:22:29,867 - fossil.certificate - DEBUG - v3 train: 0.051234 at step 0 (best=0.051234)
+2026-12-07 22:25:42,813 - fossil.certificate - DEBUG - v3 train: 0.085564 at step 500 (best=0.050813)
+2026-12-07 22:29:23,701 - fossil.certificate - DEBUG - v3 train: 0.051061 at step 1000 (best=0.050813)
+2026-12-07 22:32:12,828 - fossil.certificate - DEBUG - v3 train: 0.051267 at step 1500 (best=0.050788)
+2026-12-07 22:34:50,389 - fossil.certificate - DEBUG - v3 train: 0.051222 at step 2000 (best=0.050788)
+2026-12-07 22:37:36,972 - fossil.certificate - DEBUG - v3 train: 0.052445 at step 2500 (best=0.050788)
+2026-12-07 22:40:32,389 - fossil.certificate - DEBUG - v3 train: 0.050808 at step 3000 (best=0.050718)
+2026-12-07 22:43:43,429 - fossil.certificate - DEBUG - v3 train: 0.103013 at step 3500 (best=0.050718)
+2026-12-07 22:47:46,072 - fossil.certificate - DEBUG - v3 train: 0.051311 at step 4000 (best=0.050718)
+2026-12-07 22:51:46,443 - fossil.certificate - DEBUG - v3 train: 0.051151 at step 4500 (best=0.050718)
+2026-12-07 22:56:37,108 - fossil.certificate - DEBUG - v3 train: 0.051296 at step 5000 (best=0.050718)
+2026-12-07 23:00:27,895 - fossil.certificate - DEBUG - v3 train: 0.051160 at step 5500 (best=0.050718)
+2026-12-07 23:03:15,506 - fossil.certificate - DEBUG - v3 train: 0.051552 at step 6000 (best=0.050718)
+2026-12-07 23:06:09,810 - fossil.certificate - DEBUG - v3 train: 0.051521 at step 6500 (best=0.050718)
+2026-12-07 23:09:21,498 - fossil.certificate - DEBUG - v3 train: 0.051832 at step 7000 (best=0.050718)
+2026-12-07 23:12:24,420 - fossil.certificate - DEBUG - v3 train: 0.051663 at step 7500 (best=0.050718)
+2026-12-07 23:15:23,315 - fossil.certificate - DEBUG - v3 train: 0.050968 at step 8000 (best=0.050718)
+2026-12-07 23:18:28,083 - fossil.certificate - DEBUG - v3 train: 0.051032 at step 8500 (best=0.050718)
+2026-12-07 23:21:37,236 - fossil.certificate - DEBUG - v3 train: 0.051317 at step 9000 (best=0.050718)
+2026-12-07 23:24:38,184 - fossil.certificate - DEBUG - v3 train: 0.052381 at step 9500 (best=0.050718)
+2026-12-07 23:27:42,061 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-07 23:27:42,569 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-07 23:27:42,569 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 23:27:42,569 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 23:27:42,582 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-07 23:27:42,582 - fossil.scenapp - INFO - V3 best loss: 0.0507184304
+2026-12-07 23:27:42,582 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-07 23:27:42,582 - fossil.scenapp - DEBUG - Param delta (rel): 8.949730e+00 / 6.458149e-02
+2026-12-07 23:27:42,592 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (31 supps)
+2026-12-07 23:27:42,592 - fossil.scenapp - INFO - Iteration: 131
+2026-12-07 23:27:42,592 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-07 23:27:42,753 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-07 23:27:42,754 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-07 23:27:43,288 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-07 23:27:54,165 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-07 23:27:54,166 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-07 23:27:54,166 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-07 23:27:54,166 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-07 23:27:54,497 - fossil.certificate - DEBUG - v3 train: 0.051824 at step 0 (best=0.051824)
+2026-12-07 23:30:53,674 - fossil.certificate - DEBUG - v3 train: 0.051063 at step 500 (best=0.050996)
+2026-12-07 23:33:50,401 - fossil.certificate - DEBUG - v3 train: 0.051133 at step 1000 (best=0.050849)
+2026-12-07 23:36:59,840 - fossil.certificate - DEBUG - v3 train: 0.052503 at step 1500 (best=0.050849)
+2026-12-07 23:42:21,011 - fossil.certificate - DEBUG - v3 train: 0.051242 at step 2000 (best=0.050849)
+2026-12-07 23:47:00,574 - fossil.certificate - DEBUG - v3 train: 0.051006 at step 2500 (best=0.050831)
+2026-12-07 23:49:58,428 - fossil.certificate - DEBUG - v3 train: 0.051074 at step 3000 (best=0.050831)
+2026-12-07 23:52:43,987 - fossil.certificate - DEBUG - v3 train: 0.050955 at step 3500 (best=0.050831)
+2026-12-07 23:55:32,967 - fossil.certificate - DEBUG - v3 train: 0.051378 at step 4000 (best=0.050831)
+2026-12-07 23:58:29,596 - fossil.certificate - DEBUG - v3 train: 0.051202 at step 4500 (best=0.050771)
+2026-12-08 00:01:17,985 - fossil.certificate - DEBUG - v3 train: 0.050969 at step 5000 (best=0.050771)
+2026-12-08 00:04:43,252 - fossil.certificate - DEBUG - v3 train: 0.052115 at step 5500 (best=0.050771)
+2026-12-08 00:08:14,179 - fossil.certificate - DEBUG - v3 train: 0.054096 at step 6000 (best=0.050771)
+2026-12-08 00:11:40,165 - fossil.certificate - DEBUG - v3 train: 0.051056 at step 6500 (best=0.050771)
+2026-12-08 00:17:07,753 - fossil.certificate - DEBUG - v3 train: 0.051672 at step 7000 (best=0.050771)
+2026-12-08 00:21:53,579 - fossil.certificate - DEBUG - v3 train: 0.052503 at step 7500 (best=0.050771)
+2026-12-08 00:25:36,624 - fossil.certificate - DEBUG - v3 train: 0.052180 at step 8000 (best=0.050771)
+2026-12-08 00:29:57,317 - fossil.certificate - DEBUG - v3 train: 0.051744 at step 8500 (best=0.050771)
+2026-12-08 00:34:00,496 - fossil.certificate - DEBUG - v3 train: 0.051348 at step 9000 (best=0.050771)
+2026-12-08 00:37:19,217 - fossil.certificate - DEBUG - v3 train: 0.052426 at step 9500 (best=0.050771)
+2026-12-08 00:40:40,674 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-08 00:40:41,152 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-08 00:40:41,153 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 00:40:41,153 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 00:40:41,165 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 00:40:41,166 - fossil.scenapp - INFO - V3 best loss: 0.0507706329
+2026-12-08 00:40:41,166 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-08 00:40:41,166 - fossil.scenapp - DEBUG - Param delta (rel): 9.920823e+00 / 6.173244e-02
+2026-12-08 00:40:41,175 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (31 supps)
+2026-12-08 00:40:41,176 - fossil.scenapp - INFO - Iteration: 132
+2026-12-08 00:40:41,176 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-08 00:40:41,388 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 00:40:41,389 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 00:40:41,935 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 00:40:54,404 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 00:40:54,404 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 00:40:54,404 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 00:40:54,404 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 00:40:54,777 - fossil.certificate - DEBUG - v3 train: 0.055459 at step 0 (best=0.055459)
+2026-12-08 00:44:01,397 - fossil.certificate - DEBUG - v3 train: 0.051493 at step 500 (best=0.050950)
+2026-12-08 00:47:14,711 - fossil.certificate - DEBUG - v3 train: 0.051770 at step 1000 (best=0.050950)
+2026-12-08 00:51:20,249 - fossil.certificate - DEBUG - v3 train: 0.051627 at step 1500 (best=0.050950)
+2026-12-08 00:56:35,470 - fossil.certificate - DEBUG - v3 train: 0.051306 at step 2000 (best=0.050950)
+2026-12-08 01:00:51,939 - fossil.certificate - DEBUG - v3 train: 0.056554 at step 2500 (best=0.050752)
+2026-12-08 01:05:21,678 - fossil.certificate - DEBUG - v3 train: 0.051521 at step 3000 (best=0.050752)
+2026-12-08 01:09:08,362 - fossil.certificate - DEBUG - v3 train: 0.051009 at step 3500 (best=0.050752)
+2026-12-08 01:12:34,356 - fossil.certificate - DEBUG - v3 train: 0.051765 at step 4000 (best=0.050752)
+2026-12-08 01:15:46,380 - fossil.certificate - DEBUG - v3 train: 0.051130 at step 4500 (best=0.050752)
+2026-12-08 01:18:52,628 - fossil.certificate - DEBUG - v3 train: 0.051772 at step 5000 (best=0.050752)
+2026-12-08 01:22:00,773 - fossil.certificate - DEBUG - v3 train: 0.050857 at step 5500 (best=0.050718)
+2026-12-08 01:24:58,411 - fossil.certificate - DEBUG - v3 train: 0.051089 at step 6000 (best=0.050718)
+2026-12-08 01:27:54,722 - fossil.certificate - DEBUG - v3 train: 0.051971 at step 6500 (best=0.050718)
+2026-12-08 01:32:06,460 - fossil.certificate - DEBUG - v3 train: 0.051532 at step 7000 (best=0.050718)
+2026-12-08 01:37:32,802 - fossil.certificate - DEBUG - v3 train: 0.050864 at step 7500 (best=0.050718)
+2026-12-08 01:41:33,210 - fossil.certificate - DEBUG - v3 train: 0.051029 at step 8000 (best=0.050718)
+2026-12-08 01:44:56,553 - fossil.certificate - DEBUG - v3 train: 0.051097 at step 8500 (best=0.050718)
+2026-12-08 01:48:15,761 - fossil.certificate - DEBUG - v3 train: 0.051685 at step 9000 (best=0.050718)
+2026-12-08 01:51:28,728 - fossil.certificate - DEBUG - v3 train: 0.053496 at step 9500 (best=0.050718)
+2026-12-08 01:54:56,699 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-08 01:54:57,272 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-08 01:54:57,273 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 01:54:57,273 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 01:54:57,290 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 01:54:57,290 - fossil.scenapp - INFO - V3 best loss: 0.0507179648
+2026-12-08 01:54:57,290 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-08 01:54:57,291 - fossil.scenapp - DEBUG - Param delta (rel): 1.682718e+01 / 6.424229e-02
+2026-12-08 01:54:57,300 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (32 supps)
+2026-12-08 01:54:57,300 - fossil.scenapp - INFO - Iteration: 133
+2026-12-08 01:54:57,301 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-08 01:54:57,595 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 01:54:57,597 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 01:54:58,287 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 01:55:11,644 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 01:55:11,644 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 01:55:11,644 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 01:55:11,644 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 01:55:11,976 - fossil.certificate - DEBUG - v3 train: 0.051379 at step 0 (best=0.051379)
+2026-12-08 01:58:15,824 - fossil.certificate - DEBUG - v3 train: 0.051483 at step 500 (best=0.050833)
+2026-12-08 02:01:21,335 - fossil.certificate - DEBUG - v3 train: 0.051119 at step 1000 (best=0.050833)
+2026-12-08 02:04:16,618 - fossil.certificate - DEBUG - v3 train: 0.051290 at step 1500 (best=0.050736)
+2026-12-08 02:09:25,274 - fossil.certificate - DEBUG - v3 train: 0.057339 at step 2000 (best=0.050736)
+2026-12-08 02:14:46,923 - fossil.certificate - DEBUG - v3 train: 0.050992 at step 2500 (best=0.050736)
+2026-12-08 02:19:00,314 - fossil.certificate - DEBUG - v3 train: 0.051128 at step 3000 (best=0.050736)
+2026-12-08 02:22:06,840 - fossil.certificate - DEBUG - v3 train: 0.051086 at step 3500 (best=0.050736)
+2026-12-08 02:25:09,998 - fossil.certificate - DEBUG - v3 train: 0.051486 at step 4000 (best=0.050736)
+2026-12-08 02:28:04,956 - fossil.certificate - DEBUG - v3 train: 0.054825 at step 4500 (best=0.050736)
+2026-12-08 02:30:56,005 - fossil.certificate - DEBUG - v3 train: 0.051209 at step 5000 (best=0.050736)
+2026-12-08 02:33:46,233 - fossil.certificate - DEBUG - v3 train: 0.052798 at step 5500 (best=0.050736)
+2026-12-08 02:36:33,051 - fossil.certificate - DEBUG - v3 train: 0.051102 at step 6000 (best=0.050736)
+2026-12-08 02:39:33,708 - fossil.certificate - DEBUG - v3 train: 0.051236 at step 6500 (best=0.050736)
+2026-12-08 02:42:26,079 - fossil.certificate - DEBUG - v3 train: 0.052466 at step 7000 (best=0.050736)
+2026-12-08 02:45:25,469 - fossil.certificate - DEBUG - v3 train: 0.051356 at step 7500 (best=0.050736)
+2026-12-08 02:48:36,947 - fossil.certificate - DEBUG - v3 train: 0.051640 at step 8000 (best=0.050736)
+2026-12-08 02:51:32,289 - fossil.certificate - DEBUG - v3 train: 0.052341 at step 8500 (best=0.050736)
+2026-12-08 02:54:21,674 - fossil.certificate - DEBUG - v3 train: 0.051352 at step 9000 (best=0.050736)
+2026-12-08 02:57:03,658 - fossil.certificate - DEBUG - v3 train: 0.051393 at step 9500 (best=0.050736)
+2026-12-08 02:59:45,371 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-08 02:59:45,746 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-08 02:59:45,746 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 02:59:45,746 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 02:59:45,758 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 02:59:45,758 - fossil.scenapp - INFO - V3 best loss: 0.0507359542
+2026-12-08 02:59:45,758 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-08 02:59:45,758 - fossil.scenapp - DEBUG - Param delta (rel): 1.132520e+01 / 6.842300e-02
+2026-12-08 02:59:45,769 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (32 supps)
+2026-12-08 02:59:45,769 - fossil.scenapp - INFO - Iteration: 134
+2026-12-08 02:59:45,769 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-08 02:59:45,893 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 02:59:45,894 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 02:59:46,420 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 02:59:54,971 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 02:59:54,972 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 02:59:54,972 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 02:59:54,972 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 02:59:55,287 - fossil.certificate - DEBUG - v3 train: 0.051111 at step 0 (best=0.051111)
+2026-12-08 03:02:30,422 - fossil.certificate - DEBUG - v3 train: 0.050906 at step 500 (best=0.050842)
+2026-12-08 03:05:12,579 - fossil.certificate - DEBUG - v3 train: 0.051328 at step 1000 (best=0.050703)
+2026-12-08 03:07:53,132 - fossil.certificate - DEBUG - v3 train: 0.052285 at step 1500 (best=0.050703)
+2026-12-08 03:10:34,722 - fossil.certificate - DEBUG - v3 train: 0.052051 at step 2000 (best=0.050703)
+2026-12-08 03:13:13,578 - fossil.certificate - DEBUG - v3 train: 0.051823 at step 2500 (best=0.050703)
+2026-12-08 03:16:00,640 - fossil.certificate - DEBUG - v3 train: 0.051113 at step 3000 (best=0.050703)
+2026-12-08 03:18:55,914 - fossil.certificate - DEBUG - v3 train: 0.051307 at step 3500 (best=0.050703)
+2026-12-08 03:21:39,022 - fossil.certificate - DEBUG - v3 train: 0.051362 at step 4000 (best=0.050703)
+2026-12-08 03:24:23,524 - fossil.certificate - DEBUG - v3 train: 0.051057 at step 4500 (best=0.050703)
+2026-12-08 03:27:00,880 - fossil.certificate - DEBUG - v3 train: 0.052711 at step 5000 (best=0.050703)
+2026-12-08 03:29:38,176 - fossil.certificate - DEBUG - v3 train: 0.051534 at step 5500 (best=0.050703)
+2026-12-08 03:32:40,366 - fossil.certificate - DEBUG - v3 train: 0.051208 at step 6000 (best=0.050703)
+2026-12-08 03:35:41,529 - fossil.certificate - DEBUG - v3 train: 0.051393 at step 6500 (best=0.050703)
+2026-12-08 03:38:33,991 - fossil.certificate - DEBUG - v3 train: 0.051620 at step 7000 (best=0.050703)
+2026-12-08 03:41:22,049 - fossil.certificate - DEBUG - v3 train: 0.051566 at step 7500 (best=0.050703)
+2026-12-08 03:44:06,850 - fossil.certificate - DEBUG - v3 train: 0.051478 at step 8000 (best=0.050703)
+2026-12-08 03:48:54,049 - fossil.certificate - DEBUG - v3 train: 0.051091 at step 8500 (best=0.050703)
+2026-12-08 03:53:44,653 - fossil.certificate - DEBUG - v3 train: 0.051748 at step 9000 (best=0.050703)
+2026-12-08 03:57:07,206 - fossil.certificate - DEBUG - v3 train: 0.051847 at step 9500 (best=0.050703)
+2026-12-08 04:00:27,887 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-08 04:00:28,240 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-08 04:00:28,240 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 04:00:28,240 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 04:00:28,252 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 04:00:28,252 - fossil.scenapp - INFO - V3 best loss: 0.0507032722
+2026-12-08 04:00:28,253 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-08 04:00:28,253 - fossil.scenapp - DEBUG - Param delta (rel): 1.106597e+01 / 6.744194e-02
+2026-12-08 04:00:28,262 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (32 supps)
+2026-12-08 04:00:28,263 - fossil.scenapp - INFO - Iteration: 135
+2026-12-08 04:00:28,263 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-08 04:00:28,404 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 04:00:28,405 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 04:00:28,949 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 04:00:44,712 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 04:00:44,712 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 04:00:44,712 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 04:00:44,712 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 04:00:45,122 - fossil.certificate - DEBUG - v3 train: 0.051058 at step 0 (best=0.051058)
+2026-12-08 04:03:58,924 - fossil.certificate - DEBUG - v3 train: 0.061925 at step 500 (best=0.050797)
+2026-12-08 04:06:59,978 - fossil.certificate - DEBUG - v3 train: 0.051094 at step 1000 (best=0.050797)
+2026-12-08 04:09:55,715 - fossil.certificate - DEBUG - v3 train: 0.052482 at step 1500 (best=0.050797)
+2026-12-08 04:12:57,172 - fossil.certificate - DEBUG - v3 train: 0.052204 at step 2000 (best=0.050797)
+2026-12-08 04:17:12,463 - fossil.certificate - DEBUG - v3 train: 0.051951 at step 2500 (best=0.050797)
+2026-12-08 04:21:09,005 - fossil.certificate - DEBUG - v3 train: 0.051487 at step 3000 (best=0.050797)
+2026-12-08 04:25:57,652 - fossil.certificate - DEBUG - v3 train: 0.050922 at step 3500 (best=0.050797)
+2026-12-08 04:31:04,334 - fossil.certificate - DEBUG - v3 train: 0.054188 at step 4000 (best=0.050797)
+2026-12-08 04:34:26,968 - fossil.certificate - DEBUG - v3 train: 0.051811 at step 4500 (best=0.050797)
+2026-12-08 04:37:45,629 - fossil.certificate - DEBUG - v3 train: 0.051059 at step 5000 (best=0.050797)
+2026-12-08 04:40:44,913 - fossil.certificate - DEBUG - v3 train: 0.051049 at step 5500 (best=0.050797)
+2026-12-08 04:43:37,458 - fossil.certificate - DEBUG - v3 train: 0.051423 at step 6000 (best=0.050797)
+2026-12-08 04:46:25,507 - fossil.certificate - DEBUG - v3 train: 0.051100 at step 6500 (best=0.050797)
+2026-12-08 04:49:20,247 - fossil.certificate - DEBUG - v3 train: 0.052293 at step 7000 (best=0.050797)
+2026-12-08 04:52:18,065 - fossil.certificate - DEBUG - v3 train: 0.051223 at step 7500 (best=0.050797)
+2026-12-08 04:55:31,955 - fossil.certificate - DEBUG - v3 train: 0.052275 at step 8000 (best=0.050797)
+2026-12-08 04:58:42,261 - fossil.certificate - DEBUG - v3 train: 0.052031 at step 8500 (best=0.050784)
+2026-12-08 05:01:46,078 - fossil.certificate - DEBUG - v3 train: 0.051690 at step 9000 (best=0.050784)
+2026-12-08 05:04:56,251 - fossil.certificate - DEBUG - v3 train: 0.052823 at step 9500 (best=0.050784)
+2026-12-08 05:08:02,589 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-08 05:08:03,002 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-08 05:08:03,003 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 05:08:03,003 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 05:08:03,015 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 05:08:03,015 - fossil.scenapp - INFO - V3 best loss: 0.0507835634
+2026-12-08 05:08:03,015 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-08 05:08:03,015 - fossil.scenapp - DEBUG - Param delta (rel): 9.485579e+00 / 6.209087e-02
+2026-12-08 05:08:03,025 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (32 supps)
+2026-12-08 05:08:03,025 - fossil.scenapp - INFO - Iteration: 136
+2026-12-08 05:08:03,025 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-08 05:08:03,146 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 05:08:03,147 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 05:08:03,795 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 05:08:17,722 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 05:08:17,722 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 05:08:17,722 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 05:08:17,722 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 05:08:18,043 - fossil.certificate - DEBUG - v3 train: 0.051974 at step 0 (best=0.051974)
+2026-12-08 05:11:20,580 - fossil.certificate - DEBUG - v3 train: 0.051324 at step 500 (best=0.050843)
+2026-12-08 05:14:13,308 - fossil.certificate - DEBUG - v3 train: 0.051408 at step 1000 (best=0.050812)
+2026-12-08 05:17:31,787 - fossil.certificate - DEBUG - v3 train: 0.052215 at step 1500 (best=0.050807)
+2026-12-08 05:20:45,898 - fossil.certificate - DEBUG - v3 train: 0.052552 at step 2000 (best=0.050807)
+2026-12-08 05:23:54,163 - fossil.certificate - DEBUG - v3 train: 0.051108 at step 2500 (best=0.050807)
+2026-12-08 05:26:48,802 - fossil.certificate - DEBUG - v3 train: 0.051400 at step 3000 (best=0.050807)
+2026-12-08 05:30:17,323 - fossil.certificate - DEBUG - v3 train: 0.051081 at step 3500 (best=0.050807)
+2026-12-08 05:33:05,556 - fossil.certificate - DEBUG - v3 train: 0.051185 at step 4000 (best=0.050807)
+2026-12-08 05:36:08,803 - fossil.certificate - DEBUG - v3 train: 0.051373 at step 4500 (best=0.050784)
+2026-12-08 05:39:15,749 - fossil.certificate - DEBUG - v3 train: 0.053003 at step 5000 (best=0.050784)
+2026-12-08 05:42:26,969 - fossil.certificate - DEBUG - v3 train: 0.051538 at step 5500 (best=0.050754)
+2026-12-08 05:45:29,063 - fossil.certificate - DEBUG - v3 train: 0.064132 at step 6000 (best=0.050754)
+2026-12-08 05:48:32,187 - fossil.certificate - DEBUG - v3 train: 0.051281 at step 6500 (best=0.050754)
+2026-12-08 05:52:22,980 - fossil.certificate - DEBUG - v3 train: 0.051326 at step 7000 (best=0.050754)
+2026-12-08 05:56:42,486 - fossil.certificate - DEBUG - v3 train: 0.052247 at step 7500 (best=0.050754)
+2026-12-08 06:00:41,251 - fossil.certificate - DEBUG - v3 train: 0.051803 at step 8000 (best=0.050754)
+2026-12-08 06:04:38,371 - fossil.certificate - DEBUG - v3 train: 0.052064 at step 8500 (best=0.050754)
+2026-12-08 06:08:32,429 - fossil.certificate - DEBUG - v3 train: 0.051836 at step 9000 (best=0.050754)
+2026-12-08 06:12:28,307 - fossil.certificate - DEBUG - v3 train: 0.051138 at step 9500 (best=0.050754)
+2026-12-08 06:16:26,784 - fossil.certificate - INFO - Track loss: 17.0506038666
+2026-12-08 06:16:27,342 - fossil.certificate - INFO - Loss is 0.0499799736
+2026-12-08 06:16:27,342 - fossil.certificate - DEBUG - 1 - loss: 0.04998
+2026-12-08 06:16:27,342 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 06:16:27,359 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 06:16:27,360 - fossil.scenapp - INFO - V3 best loss: 0.0507536493
+2026-12-08 06:16:27,360 - fossil.scenapp - INFO - Previous V1 best: 0.0499799736
+2026-12-08 06:16:27,361 - fossil.scenapp - DEBUG - Param delta (rel): 5.476456e+00 / 6.410913e-02
+2026-12-08 06:16:27,370 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (32 supps)
+2026-12-08 06:16:27,371 - fossil.scenapp - INFO - Iteration: 137
+2026-12-08 06:16:27,371 - fossil.scenapp - INFO - Current loss: 0.0499799736
+2026-12-08 06:16:27,684 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 06:16:27,687 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 06:16:29,296 - fossil.certificate - INFO - State sol at iteration 2
+2026-12-08 06:16:41,696 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 06:16:41,696 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 06:16:41,696 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 06:16:41,696 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 06:16:42,055 - fossil.certificate - DEBUG - v3 train: 0.055598 at step 0 (best=0.055598)
+2026-12-08 06:20:28,033 - fossil.certificate - DEBUG - v3 train: 0.051373 at step 500 (best=0.050757)
+2026-12-08 06:24:12,197 - fossil.certificate - DEBUG - v3 train: 0.051287 at step 1000 (best=0.050757)
+2026-12-08 06:27:21,451 - fossil.certificate - DEBUG - v3 train: 0.050890 at step 1500 (best=0.050729)
+2026-12-08 06:30:09,944 - fossil.certificate - DEBUG - v3 train: 0.051013 at step 2000 (best=0.050729)
+2026-12-08 06:33:12,668 - fossil.certificate - DEBUG - v3 train: 0.053543 at step 2500 (best=0.050729)
+2026-12-08 06:36:09,126 - fossil.certificate - DEBUG - v3 train: 0.051366 at step 3000 (best=0.050729)
+2026-12-08 06:40:44,433 - fossil.certificate - DEBUG - v3 train: 0.052068 at step 3500 (best=0.050729)
+2026-12-08 06:45:25,942 - fossil.certificate - DEBUG - v3 train: 0.051156 at step 4000 (best=0.050729)
+2026-12-08 06:48:22,444 - fossil.certificate - DEBUG - v3 train: 0.052487 at step 4500 (best=0.050729)
+2026-12-08 06:51:17,305 - fossil.certificate - DEBUG - v3 train: 0.051487 at step 5000 (best=0.050729)
+2026-12-08 06:54:20,592 - fossil.certificate - DEBUG - v3 train: 0.052207 at step 5500 (best=0.050729)
+2026-12-08 06:57:18,553 - fossil.certificate - DEBUG - v3 train: 0.051494 at step 6000 (best=0.050729)
+2026-12-08 07:00:35,271 - fossil.certificate - DEBUG - v3 train: 0.051292 at step 6500 (best=0.050729)
+2026-12-08 07:04:07,094 - fossil.certificate - DEBUG - v3 train: 0.056094 at step 7000 (best=0.050729)
+2026-12-08 07:07:36,978 - fossil.certificate - DEBUG - v3 train: 0.051766 at step 7500 (best=0.050729)
+2026-12-08 07:11:10,489 - fossil.certificate - DEBUG - v3 train: 0.051881 at step 8000 (best=0.050729)
+2026-12-08 07:14:07,677 - fossil.certificate - DEBUG - v3 train: 0.058306 at step 8500 (best=0.050729)
+2026-12-08 07:17:16,515 - fossil.certificate - DEBUG - v3 train: 0.051334 at step 9000 (best=0.050729)
+2026-12-08 07:21:04,437 - fossil.certificate - DEBUG - v3 train: 0.051523 at step 9500 (best=0.050729)
+2026-12-08 07:25:21,371 - fossil.certificate - INFO - Track loss: 17.5636920929
+2026-12-08 07:25:22,036 - fossil.certificate - INFO - Loss is 0.0494106300
+2026-12-08 07:25:22,036 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 07:25:22,036 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 07:25:22,050 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 07:25:22,051 - fossil.scenapp - INFO - V3 best loss: 0.0507287644
+2026-12-08 07:25:22,051 - fossil.scenapp - INFO - Previous V1 best: 0.0494106300
+2026-12-08 07:25:22,051 - fossil.scenapp - DEBUG - Param delta (rel): 7.189730e+00 / 6.392520e-02
+2026-12-08 07:25:22,061 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (32 supps)
+2026-12-08 07:25:22,061 - fossil.scenapp - INFO - Iteration: 138
+2026-12-08 07:25:22,061 - fossil.scenapp - INFO - Current loss: 0.0494106300
+2026-12-08 07:25:22,370 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 07:25:22,371 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 07:25:22,992 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 07:25:45,932 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 07:25:45,932 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 07:25:45,933 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 07:25:45,933 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 07:25:46,419 - fossil.certificate - DEBUG - v3 train: 0.050960 at step 0 (best=0.050960)
+2026-12-08 07:28:51,725 - fossil.certificate - DEBUG - v3 train: 0.052133 at step 500 (best=0.050794)
+2026-12-08 07:31:48,540 - fossil.certificate - DEBUG - v3 train: 0.051060 at step 1000 (best=0.050794)
+2026-12-08 07:36:03,141 - fossil.certificate - DEBUG - v3 train: 0.051031 at step 1500 (best=0.050794)
+2026-12-08 07:41:20,745 - fossil.certificate - DEBUG - v3 train: 0.051487 at step 2000 (best=0.050770)
+2026-12-08 07:45:26,007 - fossil.certificate - DEBUG - v3 train: 0.051241 at step 2500 (best=0.050724)
+2026-12-08 07:48:18,982 - fossil.certificate - DEBUG - v3 train: 0.051637 at step 3000 (best=0.050724)
+2026-12-08 07:51:11,656 - fossil.certificate - DEBUG - v3 train: 0.052492 at step 3500 (best=0.050724)
+2026-12-08 07:53:57,330 - fossil.certificate - DEBUG - v3 train: 0.050929 at step 4000 (best=0.050724)
+2026-12-08 07:56:57,069 - fossil.certificate - DEBUG - v3 train: 0.051417 at step 4500 (best=0.050724)
+2026-12-08 08:00:14,343 - fossil.certificate - DEBUG - v3 train: 0.051775 at step 5000 (best=0.050724)
+2026-12-08 08:03:30,527 - fossil.certificate - DEBUG - v3 train: 0.051164 at step 5500 (best=0.050724)
+2026-12-08 08:06:45,024 - fossil.certificate - DEBUG - v3 train: 0.050984 at step 6000 (best=0.050724)
+2026-12-08 08:09:58,537 - fossil.certificate - DEBUG - v3 train: 0.055025 at step 6500 (best=0.050724)
+2026-12-08 08:13:30,754 - fossil.certificate - DEBUG - v3 train: 0.051133 at step 7000 (best=0.050724)
+2026-12-08 08:18:52,215 - fossil.certificate - DEBUG - v3 train: 0.051905 at step 7500 (best=0.050724)
+2026-12-08 08:22:54,079 - fossil.certificate - DEBUG - v3 train: 0.051282 at step 8000 (best=0.050724)
+2026-12-08 08:26:47,427 - fossil.certificate - DEBUG - v3 train: 0.058462 at step 8500 (best=0.050724)
+2026-12-08 08:30:42,682 - fossil.certificate - DEBUG - v3 train: 0.051739 at step 9000 (best=0.050724)
+2026-12-08 08:34:28,870 - fossil.certificate - DEBUG - v3 train: 0.051720 at step 9500 (best=0.050724)
+2026-12-08 08:38:09,000 - fossil.certificate - INFO - Track loss: 17.5636920929
+2026-12-08 08:38:09,327 - fossil.certificate - INFO - Loss is 0.0494106300
+2026-12-08 08:38:09,327 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 08:38:09,327 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 08:38:09,339 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 08:38:09,339 - fossil.scenapp - INFO - V3 best loss: 0.0507238768
+2026-12-08 08:38:09,339 - fossil.scenapp - INFO - Previous V1 best: 0.0494106300
+2026-12-08 08:38:09,339 - fossil.scenapp - DEBUG - Param delta (rel): 1.972569e+01 / 6.703410e-02
+2026-12-08 08:38:09,348 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (32 supps)
+2026-12-08 08:38:09,348 - fossil.scenapp - INFO - Iteration: 139
+2026-12-08 08:38:09,348 - fossil.scenapp - INFO - Current loss: 0.0494106300
+2026-12-08 08:38:09,512 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 08:38:09,513 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 08:38:09,996 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 08:38:20,875 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 08:38:20,875 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 08:38:20,875 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 08:38:20,875 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 08:38:21,246 - fossil.certificate - DEBUG - v3 train: 0.051597 at step 0 (best=0.051597)
+2026-12-08 08:41:49,033 - fossil.certificate - DEBUG - v3 train: 0.051674 at step 500 (best=0.050859)
+2026-12-08 08:44:26,088 - fossil.certificate - DEBUG - v3 train: 0.051617 at step 1000 (best=0.050828)
+2026-12-08 08:47:52,762 - fossil.certificate - DEBUG - v3 train: 0.070758 at step 1500 (best=0.050828)
+2026-12-08 08:51:14,059 - fossil.certificate - DEBUG - v3 train: 0.051300 at step 2000 (best=0.050749)
+2026-12-08 08:54:12,649 - fossil.certificate - DEBUG - v3 train: 0.051204 at step 2500 (best=0.050749)
+2026-12-08 08:57:14,433 - fossil.certificate - DEBUG - v3 train: 0.051415 at step 3000 (best=0.050749)
+2026-12-08 09:01:25,564 - fossil.certificate - DEBUG - v3 train: 0.053615 at step 3500 (best=0.050749)
+2026-12-08 09:05:12,722 - fossil.certificate - DEBUG - v3 train: 0.052558 at step 4000 (best=0.050749)
+2026-12-08 09:08:50,575 - fossil.certificate - DEBUG - v3 train: 0.051653 at step 4500 (best=0.050749)
+2026-12-08 09:12:22,664 - fossil.certificate - DEBUG - v3 train: 0.051242 at step 5000 (best=0.050749)
+2026-12-08 09:16:07,801 - fossil.certificate - DEBUG - v3 train: 0.051346 at step 5500 (best=0.050749)
+2026-12-08 09:19:53,245 - fossil.certificate - DEBUG - v3 train: 0.051147 at step 6000 (best=0.050749)
+2026-12-08 09:24:23,091 - fossil.certificate - DEBUG - v3 train: 0.051028 at step 6500 (best=0.050749)
+2026-12-08 09:28:31,780 - fossil.certificate - DEBUG - v3 train: 0.051028 at step 7000 (best=0.050749)
+2026-12-08 09:32:11,660 - fossil.certificate - DEBUG - v3 train: 0.051931 at step 7500 (best=0.050749)
+2026-12-08 09:35:18,960 - fossil.certificate - DEBUG - v3 train: 0.051155 at step 8000 (best=0.050749)
+2026-12-08 09:38:18,580 - fossil.certificate - DEBUG - v3 train: 0.050849 at step 8500 (best=0.050748)
+2026-12-08 09:41:22,856 - fossil.certificate - DEBUG - v3 train: 0.051383 at step 9000 (best=0.050747)
+2026-12-08 09:44:55,931 - fossil.certificate - DEBUG - v3 train: 0.051441 at step 9500 (best=0.050747)
+2026-12-08 09:48:21,062 - fossil.certificate - INFO - Track loss: 17.5636920929
+2026-12-08 09:48:21,439 - fossil.certificate - INFO - Loss is 0.0494106300
+2026-12-08 09:48:21,439 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 09:48:21,439 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 09:48:21,451 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 09:48:21,451 - fossil.scenapp - INFO - V3 best loss: 0.0507474840
+2026-12-08 09:48:21,451 - fossil.scenapp - INFO - Previous V1 best: 0.0494106300
+2026-12-08 09:48:21,451 - fossil.scenapp - DEBUG - Param delta (rel): 1.949051e+01 / 6.557597e-02
+2026-12-08 09:48:21,462 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (33 supps)
+2026-12-08 09:48:21,462 - fossil.scenapp - INFO - Iteration: 140
+2026-12-08 09:48:21,462 - fossil.scenapp - INFO - Current loss: 0.0494106300
+2026-12-08 09:48:21,580 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 09:48:21,582 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 09:48:22,122 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 09:48:36,668 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 09:48:36,668 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 09:48:36,668 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 09:48:36,668 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 09:48:37,063 - fossil.certificate - DEBUG - v3 train: 0.052380 at step 0 (best=0.052380)
+2026-12-08 09:51:41,568 - fossil.certificate - DEBUG - v3 train: 0.052877 at step 500 (best=0.050804)
+2026-12-08 09:54:41,504 - fossil.certificate - DEBUG - v3 train: 0.054474 at step 1000 (best=0.050804)
+2026-12-08 09:57:38,551 - fossil.certificate - DEBUG - v3 train: 0.051818 at step 1500 (best=0.050804)
+2026-12-08 10:00:30,309 - fossil.certificate - DEBUG - v3 train: 0.051190 at step 2000 (best=0.050760)
+2026-12-08 10:03:20,625 - fossil.certificate - DEBUG - v3 train: 0.053044 at step 2500 (best=0.050760)
+2026-12-08 10:06:09,108 - fossil.certificate - DEBUG - v3 train: 0.050979 at step 3000 (best=0.050760)
+2026-12-08 10:09:20,829 - fossil.certificate - DEBUG - v3 train: 0.055143 at step 3500 (best=0.050741)
+2026-12-08 10:12:24,108 - fossil.certificate - DEBUG - v3 train: 0.051555 at step 4000 (best=0.050741)
+2026-12-08 10:15:41,673 - fossil.certificate - DEBUG - v3 train: 0.051644 at step 4500 (best=0.050741)
+2026-12-08 10:19:00,562 - fossil.certificate - DEBUG - v3 train: 0.052937 at step 5000 (best=0.050741)
+2026-12-08 10:22:06,635 - fossil.certificate - DEBUG - v3 train: 0.052186 at step 5500 (best=0.050741)
+2026-12-08 10:24:54,148 - fossil.certificate - DEBUG - v3 train: 0.052518 at step 6000 (best=0.050741)
+2026-12-08 10:27:36,926 - fossil.certificate - DEBUG - v3 train: 0.051461 at step 6500 (best=0.050741)
+2026-12-08 10:30:58,346 - fossil.certificate - DEBUG - v3 train: 0.051522 at step 7000 (best=0.050741)
+2026-12-08 10:34:45,845 - fossil.certificate - DEBUG - v3 train: 0.053642 at step 7500 (best=0.050741)
+2026-12-08 10:38:42,798 - fossil.certificate - DEBUG - v3 train: 0.051397 at step 8000 (best=0.050741)
+2026-12-08 10:42:26,456 - fossil.certificate - DEBUG - v3 train: 0.051111 at step 8500 (best=0.050741)
+2026-12-08 10:46:13,303 - fossil.certificate - DEBUG - v3 train: 0.051828 at step 9000 (best=0.050741)
+2026-12-08 10:50:10,432 - fossil.certificate - DEBUG - v3 train: 0.052098 at step 9500 (best=0.050741)
+2026-12-08 10:54:34,992 - fossil.certificate - INFO - Track loss: 17.5636920929
+2026-12-08 10:54:35,562 - fossil.certificate - INFO - Loss is 0.0494106300
+2026-12-08 10:54:35,562 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 10:54:35,562 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 10:54:35,584 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 10:54:35,585 - fossil.scenapp - INFO - V3 best loss: 0.0507414229
+2026-12-08 10:54:35,585 - fossil.scenapp - INFO - Previous V1 best: 0.0494106300
+2026-12-08 10:54:35,586 - fossil.scenapp - DEBUG - Param delta (rel): 1.293641e+01 / 6.867122e-02
+2026-12-08 10:54:35,596 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (33 supps)
+2026-12-08 10:54:35,597 - fossil.scenapp - INFO - Iteration: 141
+2026-12-08 10:54:35,597 - fossil.scenapp - INFO - Current loss: 0.0494106300
+2026-12-08 10:54:35,862 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 10:54:35,864 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 10:54:36,559 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 10:55:00,762 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 10:55:00,762 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 10:55:00,763 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 10:55:00,763 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 10:55:01,384 - fossil.certificate - DEBUG - v3 train: 0.051289 at step 0 (best=0.051289)
+2026-12-08 10:59:05,761 - fossil.certificate - DEBUG - v3 train: 0.051368 at step 500 (best=0.050815)
+2026-12-08 11:02:39,514 - fossil.certificate - DEBUG - v3 train: 0.052097 at step 1000 (best=0.050815)
+2026-12-08 11:05:53,232 - fossil.certificate - DEBUG - v3 train: 0.193188 at step 1500 (best=0.050799)
+2026-12-08 11:09:05,130 - fossil.certificate - DEBUG - v3 train: 0.050871 at step 2000 (best=0.050799)
+2026-12-08 11:13:43,064 - fossil.certificate - DEBUG - v3 train: 0.051727 at step 2500 (best=0.050741)
+2026-12-08 11:19:00,915 - fossil.certificate - DEBUG - v3 train: 0.051200 at step 3000 (best=0.050741)
+2026-12-08 11:22:13,206 - fossil.certificate - DEBUG - v3 train: 0.051276 at step 3500 (best=0.050741)
+2026-12-08 11:26:00,594 - fossil.certificate - DEBUG - v3 train: 0.050984 at step 4000 (best=0.050741)
+2026-12-08 11:29:36,217 - fossil.certificate - DEBUG - v3 train: 0.050854 at step 4500 (best=0.050741)
+2026-12-08 11:33:15,233 - fossil.certificate - DEBUG - v3 train: 0.051183 at step 5000 (best=0.050741)
+2026-12-08 11:36:32,005 - fossil.certificate - DEBUG - v3 train: 0.051393 at step 5500 (best=0.050741)
+2026-12-08 11:40:17,353 - fossil.certificate - DEBUG - v3 train: 0.051114 at step 6000 (best=0.050741)
+2026-12-08 11:44:20,066 - fossil.certificate - DEBUG - v3 train: 0.051463 at step 6500 (best=0.050741)
+2026-12-08 11:48:13,927 - fossil.certificate - DEBUG - v3 train: 0.051477 at step 7000 (best=0.050741)
+2026-12-08 11:51:43,906 - fossil.certificate - DEBUG - v3 train: 0.052311 at step 7500 (best=0.050741)
+2026-12-08 11:55:03,188 - fossil.certificate - DEBUG - v3 train: 0.051356 at step 8000 (best=0.050741)
+2026-12-08 11:58:05,696 - fossil.certificate - DEBUG - v3 train: 0.053057 at step 8500 (best=0.050737)
+2026-12-08 12:01:21,268 - fossil.certificate - DEBUG - v3 train: 0.051876 at step 9000 (best=0.050737)
+2026-12-08 12:04:48,679 - fossil.certificate - DEBUG - v3 train: 0.068518 at step 9500 (best=0.050731)
+2026-12-08 12:10:16,226 - fossil.certificate - INFO - Track loss: 17.5636920929
+2026-12-08 12:10:17,151 - fossil.certificate - INFO - Loss is 0.0494106300
+2026-12-08 12:10:17,152 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 12:10:17,152 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 12:10:17,187 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 12:10:17,188 - fossil.scenapp - INFO - V3 best loss: 0.0507313311
+2026-12-08 12:10:17,189 - fossil.scenapp - INFO - Previous V1 best: 0.0494106300
+2026-12-08 12:10:17,191 - fossil.scenapp - DEBUG - Param delta (rel): 1.050768e+01 / 6.519584e-02
+2026-12-08 12:10:17,232 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (34 supps)
+2026-12-08 12:10:17,234 - fossil.scenapp - INFO - Iteration: 142
+2026-12-08 12:10:17,234 - fossil.scenapp - INFO - Current loss: 0.0494106300
+2026-12-08 12:10:17,828 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 12:10:17,833 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 12:10:18,948 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 12:10:51,191 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 12:10:51,191 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 12:10:51,191 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 12:10:51,191 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 12:10:51,605 - fossil.certificate - DEBUG - v3 train: 0.051057 at step 0 (best=0.051057)
+2026-12-08 12:16:36,879 - fossil.certificate - DEBUG - v3 train: 0.051842 at step 500 (best=0.050759)
+2026-12-08 12:21:06,959 - fossil.certificate - DEBUG - v3 train: 0.051574 at step 1000 (best=0.050759)
+2026-12-08 12:24:40,993 - fossil.certificate - DEBUG - v3 train: 0.050948 at step 1500 (best=0.050759)
+2026-12-08 12:28:00,143 - fossil.certificate - DEBUG - v3 train: 0.051464 at step 2000 (best=0.050759)
+2026-12-08 12:31:07,678 - fossil.certificate - DEBUG - v3 train: 0.054023 at step 2500 (best=0.050759)
+2026-12-08 12:34:13,506 - fossil.certificate - DEBUG - v3 train: 0.051203 at step 3000 (best=0.050759)
+2026-12-08 12:37:22,021 - fossil.certificate - DEBUG - v3 train: 0.051073 at step 3500 (best=0.050759)
+2026-12-08 12:41:07,606 - fossil.certificate - DEBUG - v3 train: 0.051069 at step 4000 (best=0.050759)
+2026-12-08 12:44:37,390 - fossil.certificate - DEBUG - v3 train: 0.051432 at step 4500 (best=0.050732)
+2026-12-08 12:48:06,430 - fossil.certificate - DEBUG - v3 train: 0.051480 at step 5000 (best=0.050732)
+2026-12-08 12:51:28,222 - fossil.certificate - DEBUG - v3 train: 0.051441 at step 5500 (best=0.050732)
+2026-12-08 12:54:40,494 - fossil.certificate - DEBUG - v3 train: 0.051337 at step 6000 (best=0.050732)
+2026-12-08 12:58:54,522 - fossil.certificate - DEBUG - v3 train: 0.071481 at step 6500 (best=0.050732)
+2026-12-08 13:02:19,222 - fossil.certificate - DEBUG - v3 train: 0.051492 at step 7000 (best=0.050732)
+2026-12-08 13:05:19,694 - fossil.certificate - DEBUG - v3 train: 0.050952 at step 7500 (best=0.050732)
+2026-12-08 13:09:09,695 - fossil.certificate - DEBUG - v3 train: 0.051771 at step 8000 (best=0.050732)
+2026-12-08 13:13:28,429 - fossil.certificate - DEBUG - v3 train: 0.052105 at step 8500 (best=0.050732)
+2026-12-08 13:17:22,816 - fossil.certificate - DEBUG - v3 train: 0.051325 at step 9000 (best=0.050732)
+2026-12-08 13:20:37,325 - fossil.certificate - DEBUG - v3 train: 0.051028 at step 9500 (best=0.050732)
+2026-12-08 13:23:59,857 - fossil.certificate - INFO - Track loss: 17.5636920929
+2026-12-08 13:24:00,259 - fossil.certificate - INFO - Loss is 0.0494106300
+2026-12-08 13:24:00,259 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 13:24:00,259 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 13:24:00,271 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 13:24:00,271 - fossil.scenapp - INFO - V3 best loss: 0.0507320203
+2026-12-08 13:24:00,272 - fossil.scenapp - INFO - Previous V1 best: 0.0494106300
+2026-12-08 13:24:00,272 - fossil.scenapp - DEBUG - Param delta (rel): 8.796871e+00 / 6.752061e-02
+2026-12-08 13:24:00,282 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (34 supps)
+2026-12-08 13:24:00,282 - fossil.scenapp - INFO - Iteration: 143
+2026-12-08 13:24:00,282 - fossil.scenapp - INFO - Current loss: 0.0494106300
+2026-12-08 13:24:00,409 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 13:24:00,410 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 13:24:00,931 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 13:24:16,579 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 13:24:16,580 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 13:24:16,580 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 13:24:16,580 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 13:24:17,000 - fossil.certificate - DEBUG - v3 train: 0.054890 at step 0 (best=0.054890)
+2026-12-08 13:27:23,498 - fossil.certificate - DEBUG - v3 train: 0.053126 at step 500 (best=0.050791)
+2026-12-08 13:30:31,290 - fossil.certificate - DEBUG - v3 train: 0.051160 at step 1000 (best=0.050765)
+2026-12-08 13:33:34,224 - fossil.certificate - DEBUG - v3 train: 0.050964 at step 1500 (best=0.050759)
+2026-12-08 13:36:32,213 - fossil.certificate - DEBUG - v3 train: 0.051197 at step 2000 (best=0.050759)
+2026-12-08 13:39:35,769 - fossil.certificate - DEBUG - v3 train: 0.051992 at step 2500 (best=0.050759)
+2026-12-08 13:42:27,529 - fossil.certificate - DEBUG - v3 train: 0.051403 at step 3000 (best=0.050759)
+2026-12-08 13:45:44,985 - fossil.certificate - DEBUG - v3 train: 0.051182 at step 3500 (best=0.050759)
+2026-12-08 13:49:15,592 - fossil.certificate - DEBUG - v3 train: 0.052055 at step 4000 (best=0.050758)
+2026-12-08 13:52:33,636 - fossil.certificate - DEBUG - v3 train: 0.052153 at step 4500 (best=0.050758)
+2026-12-08 13:55:51,841 - fossil.certificate - DEBUG - v3 train: 0.050866 at step 5000 (best=0.050737)
+2026-12-08 13:59:00,120 - fossil.certificate - DEBUG - v3 train: 0.051067 at step 5500 (best=0.050737)
+2026-12-08 14:02:03,232 - fossil.certificate - DEBUG - v3 train: 0.051249 at step 6000 (best=0.050737)
+2026-12-08 14:06:45,599 - fossil.certificate - DEBUG - v3 train: 0.051396 at step 6500 (best=0.050737)
+2026-12-08 14:11:31,215 - fossil.certificate - DEBUG - v3 train: 0.051626 at step 7000 (best=0.050737)
+2026-12-08 14:14:58,384 - fossil.certificate - DEBUG - v3 train: 0.054270 at step 7500 (best=0.050737)
+2026-12-08 14:18:07,341 - fossil.certificate - DEBUG - v3 train: 0.051367 at step 8000 (best=0.050737)
+2026-12-08 14:21:06,788 - fossil.certificate - DEBUG - v3 train: 0.054827 at step 8500 (best=0.050737)
+2026-12-08 14:24:17,730 - fossil.certificate - DEBUG - v3 train: 0.051024 at step 9000 (best=0.050737)
+2026-12-08 14:27:19,545 - fossil.certificate - DEBUG - v3 train: 0.051052 at step 9500 (best=0.050737)
+2026-12-08 14:30:35,237 - fossil.certificate - INFO - Track loss: 17.5636920929
+2026-12-08 14:30:35,578 - fossil.certificate - INFO - Loss is 0.0494106300
+2026-12-08 14:30:35,578 - fossil.certificate - DEBUG - 1 - loss: 0.04941
+2026-12-08 14:30:35,578 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 14:30:35,591 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 14:30:35,591 - fossil.scenapp - INFO - V3 best loss: 0.0507368706
+2026-12-08 14:30:35,592 - fossil.scenapp - INFO - Previous V1 best: 0.0494106300
+2026-12-08 14:30:35,592 - fossil.scenapp - DEBUG - Param delta (rel): 9.955421e+00 / 6.568980e-02
+2026-12-08 14:30:35,603 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (34 supps)
+2026-12-08 14:30:35,603 - fossil.scenapp - INFO - Iteration: 144
+2026-12-08 14:30:35,603 - fossil.scenapp - INFO - Current loss: 0.0494106300
+2026-12-08 14:30:35,721 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 14:30:35,722 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 14:30:36,859 - fossil.certificate - INFO - State sol at iteration 2
+2026-12-08 14:30:45,594 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 14:30:45,595 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 14:30:45,595 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 14:30:45,595 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 14:30:45,944 - fossil.certificate - DEBUG - v3 train: 0.055322 at step 0 (best=0.055322)
+2026-12-08 14:33:43,689 - fossil.certificate - DEBUG - v3 train: 0.051512 at step 500 (best=0.050969)
+2026-12-08 14:36:32,486 - fossil.certificate - DEBUG - v3 train: 0.053473 at step 1000 (best=0.050754)
+2026-12-08 14:39:14,467 - fossil.certificate - DEBUG - v3 train: 0.051506 at step 1500 (best=0.050754)
+2026-12-08 14:42:16,886 - fossil.certificate - DEBUG - v3 train: 0.053881 at step 2000 (best=0.050754)
+2026-12-08 14:46:57,883 - fossil.certificate - DEBUG - v3 train: 0.050999 at step 2500 (best=0.050754)
+2026-12-08 14:51:20,567 - fossil.certificate - DEBUG - v3 train: 0.051330 at step 3000 (best=0.050754)
+2026-12-08 14:54:34,192 - fossil.certificate - DEBUG - v3 train: 0.051766 at step 3500 (best=0.050754)
+2026-12-08 14:57:41,248 - fossil.certificate - DEBUG - v3 train: 0.051182 at step 4000 (best=0.050754)
+2026-12-08 15:00:36,505 - fossil.certificate - DEBUG - v3 train: 0.052424 at step 4500 (best=0.050754)
+2026-12-08 15:03:44,181 - fossil.certificate - DEBUG - v3 train: 0.051049 at step 5000 (best=0.050741)
+2026-12-08 15:06:48,283 - fossil.certificate - DEBUG - v3 train: 0.051376 at step 5500 (best=0.050741)
+2026-12-08 15:09:48,749 - fossil.certificate - DEBUG - v3 train: 0.051362 at step 6000 (best=0.050741)
+2026-12-08 15:12:49,065 - fossil.certificate - DEBUG - v3 train: 0.051560 at step 6500 (best=0.050741)
+2026-12-08 15:15:50,166 - fossil.certificate - DEBUG - v3 train: 0.051613 at step 7000 (best=0.050741)
+2026-12-08 15:18:48,845 - fossil.certificate - DEBUG - v3 train: 0.052537 at step 7500 (best=0.050741)
+2026-12-08 15:22:21,423 - fossil.certificate - DEBUG - v3 train: 0.052715 at step 8000 (best=0.050741)
+2026-12-08 15:27:31,089 - fossil.certificate - DEBUG - v3 train: 0.051610 at step 8500 (best=0.050741)
+2026-12-08 15:31:42,574 - fossil.certificate - DEBUG - v3 train: 0.051294 at step 9000 (best=0.050741)
+2026-12-08 15:34:45,139 - fossil.certificate - DEBUG - v3 train: 0.051351 at step 9500 (best=0.050741)
+2026-12-08 15:37:57,054 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-08 15:37:57,792 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-08 15:37:57,792 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 15:37:57,792 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 15:37:57,808 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 15:37:57,809 - fossil.scenapp - INFO - V3 best loss: 0.0507412665
+2026-12-08 15:37:57,809 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-08 15:37:57,809 - fossil.scenapp - DEBUG - Param delta (rel): 6.527383e+00 / 6.709123e-02
+2026-12-08 15:37:57,820 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-08 15:37:57,820 - fossil.scenapp - INFO - Iteration: 145
+2026-12-08 15:37:57,820 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-08 15:37:57,920 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 15:37:57,922 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 15:37:58,467 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 15:38:08,886 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 15:38:08,887 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 15:38:08,887 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 15:38:08,887 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 15:38:09,279 - fossil.certificate - DEBUG - v3 train: 0.055056 at step 0 (best=0.055056)
+2026-12-08 15:41:05,659 - fossil.certificate - DEBUG - v3 train: 0.051164 at step 500 (best=0.050818)
+2026-12-08 15:44:03,083 - fossil.certificate - DEBUG - v3 train: 0.051705 at step 1000 (best=0.050728)
+2026-12-08 15:47:00,257 - fossil.certificate - DEBUG - v3 train: 0.051293 at step 1500 (best=0.050728)
+2026-12-08 15:50:03,560 - fossil.certificate - DEBUG - v3 train: 0.051868 at step 2000 (best=0.050728)
+2026-12-08 15:53:44,859 - fossil.certificate - DEBUG - v3 train: 0.051071 at step 2500 (best=0.050728)
+2026-12-08 15:57:40,890 - fossil.certificate - DEBUG - v3 train: 0.050954 at step 3000 (best=0.050728)
+2026-12-08 16:02:10,961 - fossil.certificate - DEBUG - v3 train: 0.057207 at step 3500 (best=0.050728)
+2026-12-08 16:06:08,205 - fossil.certificate - DEBUG - v3 train: 0.050959 at step 4000 (best=0.050728)
+2026-12-08 16:10:00,360 - fossil.certificate - DEBUG - v3 train: 0.051247 at step 4500 (best=0.050728)
+2026-12-08 16:13:48,142 - fossil.certificate - DEBUG - v3 train: 0.051000 at step 5000 (best=0.050728)
+2026-12-08 16:17:42,447 - fossil.certificate - DEBUG - v3 train: 0.051136 at step 5500 (best=0.050728)
+2026-12-08 16:21:43,314 - fossil.certificate - DEBUG - v3 train: 0.051603 at step 6000 (best=0.050728)
+2026-12-08 16:25:44,824 - fossil.certificate - DEBUG - v3 train: 0.051085 at step 6500 (best=0.050728)
+2026-12-08 16:29:32,281 - fossil.certificate - DEBUG - v3 train: 0.051105 at step 7000 (best=0.050728)
+2026-12-08 16:33:12,275 - fossil.certificate - DEBUG - v3 train: 0.055352 at step 7500 (best=0.050728)
+2026-12-08 16:36:52,860 - fossil.certificate - DEBUG - v3 train: 0.052139 at step 8000 (best=0.050728)
+2026-12-08 16:40:21,638 - fossil.certificate - DEBUG - v3 train: 0.051277 at step 8500 (best=0.050728)
+2026-12-08 16:43:23,515 - fossil.certificate - DEBUG - v3 train: 0.052297 at step 9000 (best=0.050728)
+2026-12-08 16:46:34,247 - fossil.certificate - DEBUG - v3 train: 0.051139 at step 9500 (best=0.050728)
+2026-12-08 16:50:05,775 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-08 16:50:06,408 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-08 16:50:06,409 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 16:50:06,409 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 16:50:06,425 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 16:50:06,426 - fossil.scenapp - INFO - V3 best loss: 0.0507057272
+2026-12-08 16:50:06,426 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-08 16:50:06,427 - fossil.scenapp - DEBUG - Param delta (rel): 7.369929e+00 / 6.815121e-02
+2026-12-08 16:50:06,438 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-08 16:50:06,438 - fossil.scenapp - INFO - Iteration: 146
+2026-12-08 16:50:06,438 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-08 16:50:06,920 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 16:50:06,923 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 16:50:07,723 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 16:50:26,198 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 16:50:26,199 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 16:50:26,199 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 16:50:26,199 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 16:50:26,701 - fossil.certificate - DEBUG - v3 train: 0.051718 at step 0 (best=0.051718)
+2026-12-08 16:54:13,894 - fossil.certificate - DEBUG - v3 train: 0.051027 at step 500 (best=0.050839)
+2026-12-08 16:57:57,780 - fossil.certificate - DEBUG - v3 train: 0.050957 at step 1000 (best=0.050839)
+2026-12-08 17:02:15,414 - fossil.certificate - DEBUG - v3 train: 0.052809 at step 1500 (best=0.050839)
+2026-12-08 17:07:28,359 - fossil.certificate - DEBUG - v3 train: 0.051414 at step 2000 (best=0.050839)
+2026-12-08 17:12:08,859 - fossil.certificate - DEBUG - v3 train: 0.051049 at step 2500 (best=0.050839)
+2026-12-08 17:16:13,795 - fossil.certificate - DEBUG - v3 train: 0.054673 at step 3000 (best=0.050839)
+2026-12-08 17:20:04,717 - fossil.certificate - DEBUG - v3 train: 0.051918 at step 3500 (best=0.050839)
+2026-12-08 17:23:48,260 - fossil.certificate - DEBUG - v3 train: 0.055070 at step 4000 (best=0.050839)
+2026-12-08 17:27:40,090 - fossil.certificate - DEBUG - v3 train: 0.051079 at step 4500 (best=0.050839)
+2026-12-08 17:30:43,933 - fossil.certificate - DEBUG - v3 train: 0.057141 at step 5000 (best=0.050839)
+2026-12-08 17:33:27,591 - fossil.certificate - DEBUG - v3 train: 0.051251 at step 5500 (best=0.050839)
+2026-12-08 17:36:16,132 - fossil.certificate - DEBUG - v3 train: 0.050865 at step 6000 (best=0.050839)
+2026-12-08 17:39:01,302 - fossil.certificate - DEBUG - v3 train: 0.050977 at step 6500 (best=0.050808)
+2026-12-08 17:41:57,158 - fossil.certificate - DEBUG - v3 train: 0.051115 at step 7000 (best=0.050808)
+2026-12-08 17:45:41,925 - fossil.certificate - DEBUG - v3 train: 0.051396 at step 7500 (best=0.050808)
+2026-12-08 17:49:22,143 - fossil.certificate - DEBUG - v3 train: 0.051103 at step 8000 (best=0.050808)
+2026-12-08 17:52:19,070 - fossil.certificate - DEBUG - v3 train: 0.051838 at step 8500 (best=0.050808)
+2026-12-08 17:55:10,504 - fossil.certificate - DEBUG - v3 train: 0.050980 at step 9000 (best=0.050808)
+2026-12-08 17:57:55,270 - fossil.certificate - DEBUG - v3 train: 0.051615 at step 9500 (best=0.050808)
+2026-12-08 18:00:58,330 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-08 18:00:58,983 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-08 18:00:58,983 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 18:00:58,983 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 18:00:58,996 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 18:00:58,996 - fossil.scenapp - INFO - V3 best loss: 0.0508078039
+2026-12-08 18:00:58,997 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-08 18:00:58,997 - fossil.scenapp - DEBUG - Param delta (rel): 1.067374e+01 / 6.730866e-02
+2026-12-08 18:00:59,008 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-08 18:00:59,008 - fossil.scenapp - INFO - Iteration: 147
+2026-12-08 18:00:59,008 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-08 18:00:59,108 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 18:00:59,109 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 18:00:59,639 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 18:01:10,827 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 18:01:10,827 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 18:01:10,827 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 18:01:10,827 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 18:01:11,178 - fossil.certificate - DEBUG - v3 train: 0.051084 at step 0 (best=0.051084)
+2026-12-08 18:03:59,762 - fossil.certificate - DEBUG - v3 train: 0.051291 at step 500 (best=0.050782)
+2026-12-08 18:06:46,618 - fossil.certificate - DEBUG - v3 train: 0.051081 at step 1000 (best=0.050782)
+2026-12-08 18:09:31,116 - fossil.certificate - DEBUG - v3 train: 0.051139 at step 1500 (best=0.050782)
+2026-12-08 18:12:19,080 - fossil.certificate - DEBUG - v3 train: 0.051075 at step 2000 (best=0.050782)
+2026-12-08 18:15:22,521 - fossil.certificate - DEBUG - v3 train: 0.277141 at step 2500 (best=0.050756)
+2026-12-08 18:18:11,848 - fossil.certificate - DEBUG - v3 train: 0.051091 at step 3000 (best=0.050756)
+2026-12-08 18:20:59,734 - fossil.certificate - DEBUG - v3 train: 0.051213 at step 3500 (best=0.050756)
+2026-12-08 18:23:51,597 - fossil.certificate - DEBUG - v3 train: 0.053883 at step 4000 (best=0.050756)
+2026-12-08 18:26:45,142 - fossil.certificate - DEBUG - v3 train: 0.051060 at step 4500 (best=0.050756)
+2026-12-08 18:30:37,112 - fossil.certificate - DEBUG - v3 train: 0.051684 at step 5000 (best=0.050756)
+2026-12-08 18:34:25,083 - fossil.certificate - DEBUG - v3 train: 0.052313 at step 5500 (best=0.050756)
+2026-12-08 18:38:05,349 - fossil.certificate - DEBUG - v3 train: 0.051324 at step 6000 (best=0.050756)
+2026-12-08 18:41:49,192 - fossil.certificate - DEBUG - v3 train: 0.051205 at step 6500 (best=0.050756)
+2026-12-08 18:45:38,330 - fossil.certificate - DEBUG - v3 train: 0.052642 at step 7000 (best=0.050756)
+2026-12-08 18:49:54,589 - fossil.certificate - DEBUG - v3 train: 0.057296 at step 7500 (best=0.050756)
+2026-12-08 18:53:39,339 - fossil.certificate - DEBUG - v3 train: 0.051242 at step 8000 (best=0.050753)
+2026-12-08 18:57:35,980 - fossil.certificate - DEBUG - v3 train: 0.051259 at step 8500 (best=0.050753)
+2026-12-08 19:01:58,352 - fossil.certificate - DEBUG - v3 train: 0.051426 at step 9000 (best=0.050706)
+2026-12-08 19:05:21,278 - fossil.certificate - DEBUG - v3 train: 0.053098 at step 9500 (best=0.050706)
+2026-12-08 19:09:04,920 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-08 19:09:05,616 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-08 19:09:05,617 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 19:09:05,617 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 19:09:05,645 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 19:09:05,645 - fossil.scenapp - INFO - V3 best loss: 0.0507056229
+2026-12-08 19:09:05,646 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-08 19:09:05,647 - fossil.scenapp - DEBUG - Param delta (rel): 1.129824e+01 / 6.357114e-02
+2026-12-08 19:09:05,659 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-08 19:09:05,660 - fossil.scenapp - INFO - Iteration: 148
+2026-12-08 19:09:05,660 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-08 19:09:06,046 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 19:09:06,048 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 19:09:06,880 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 19:09:20,504 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 19:09:20,504 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 19:09:20,504 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 19:09:20,504 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 19:09:20,847 - fossil.certificate - DEBUG - v3 train: 0.051935 at step 0 (best=0.051935)
+2026-12-08 19:12:55,730 - fossil.certificate - DEBUG - v3 train: 0.053351 at step 500 (best=0.050733)
+2026-12-08 19:16:50,116 - fossil.certificate - DEBUG - v3 train: 0.051592 at step 1000 (best=0.050733)
+2026-12-08 19:20:32,001 - fossil.certificate - DEBUG - v3 train: 0.051110 at step 1500 (best=0.050733)
+2026-12-08 19:24:19,130 - fossil.certificate - DEBUG - v3 train: 0.050974 at step 2000 (best=0.050718)
+2026-12-08 19:27:59,022 - fossil.certificate - DEBUG - v3 train: 0.050906 at step 2500 (best=0.050718)
+2026-12-08 19:31:52,968 - fossil.certificate - DEBUG - v3 train: 0.051362 at step 3000 (best=0.050718)
+2026-12-08 19:35:37,682 - fossil.certificate - DEBUG - v3 train: 0.051209 at step 3500 (best=0.050718)
+2026-12-08 19:39:16,610 - fossil.certificate - DEBUG - v3 train: 0.051502 at step 4000 (best=0.050718)
+2026-12-08 19:42:59,669 - fossil.certificate - DEBUG - v3 train: 0.051599 at step 4500 (best=0.050718)
+2026-12-08 19:46:46,700 - fossil.certificate - DEBUG - v3 train: 0.051120 at step 5000 (best=0.050718)
+2026-12-08 19:50:34,188 - fossil.certificate - DEBUG - v3 train: 0.056701 at step 5500 (best=0.050718)
+2026-12-08 19:54:42,802 - fossil.certificate - DEBUG - v3 train: 0.051838 at step 6000 (best=0.050718)
+2026-12-08 19:58:35,953 - fossil.certificate - DEBUG - v3 train: 0.051429 at step 6500 (best=0.050718)
+2026-12-08 20:02:33,609 - fossil.certificate - DEBUG - v3 train: 0.051228 at step 7000 (best=0.050718)
+2026-12-08 20:06:36,754 - fossil.certificate - DEBUG - v3 train: 0.051046 at step 7500 (best=0.050718)
+2026-12-08 20:10:24,206 - fossil.certificate - DEBUG - v3 train: 0.051453 at step 8000 (best=0.050718)
+2026-12-08 20:14:10,956 - fossil.certificate - DEBUG - v3 train: 0.051453 at step 8500 (best=0.050718)
+2026-12-08 20:17:59,410 - fossil.certificate - DEBUG - v3 train: 0.051871 at step 9000 (best=0.050718)
+2026-12-08 20:21:42,126 - fossil.certificate - DEBUG - v3 train: 0.053348 at step 9500 (best=0.050718)
+2026-12-08 20:25:48,254 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-08 20:25:48,636 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-08 20:25:48,636 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 20:25:48,636 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 20:25:48,651 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 20:25:48,651 - fossil.scenapp - INFO - V3 best loss: 0.0507182665
+2026-12-08 20:25:48,651 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-08 20:25:48,652 - fossil.scenapp - DEBUG - Param delta (rel): 7.927035e+00 / 6.775499e-02
+2026-12-08 20:25:48,663 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-08 20:25:48,664 - fossil.scenapp - INFO - Iteration: 149
+2026-12-08 20:25:48,664 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-08 20:25:48,777 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 20:25:48,777 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 20:25:49,347 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 20:26:01,570 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 20:26:01,570 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 20:26:01,571 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 20:26:01,571 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 20:26:01,915 - fossil.certificate - DEBUG - v3 train: 0.051231 at step 0 (best=0.051231)
+2026-12-08 20:29:45,054 - fossil.certificate - DEBUG - v3 train: 0.051213 at step 500 (best=0.050821)
+2026-12-08 20:33:37,737 - fossil.certificate - DEBUG - v3 train: 0.051513 at step 1000 (best=0.050820)
+2026-12-08 20:37:20,869 - fossil.certificate - DEBUG - v3 train: 0.051992 at step 1500 (best=0.050820)
+2026-12-08 20:41:24,105 - fossil.certificate - DEBUG - v3 train: 0.052533 at step 2000 (best=0.050820)
+2026-12-08 20:44:26,567 - fossil.certificate - DEBUG - v3 train: 0.051420 at step 2500 (best=0.050797)
+2026-12-08 20:47:25,625 - fossil.certificate - DEBUG - v3 train: 0.050967 at step 3000 (best=0.050797)
+2026-12-08 20:50:21,891 - fossil.certificate - DEBUG - v3 train: 0.050876 at step 3500 (best=0.050797)
+2026-12-08 20:53:34,763 - fossil.certificate - DEBUG - v3 train: 0.051310 at step 4000 (best=0.050797)
+2026-12-08 20:56:32,426 - fossil.certificate - DEBUG - v3 train: 0.051341 at step 4500 (best=0.050797)
+2026-12-08 20:59:30,800 - fossil.certificate - DEBUG - v3 train: 0.051264 at step 5000 (best=0.050797)
+2026-12-08 21:02:29,056 - fossil.certificate - DEBUG - v3 train: 0.051622 at step 5500 (best=0.050797)
+2026-12-08 21:05:24,342 - fossil.certificate - DEBUG - v3 train: 0.052371 at step 6000 (best=0.050797)
+2026-12-08 21:08:16,489 - fossil.certificate - DEBUG - v3 train: 0.053355 at step 6500 (best=0.050797)
+2026-12-08 21:11:20,569 - fossil.certificate - DEBUG - v3 train: 0.052120 at step 7000 (best=0.050797)
+2026-12-08 21:15:50,816 - fossil.certificate - DEBUG - v3 train: 0.050955 at step 7500 (best=0.050797)
+2026-12-08 21:19:56,920 - fossil.certificate - DEBUG - v3 train: 0.051000 at step 8000 (best=0.050783)
+2026-12-08 21:23:41,851 - fossil.certificate - DEBUG - v3 train: 0.051620 at step 8500 (best=0.050783)
+2026-12-08 21:27:31,957 - fossil.certificate - DEBUG - v3 train: 0.051235 at step 9000 (best=0.050783)
+2026-12-08 21:31:28,861 - fossil.certificate - DEBUG - v3 train: 0.051607 at step 9500 (best=0.050783)
+2026-12-08 21:35:21,245 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-08 21:35:21,688 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-08 21:35:21,689 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 21:35:21,689 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 21:35:21,705 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 21:35:21,706 - fossil.scenapp - INFO - V3 best loss: 0.0507832281
+2026-12-08 21:35:21,706 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-08 21:35:21,706 - fossil.scenapp - DEBUG - Param delta (rel): 1.618554e+01 / 6.991843e-02
+2026-12-08 21:35:21,718 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-08 21:35:21,719 - fossil.scenapp - INFO - Iteration: 150
+2026-12-08 21:35:21,719 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-08 21:36:15,820 - fossil.scenapp - INFO - Checkpoint saved [periodic]: checkpoints/invpend10_latest.pt (iter 150)
+2026-12-08 21:36:15,822 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 21:36:15,825 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 21:36:16,673 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 21:36:38,671 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 21:36:38,671 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 21:36:38,671 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 21:36:38,671 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 21:36:39,232 - fossil.certificate - DEBUG - v3 train: 0.051185 at step 0 (best=0.051185)
+2026-12-08 21:40:17,378 - fossil.certificate - DEBUG - v3 train: 0.051329 at step 500 (best=0.050984)
+2026-12-08 21:44:09,700 - fossil.certificate - DEBUG - v3 train: 0.051860 at step 1000 (best=0.050894)
+2026-12-08 21:47:58,103 - fossil.certificate - DEBUG - v3 train: 0.051151 at step 1500 (best=0.050747)
+2026-12-08 21:51:38,234 - fossil.certificate - DEBUG - v3 train: 0.051492 at step 2000 (best=0.050747)
+2026-12-08 21:55:24,630 - fossil.certificate - DEBUG - v3 train: 0.051298 at step 2500 (best=0.050747)
+2026-12-08 21:59:03,912 - fossil.certificate - DEBUG - v3 train: 0.051776 at step 3000 (best=0.050747)
+2026-12-08 22:02:45,956 - fossil.certificate - DEBUG - v3 train: 0.051413 at step 3500 (best=0.050747)
+2026-12-08 22:06:33,737 - fossil.certificate - DEBUG - v3 train: 0.059104 at step 4000 (best=0.050747)
+2026-12-08 22:10:14,561 - fossil.certificate - DEBUG - v3 train: 0.052007 at step 4500 (best=0.050747)
+2026-12-08 22:14:04,299 - fossil.certificate - DEBUG - v3 train: 0.052130 at step 5000 (best=0.050747)
+2026-12-08 22:17:50,251 - fossil.certificate - DEBUG - v3 train: 0.051191 at step 5500 (best=0.050747)
+2026-12-08 22:22:06,993 - fossil.certificate - DEBUG - v3 train: 0.053239 at step 6000 (best=0.050747)
+2026-12-08 22:26:08,316 - fossil.certificate - DEBUG - v3 train: 0.051100 at step 6500 (best=0.050747)
+2026-12-08 22:29:56,681 - fossil.certificate - DEBUG - v3 train: 0.051022 at step 7000 (best=0.050747)
+2026-12-08 22:33:50,693 - fossil.certificate - DEBUG - v3 train: 0.054450 at step 7500 (best=0.050747)
+2026-12-08 22:37:32,312 - fossil.certificate - DEBUG - v3 train: 0.051192 at step 8000 (best=0.050733)
+2026-12-08 22:41:18,230 - fossil.certificate - DEBUG - v3 train: 0.051338 at step 8500 (best=0.050733)
+2026-12-08 22:44:58,493 - fossil.certificate - DEBUG - v3 train: 0.079147 at step 9000 (best=0.050733)
+2026-12-08 22:48:45,150 - fossil.certificate - DEBUG - v3 train: 0.051480 at step 9500 (best=0.050733)
+2026-12-08 22:52:41,716 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-08 22:52:42,067 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-08 22:52:42,068 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 22:52:42,068 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 22:52:42,080 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-08 22:52:42,080 - fossil.scenapp - INFO - V3 best loss: 0.0507330410
+2026-12-08 22:52:42,080 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-08 22:52:42,080 - fossil.scenapp - DEBUG - Param delta (rel): 1.041350e+01 / 6.642155e-02
+2026-12-08 22:52:42,092 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-08 22:52:42,092 - fossil.scenapp - INFO - Iteration: 151
+2026-12-08 22:52:42,092 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-08 22:52:42,190 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-08 22:52:42,191 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-08 22:52:42,745 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-08 22:53:04,748 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-08 22:53:04,749 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-08 22:53:04,749 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-08 22:53:04,749 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-08 22:53:05,237 - fossil.certificate - DEBUG - v3 train: 0.052470 at step 0 (best=0.052470)
+2026-12-08 22:56:50,792 - fossil.certificate - DEBUG - v3 train: 0.051421 at step 500 (best=0.050821)
+2026-12-08 23:00:29,227 - fossil.certificate - DEBUG - v3 train: 0.051358 at step 1000 (best=0.050821)
+2026-12-08 23:04:13,755 - fossil.certificate - DEBUG - v3 train: 0.051635 at step 1500 (best=0.050821)
+2026-12-08 23:07:58,953 - fossil.certificate - DEBUG - v3 train: 0.051607 at step 2000 (best=0.050821)
+2026-12-08 23:11:49,164 - fossil.certificate - DEBUG - v3 train: 0.060120 at step 2500 (best=0.050821)
+2026-12-08 23:15:36,332 - fossil.certificate - DEBUG - v3 train: 0.051150 at step 3000 (best=0.050821)
+2026-12-08 23:19:17,624 - fossil.certificate - DEBUG - v3 train: 0.053353 at step 3500 (best=0.050820)
+2026-12-08 23:23:01,681 - fossil.certificate - DEBUG - v3 train: 0.051613 at step 4000 (best=0.050820)
+2026-12-08 23:26:48,493 - fossil.certificate - DEBUG - v3 train: 0.053113 at step 4500 (best=0.050743)
+2026-12-08 23:30:46,457 - fossil.certificate - DEBUG - v3 train: 0.051119 at step 5000 (best=0.050743)
+2026-12-08 23:34:32,484 - fossil.certificate - DEBUG - v3 train: 0.051037 at step 5500 (best=0.050743)
+2026-12-08 23:38:20,481 - fossil.certificate - DEBUG - v3 train: 0.052142 at step 6000 (best=0.050743)
+2026-12-08 23:42:00,750 - fossil.certificate - DEBUG - v3 train: 0.051422 at step 6500 (best=0.050743)
+2026-12-08 23:46:15,040 - fossil.certificate - DEBUG - v3 train: 0.051018 at step 7000 (best=0.050743)
+2026-12-08 23:50:05,186 - fossil.certificate - DEBUG - v3 train: 0.053679 at step 7500 (best=0.050743)
+2026-12-08 23:53:43,388 - fossil.certificate - DEBUG - v3 train: 0.051229 at step 8000 (best=0.050743)
+2026-12-08 23:57:27,526 - fossil.certificate - DEBUG - v3 train: 0.053826 at step 8500 (best=0.050743)
+2026-12-09 00:01:13,326 - fossil.certificate - DEBUG - v3 train: 0.051276 at step 9000 (best=0.050743)
+2026-12-09 00:04:51,438 - fossil.certificate - DEBUG - v3 train: 0.052234 at step 9500 (best=0.050743)
+2026-12-09 00:09:38,197 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 00:09:38,649 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 00:09:38,650 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 00:09:38,650 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 00:09:38,662 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 00:09:38,663 - fossil.scenapp - INFO - V3 best loss: 0.0507432073
+2026-12-09 00:09:38,663 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 00:09:38,663 - fossil.scenapp - DEBUG - Param delta (rel): 1.420995e+01 / 6.836875e-02
+2026-12-09 00:09:38,674 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 00:09:38,675 - fossil.scenapp - INFO - Iteration: 152
+2026-12-09 00:09:38,675 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 00:09:38,787 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 00:09:38,788 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 00:09:39,367 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 00:10:14,572 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 00:10:14,572 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 00:10:14,572 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 00:10:14,572 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 00:10:15,057 - fossil.certificate - DEBUG - v3 train: 0.051368 at step 0 (best=0.051368)
+2026-12-09 00:14:18,477 - fossil.certificate - DEBUG - v3 train: 0.051366 at step 500 (best=0.050773)
+2026-12-09 00:18:13,007 - fossil.certificate - DEBUG - v3 train: 0.054112 at step 1000 (best=0.050773)
+2026-12-09 00:21:55,688 - fossil.certificate - DEBUG - v3 train: 0.052107 at step 1500 (best=0.050773)
+2026-12-09 00:25:44,944 - fossil.certificate - DEBUG - v3 train: 0.097941 at step 2000 (best=0.050773)
+2026-12-09 00:29:52,995 - fossil.certificate - DEBUG - v3 train: 0.051204 at step 2500 (best=0.050773)
+2026-12-09 00:33:47,165 - fossil.certificate - DEBUG - v3 train: 0.051500 at step 3000 (best=0.050773)
+2026-12-09 00:38:33,381 - fossil.certificate - DEBUG - v3 train: 0.051624 at step 3500 (best=0.050773)
+2026-12-09 00:42:35,268 - fossil.certificate - DEBUG - v3 train: 0.050957 at step 4000 (best=0.050773)
+2026-12-09 00:46:16,190 - fossil.certificate - DEBUG - v3 train: 0.051258 at step 4500 (best=0.050773)
+2026-12-09 00:50:01,134 - fossil.certificate - DEBUG - v3 train: 0.051024 at step 5000 (best=0.050749)
+2026-12-09 00:53:45,213 - fossil.certificate - DEBUG - v3 train: 0.051356 at step 5500 (best=0.050749)
+2026-12-09 00:57:31,727 - fossil.certificate - DEBUG - v3 train: 0.052758 at step 6000 (best=0.050749)
+2026-12-09 01:01:59,464 - fossil.certificate - DEBUG - v3 train: 0.051168 at step 6500 (best=0.050749)
+2026-12-09 01:06:19,721 - fossil.certificate - DEBUG - v3 train: 0.051668 at step 7000 (best=0.050749)
+2026-12-09 01:10:00,717 - fossil.certificate - DEBUG - v3 train: 0.051083 at step 7500 (best=0.050749)
+2026-12-09 01:13:51,424 - fossil.certificate - DEBUG - v3 train: 0.051134 at step 8000 (best=0.050749)
+2026-12-09 01:17:37,352 - fossil.certificate - DEBUG - v3 train: 0.051560 at step 8500 (best=0.050749)
+2026-12-09 01:21:24,395 - fossil.certificate - DEBUG - v3 train: 0.052132 at step 9000 (best=0.050749)
+2026-12-09 01:25:04,912 - fossil.certificate - DEBUG - v3 train: 0.051128 at step 9500 (best=0.050749)
+2026-12-09 01:28:58,560 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 01:28:59,146 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 01:28:59,147 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 01:28:59,147 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 01:28:59,165 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 01:28:59,166 - fossil.scenapp - INFO - V3 best loss: 0.0507493243
+2026-12-09 01:28:59,166 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 01:28:59,167 - fossil.scenapp - DEBUG - Param delta (rel): 1.713655e+01 / 7.181257e-02
+2026-12-09 01:28:59,178 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 01:28:59,178 - fossil.scenapp - INFO - Iteration: 153
+2026-12-09 01:28:59,179 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 01:28:59,578 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 01:28:59,582 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 01:29:00,368 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 01:29:14,368 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 01:29:14,369 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 01:29:14,369 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 01:29:14,369 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 01:29:15,049 - fossil.certificate - DEBUG - v3 train: 0.051750 at step 0 (best=0.051750)
+2026-12-09 01:33:18,889 - fossil.certificate - DEBUG - v3 train: 0.052768 at step 500 (best=0.050895)
+2026-12-09 01:37:06,668 - fossil.certificate - DEBUG - v3 train: 0.054392 at step 1000 (best=0.050760)
+2026-12-09 01:41:05,460 - fossil.certificate - DEBUG - v3 train: 0.052520 at step 1500 (best=0.050760)
+2026-12-09 01:44:57,354 - fossil.certificate - DEBUG - v3 train: 0.051329 at step 2000 (best=0.050748)
+2026-12-09 01:48:38,786 - fossil.certificate - DEBUG - v3 train: 0.051064 at step 2500 (best=0.050748)
+2026-12-09 01:52:34,883 - fossil.certificate - DEBUG - v3 train: 0.052698 at step 3000 (best=0.050748)
+2026-12-09 01:56:24,103 - fossil.certificate - DEBUG - v3 train: 0.053158 at step 3500 (best=0.050748)
+2026-12-09 01:59:59,678 - fossil.certificate - DEBUG - v3 train: 0.051575 at step 4000 (best=0.050748)
+2026-12-09 02:03:13,985 - fossil.certificate - DEBUG - v3 train: 0.052948 at step 4500 (best=0.050748)
+2026-12-09 02:06:32,079 - fossil.certificate - DEBUG - v3 train: 0.051416 at step 5000 (best=0.050748)
+2026-12-09 02:09:44,365 - fossil.certificate - DEBUG - v3 train: 0.051304 at step 5500 (best=0.050748)
+2026-12-09 02:12:56,706 - fossil.certificate - DEBUG - v3 train: 0.050902 at step 6000 (best=0.050748)
+2026-12-09 02:16:08,551 - fossil.certificate - DEBUG - v3 train: 0.051394 at step 6500 (best=0.050748)
+2026-12-09 02:19:21,940 - fossil.certificate - DEBUG - v3 train: 0.050975 at step 7000 (best=0.050748)
+2026-12-09 02:22:31,773 - fossil.certificate - DEBUG - v3 train: 0.066826 at step 7500 (best=0.050748)
+2026-12-09 02:25:41,958 - fossil.certificate - DEBUG - v3 train: 0.051841 at step 8000 (best=0.050748)
+2026-12-09 02:28:56,458 - fossil.certificate - DEBUG - v3 train: 0.051167 at step 8500 (best=0.050748)
+2026-12-09 02:32:06,453 - fossil.certificate - DEBUG - v3 train: 0.051450 at step 9000 (best=0.050748)
+2026-12-09 02:35:20,470 - fossil.certificate - DEBUG - v3 train: 0.051410 at step 9500 (best=0.050748)
+2026-12-09 02:38:54,150 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 02:38:54,585 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 02:38:54,586 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 02:38:54,586 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 02:38:54,599 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 02:38:54,599 - fossil.scenapp - INFO - V3 best loss: 0.0507484488
+2026-12-09 02:38:54,599 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 02:38:54,599 - fossil.scenapp - DEBUG - Param delta (rel): 1.394685e+01 / 6.372729e-02
+2026-12-09 02:38:54,611 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 02:38:54,611 - fossil.scenapp - INFO - Iteration: 154
+2026-12-09 02:38:54,611 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 02:38:54,714 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 02:38:54,715 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 02:38:55,303 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 02:39:08,151 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 02:39:08,152 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 02:39:08,152 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 02:39:08,152 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 02:39:08,503 - fossil.certificate - DEBUG - v3 train: 0.051694 at step 0 (best=0.051694)
+2026-12-09 02:42:22,266 - fossil.certificate - DEBUG - v3 train: 0.053145 at step 500 (best=0.050845)
+2026-12-09 02:45:44,925 - fossil.certificate - DEBUG - v3 train: 0.051245 at step 1000 (best=0.050845)
+2026-12-09 02:48:52,763 - fossil.certificate - DEBUG - v3 train: 0.065414 at step 1500 (best=0.050813)
+2026-12-09 02:52:06,916 - fossil.certificate - DEBUG - v3 train: 0.051156 at step 2000 (best=0.050813)
+2026-12-09 02:55:20,724 - fossil.certificate - DEBUG - v3 train: 0.051877 at step 2500 (best=0.050735)
+2026-12-09 02:58:35,389 - fossil.certificate - DEBUG - v3 train: 0.050972 at step 3000 (best=0.050735)
+2026-12-09 03:01:49,348 - fossil.certificate - DEBUG - v3 train: 0.051286 at step 3500 (best=0.050735)
+2026-12-09 03:05:03,725 - fossil.certificate - DEBUG - v3 train: 0.051080 at step 4000 (best=0.050735)
+2026-12-09 03:08:19,833 - fossil.certificate - DEBUG - v3 train: 0.050881 at step 4500 (best=0.050734)
+2026-12-09 03:11:34,797 - fossil.certificate - DEBUG - v3 train: 0.051545 at step 5000 (best=0.050734)
+2026-12-09 03:14:51,606 - fossil.certificate - DEBUG - v3 train: 0.051199 at step 5500 (best=0.050734)
+2026-12-09 03:18:04,776 - fossil.certificate - DEBUG - v3 train: 0.051409 at step 6000 (best=0.050734)
+2026-12-09 03:21:17,513 - fossil.certificate - DEBUG - v3 train: 0.051368 at step 6500 (best=0.050734)
+2026-12-09 03:24:36,000 - fossil.certificate - DEBUG - v3 train: 0.051206 at step 7000 (best=0.050734)
+2026-12-09 03:27:53,698 - fossil.certificate - DEBUG - v3 train: 0.051042 at step 7500 (best=0.050734)
+2026-12-09 03:31:11,857 - fossil.certificate - DEBUG - v3 train: 0.051481 at step 8000 (best=0.050734)
+2026-12-09 03:34:29,603 - fossil.certificate - DEBUG - v3 train: 0.052467 at step 8500 (best=0.050734)
+2026-12-09 03:37:37,440 - fossil.certificate - DEBUG - v3 train: 0.051180 at step 9000 (best=0.050734)
+2026-12-09 03:40:51,480 - fossil.certificate - DEBUG - v3 train: 0.051301 at step 9500 (best=0.050734)
+2026-12-09 03:44:18,984 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 03:44:19,540 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 03:44:19,540 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 03:44:19,540 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 03:44:19,553 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 03:44:19,554 - fossil.scenapp - INFO - V3 best loss: 0.0507342480
+2026-12-09 03:44:19,554 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 03:44:19,554 - fossil.scenapp - DEBUG - Param delta (rel): 1.067725e+01 / 6.856532e-02
+2026-12-09 03:44:19,566 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 03:44:19,567 - fossil.scenapp - INFO - Iteration: 155
+2026-12-09 03:44:19,567 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 03:44:19,695 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 03:44:19,696 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 03:44:20,372 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 03:44:31,131 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 03:44:31,131 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 03:44:31,131 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 03:44:31,131 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 03:44:31,483 - fossil.certificate - DEBUG - v3 train: 0.051251 at step 0 (best=0.051251)
+2026-12-09 03:47:45,245 - fossil.certificate - DEBUG - v3 train: 0.051578 at step 500 (best=0.050966)
+2026-12-09 03:50:57,543 - fossil.certificate - DEBUG - v3 train: 0.050976 at step 1000 (best=0.050836)
+2026-12-09 03:54:10,236 - fossil.certificate - DEBUG - v3 train: 0.052164 at step 1500 (best=0.050836)
+2026-12-09 03:57:22,021 - fossil.certificate - DEBUG - v3 train: 0.055594 at step 2000 (best=0.050805)
+2026-12-09 04:00:38,811 - fossil.certificate - DEBUG - v3 train: 0.052191 at step 2500 (best=0.050791)
+2026-12-09 04:03:48,837 - fossil.certificate - DEBUG - v3 train: 0.076020 at step 3000 (best=0.050791)
+2026-12-09 04:06:54,837 - fossil.certificate - DEBUG - v3 train: 0.051615 at step 3500 (best=0.050754)
+2026-12-09 04:09:59,122 - fossil.certificate - DEBUG - v3 train: 0.051444 at step 4000 (best=0.050754)
+2026-12-09 04:13:15,740 - fossil.certificate - DEBUG - v3 train: 0.051179 at step 4500 (best=0.050754)
+2026-12-09 04:16:29,560 - fossil.certificate - DEBUG - v3 train: 0.051438 at step 5000 (best=0.050754)
+2026-12-09 04:19:43,545 - fossil.certificate - DEBUG - v3 train: 0.051273 at step 5500 (best=0.050754)
+2026-12-09 04:22:56,817 - fossil.certificate - DEBUG - v3 train: 0.051117 at step 6000 (best=0.050746)
+2026-12-09 04:26:22,638 - fossil.certificate - DEBUG - v3 train: 0.050894 at step 6500 (best=0.050746)
+2026-12-09 04:29:29,383 - fossil.certificate - DEBUG - v3 train: 0.061238 at step 7000 (best=0.050746)
+2026-12-09 04:32:38,958 - fossil.certificate - DEBUG - v3 train: 0.051214 at step 7500 (best=0.050746)
+2026-12-09 04:35:50,905 - fossil.certificate - DEBUG - v3 train: 0.051182 at step 8000 (best=0.050746)
+2026-12-09 04:39:00,844 - fossil.certificate - DEBUG - v3 train: 0.051074 at step 8500 (best=0.050746)
+2026-12-09 04:42:06,317 - fossil.certificate - DEBUG - v3 train: 0.051299 at step 9000 (best=0.050746)
+2026-12-09 04:45:04,341 - fossil.certificate - DEBUG - v3 train: 0.051069 at step 9500 (best=0.050746)
+2026-12-09 04:48:12,684 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 04:48:13,168 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 04:48:13,169 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 04:48:13,169 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 04:48:13,180 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 04:48:13,181 - fossil.scenapp - INFO - V3 best loss: 0.0507457182
+2026-12-09 04:48:13,181 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 04:48:13,181 - fossil.scenapp - DEBUG - Param delta (rel): 1.211811e+01 / 6.956486e-02
+2026-12-09 04:48:13,192 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 04:48:13,192 - fossil.scenapp - INFO - Iteration: 156
+2026-12-09 04:48:13,192 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 04:48:13,295 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 04:48:13,296 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 04:48:13,855 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 04:48:25,366 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 04:48:25,366 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 04:48:25,366 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 04:48:25,366 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 04:48:25,773 - fossil.certificate - DEBUG - v3 train: 0.051945 at step 0 (best=0.051945)
+2026-12-09 04:51:24,290 - fossil.certificate - DEBUG - v3 train: 0.051954 at step 500 (best=0.050812)
+2026-12-09 04:54:21,813 - fossil.certificate - DEBUG - v3 train: 0.051508 at step 1000 (best=0.050802)
+2026-12-09 04:57:56,023 - fossil.certificate - DEBUG - v3 train: 0.051246 at step 1500 (best=0.050802)
+2026-12-09 05:01:11,101 - fossil.certificate - DEBUG - v3 train: 0.052367 at step 2000 (best=0.050802)
+2026-12-09 05:04:24,021 - fossil.certificate - DEBUG - v3 train: 0.051341 at step 2500 (best=0.050802)
+2026-12-09 05:08:05,581 - fossil.certificate - DEBUG - v3 train: 0.052344 at step 3000 (best=0.050802)
+2026-12-09 05:11:30,164 - fossil.certificate - DEBUG - v3 train: 0.051526 at step 3500 (best=0.050802)
+2026-12-09 05:14:38,451 - fossil.certificate - DEBUG - v3 train: 0.051319 at step 4000 (best=0.050802)
+2026-12-09 05:17:51,095 - fossil.certificate - DEBUG - v3 train: 0.051047 at step 4500 (best=0.050784)
+2026-12-09 05:21:15,792 - fossil.certificate - DEBUG - v3 train: 0.051503 at step 5000 (best=0.050756)
+2026-12-09 05:24:34,648 - fossil.certificate - DEBUG - v3 train: 0.051547 at step 5500 (best=0.050756)
+2026-12-09 05:28:05,744 - fossil.certificate - DEBUG - v3 train: 0.051439 at step 6000 (best=0.050756)
+2026-12-09 05:31:37,296 - fossil.certificate - DEBUG - v3 train: 0.056015 at step 6500 (best=0.050756)
+2026-12-09 05:34:47,273 - fossil.certificate - DEBUG - v3 train: 0.050772 at step 7000 (best=0.050756)
+2026-12-09 05:37:57,576 - fossil.certificate - DEBUG - v3 train: 0.054460 at step 7500 (best=0.050723)
+2026-12-09 05:41:10,192 - fossil.certificate - DEBUG - v3 train: 0.051394 at step 8000 (best=0.050723)
+2026-12-09 05:44:23,934 - fossil.certificate - DEBUG - v3 train: 0.051818 at step 8500 (best=0.050723)
+2026-12-09 05:47:45,405 - fossil.certificate - DEBUG - v3 train: 0.051703 at step 9000 (best=0.050723)
+2026-12-09 05:50:48,683 - fossil.certificate - DEBUG - v3 train: 0.051068 at step 9500 (best=0.050707)
+2026-12-09 05:54:08,917 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 05:54:09,491 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 05:54:09,492 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 05:54:09,492 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 05:54:09,504 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 05:54:09,504 - fossil.scenapp - INFO - V3 best loss: 0.0507073365
+2026-12-09 05:54:09,504 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 05:54:09,504 - fossil.scenapp - DEBUG - Param delta (rel): 1.693251e+01 / 6.906277e-02
+2026-12-09 05:54:09,516 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 05:54:09,516 - fossil.scenapp - INFO - Iteration: 157
+2026-12-09 05:54:09,516 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 05:54:09,648 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 05:54:09,649 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 05:54:10,224 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 05:54:24,288 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 05:54:24,288 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 05:54:24,288 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 05:54:24,288 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 05:54:24,733 - fossil.certificate - DEBUG - v3 train: 0.054069 at step 0 (best=0.054069)
+2026-12-09 05:57:28,736 - fossil.certificate - DEBUG - v3 train: 0.051235 at step 500 (best=0.050729)
+2026-12-09 06:00:41,794 - fossil.certificate - DEBUG - v3 train: 0.051439 at step 1000 (best=0.050729)
+2026-12-09 06:03:49,936 - fossil.certificate - DEBUG - v3 train: 0.053442 at step 1500 (best=0.050729)
+2026-12-09 06:06:57,053 - fossil.certificate - DEBUG - v3 train: 0.051262 at step 2000 (best=0.050729)
+2026-12-09 06:10:06,892 - fossil.certificate - DEBUG - v3 train: 0.051309 at step 2500 (best=0.050729)
+2026-12-09 06:13:15,860 - fossil.certificate - DEBUG - v3 train: 0.051876 at step 3000 (best=0.050729)
+2026-12-09 06:16:28,331 - fossil.certificate - DEBUG - v3 train: 0.051390 at step 3500 (best=0.050729)
+2026-12-09 06:19:38,621 - fossil.certificate - DEBUG - v3 train: 0.051351 at step 4000 (best=0.050729)
+2026-12-09 06:22:49,118 - fossil.certificate - DEBUG - v3 train: 0.051020 at step 4500 (best=0.050729)
+2026-12-09 06:25:59,472 - fossil.certificate - DEBUG - v3 train: 0.051446 at step 5000 (best=0.050729)
+2026-12-09 06:28:56,021 - fossil.certificate - DEBUG - v3 train: 0.051783 at step 5500 (best=0.050729)
+2026-12-09 06:31:52,997 - fossil.certificate - DEBUG - v3 train: 0.053494 at step 6000 (best=0.050729)
+2026-12-09 06:34:52,712 - fossil.certificate - DEBUG - v3 train: 0.051401 at step 6500 (best=0.050729)
+2026-12-09 06:37:50,966 - fossil.certificate - DEBUG - v3 train: 0.051737 at step 7000 (best=0.050729)
+2026-12-09 06:40:50,972 - fossil.certificate - DEBUG - v3 train: 0.051936 at step 7500 (best=0.050729)
+2026-12-09 06:43:47,357 - fossil.certificate - DEBUG - v3 train: 0.051593 at step 8000 (best=0.050729)
+2026-12-09 06:46:43,038 - fossil.certificate - DEBUG - v3 train: 0.051075 at step 8500 (best=0.050729)
+2026-12-09 06:49:38,971 - fossil.certificate - DEBUG - v3 train: 0.050970 at step 9000 (best=0.050729)
+2026-12-09 06:52:35,706 - fossil.certificate - DEBUG - v3 train: 0.051251 at step 9500 (best=0.050729)
+2026-12-09 06:55:46,175 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 06:55:46,543 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 06:55:46,543 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 06:55:46,543 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 06:55:46,556 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 06:55:46,556 - fossil.scenapp - INFO - V3 best loss: 0.0507291928
+2026-12-09 06:55:46,556 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 06:55:46,556 - fossil.scenapp - DEBUG - Param delta (rel): 4.121672e+00 / 6.567591e-02
+2026-12-09 06:55:46,568 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 06:55:46,568 - fossil.scenapp - INFO - Iteration: 158
+2026-12-09 06:55:46,568 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 06:55:46,686 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 06:55:46,687 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 06:55:47,241 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 06:55:57,234 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 06:55:57,234 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 06:55:57,234 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 06:55:57,235 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 06:55:57,595 - fossil.certificate - DEBUG - v3 train: 0.051231 at step 0 (best=0.051231)
+2026-12-09 06:59:00,978 - fossil.certificate - DEBUG - v3 train: 0.051353 at step 500 (best=0.050906)
+2026-12-09 07:02:02,568 - fossil.certificate - DEBUG - v3 train: 0.051271 at step 1000 (best=0.050784)
+2026-12-09 07:05:04,591 - fossil.certificate - DEBUG - v3 train: 0.051138 at step 1500 (best=0.050784)
+2026-12-09 07:08:05,299 - fossil.certificate - DEBUG - v3 train: 0.051263 at step 2000 (best=0.050784)
+2026-12-09 07:11:06,700 - fossil.certificate - DEBUG - v3 train: 0.051291 at step 2500 (best=0.050784)
+2026-12-09 07:14:12,770 - fossil.certificate - DEBUG - v3 train: 0.051000 at step 3000 (best=0.050784)
+2026-12-09 07:17:18,587 - fossil.certificate - DEBUG - v3 train: 0.057731 at step 3500 (best=0.050784)
+2026-12-09 07:20:27,630 - fossil.certificate - DEBUG - v3 train: 0.051450 at step 4000 (best=0.050784)
+2026-12-09 07:23:33,977 - fossil.certificate - DEBUG - v3 train: 0.051639 at step 4500 (best=0.050784)
+2026-12-09 07:26:29,304 - fossil.certificate - DEBUG - v3 train: 0.052266 at step 5000 (best=0.050753)
+2026-12-09 07:29:19,378 - fossil.certificate - DEBUG - v3 train: 0.051125 at step 5500 (best=0.050753)
+2026-12-09 07:32:22,046 - fossil.certificate - DEBUG - v3 train: 0.051056 at step 6000 (best=0.050747)
+2026-12-09 07:35:26,229 - fossil.certificate - DEBUG - v3 train: 0.056834 at step 6500 (best=0.050747)
+2026-12-09 07:38:33,749 - fossil.certificate - DEBUG - v3 train: 0.051525 at step 7000 (best=0.050747)
+2026-12-09 07:41:40,020 - fossil.certificate - DEBUG - v3 train: 0.051665 at step 7500 (best=0.050747)
+2026-12-09 07:44:38,556 - fossil.certificate - DEBUG - v3 train: 0.051522 at step 8000 (best=0.050747)
+2026-12-09 07:47:46,081 - fossil.certificate - DEBUG - v3 train: 0.051108 at step 8500 (best=0.050747)
+2026-12-09 07:50:49,586 - fossil.certificate - DEBUG - v3 train: 0.050838 at step 9000 (best=0.050747)
+2026-12-09 07:54:01,473 - fossil.certificate - DEBUG - v3 train: 0.051778 at step 9500 (best=0.050747)
+2026-12-09 07:57:18,442 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 07:57:18,847 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 07:57:18,847 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 07:57:18,847 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 07:57:18,861 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 07:57:18,861 - fossil.scenapp - INFO - V3 best loss: 0.0507464334
+2026-12-09 07:57:18,861 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 07:57:18,862 - fossil.scenapp - DEBUG - Param delta (rel): 1.065911e+01 / 6.568932e-02
+2026-12-09 07:57:18,874 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 07:57:18,874 - fossil.scenapp - INFO - Iteration: 159
+2026-12-09 07:57:18,874 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 07:57:18,993 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 07:57:18,994 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 07:57:19,581 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 07:57:33,380 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 07:57:33,380 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 07:57:33,380 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 07:57:33,380 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 07:57:33,805 - fossil.certificate - DEBUG - v3 train: 0.052611 at step 0 (best=0.052611)
+2026-12-09 08:00:39,500 - fossil.certificate - DEBUG - v3 train: 0.051251 at step 500 (best=0.051151)
+2026-12-09 08:03:41,420 - fossil.certificate - DEBUG - v3 train: 0.051746 at step 1000 (best=0.051044)
+2026-12-09 08:06:37,087 - fossil.certificate - DEBUG - v3 train: 0.051038 at step 1500 (best=0.050998)
+2026-12-09 08:09:38,480 - fossil.certificate - DEBUG - v3 train: 0.051492 at step 2000 (best=0.050869)
+2026-12-09 08:12:36,484 - fossil.certificate - DEBUG - v3 train: 0.051033 at step 2500 (best=0.050869)
+2026-12-09 08:15:35,602 - fossil.certificate - DEBUG - v3 train: 0.051577 at step 3000 (best=0.050816)
+2026-12-09 08:18:35,020 - fossil.certificate - DEBUG - v3 train: 0.051483 at step 3500 (best=0.050816)
+2026-12-09 08:21:44,995 - fossil.certificate - DEBUG - v3 train: 0.051200 at step 4000 (best=0.050756)
+2026-12-09 08:24:46,380 - fossil.certificate - DEBUG - v3 train: 0.050962 at step 4500 (best=0.050756)
+2026-12-09 08:27:48,799 - fossil.certificate - DEBUG - v3 train: 0.050983 at step 5000 (best=0.050756)
+2026-12-09 08:30:52,567 - fossil.certificate - DEBUG - v3 train: 0.051169 at step 5500 (best=0.050756)
+2026-12-09 08:33:53,626 - fossil.certificate - DEBUG - v3 train: 0.053261 at step 6000 (best=0.050756)
+2026-12-09 08:37:22,280 - fossil.certificate - DEBUG - v3 train: 0.052209 at step 6500 (best=0.050756)
+2026-12-09 08:41:02,824 - fossil.certificate - DEBUG - v3 train: 0.051541 at step 7000 (best=0.050756)
+2026-12-09 08:44:44,116 - fossil.certificate - DEBUG - v3 train: 0.051060 at step 7500 (best=0.050756)
+2026-12-09 08:48:27,558 - fossil.certificate - DEBUG - v3 train: 0.052599 at step 8000 (best=0.050756)
+2026-12-09 08:52:10,042 - fossil.certificate - DEBUG - v3 train: 0.051888 at step 8500 (best=0.050756)
+2026-12-09 08:56:00,438 - fossil.certificate - DEBUG - v3 train: 0.051148 at step 9000 (best=0.050756)
+2026-12-09 08:59:45,945 - fossil.certificate - DEBUG - v3 train: 0.051573 at step 9500 (best=0.050756)
+2026-12-09 09:03:49,667 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 09:03:50,054 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 09:03:50,055 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 09:03:50,055 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 09:03:50,069 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 09:03:50,069 - fossil.scenapp - INFO - V3 best loss: 0.0507555380
+2026-12-09 09:03:50,069 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 09:03:50,069 - fossil.scenapp - DEBUG - Param delta (rel): 1.037664e+01 / 6.539076e-02
+2026-12-09 09:03:50,081 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 09:03:50,081 - fossil.scenapp - INFO - Iteration: 160
+2026-12-09 09:03:50,081 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 09:03:50,209 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 09:03:50,210 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 09:03:50,792 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 09:04:04,969 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 09:04:04,970 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 09:04:04,970 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 09:04:04,970 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 09:04:05,487 - fossil.certificate - DEBUG - v3 train: 0.051276 at step 0 (best=0.051276)
+2026-12-09 09:07:47,164 - fossil.certificate - DEBUG - v3 train: 0.051374 at step 500 (best=0.050963)
+2026-12-09 09:11:28,321 - fossil.certificate - DEBUG - v3 train: 0.052026 at step 1000 (best=0.050963)
+2026-12-09 09:15:14,828 - fossil.certificate - DEBUG - v3 train: 0.054547 at step 1500 (best=0.050963)
+2026-12-09 09:18:57,637 - fossil.certificate - DEBUG - v3 train: 0.051303 at step 2000 (best=0.050827)
+2026-12-09 09:22:37,283 - fossil.certificate - DEBUG - v3 train: 0.052092 at step 2500 (best=0.050789)
+2026-12-09 09:26:26,226 - fossil.certificate - DEBUG - v3 train: 0.052588 at step 3000 (best=0.050789)
+2026-12-09 09:30:07,693 - fossil.certificate - DEBUG - v3 train: 0.051090 at step 3500 (best=0.050789)
+2026-12-09 09:34:00,458 - fossil.certificate - DEBUG - v3 train: 0.051731 at step 4000 (best=0.050773)
+2026-12-09 09:37:49,801 - fossil.certificate - DEBUG - v3 train: 0.051077 at step 4500 (best=0.050773)
+2026-12-09 09:41:30,591 - fossil.certificate - DEBUG - v3 train: 0.052942 at step 5000 (best=0.050773)
+2026-12-09 09:45:19,790 - fossil.certificate - DEBUG - v3 train: 0.051399 at step 5500 (best=0.050773)
+2026-12-09 09:49:05,104 - fossil.certificate - DEBUG - v3 train: 0.051131 at step 6000 (best=0.050773)
+2026-12-09 09:52:47,408 - fossil.certificate - DEBUG - v3 train: 0.055031 at step 6500 (best=0.050773)
+2026-12-09 09:57:17,567 - fossil.certificate - DEBUG - v3 train: 0.051048 at step 7000 (best=0.050773)
+2026-12-09 10:00:57,736 - fossil.certificate - DEBUG - v3 train: 0.051030 at step 7500 (best=0.050773)
+2026-12-09 10:04:42,460 - fossil.certificate - DEBUG - v3 train: 0.051521 at step 8000 (best=0.050773)
+2026-12-09 10:08:31,430 - fossil.certificate - DEBUG - v3 train: 0.059559 at step 8500 (best=0.050773)
+2026-12-09 10:12:12,048 - fossil.certificate - DEBUG - v3 train: 0.051292 at step 9000 (best=0.050773)
+2026-12-09 10:15:57,292 - fossil.certificate - DEBUG - v3 train: 0.087112 at step 9500 (best=0.050773)
+2026-12-09 10:19:56,908 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 10:19:57,254 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 10:19:57,255 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 10:19:57,255 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 10:19:57,266 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 10:19:57,266 - fossil.scenapp - INFO - V3 best loss: 0.0507725962
+2026-12-09 10:19:57,266 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 10:19:57,266 - fossil.scenapp - DEBUG - Param delta (rel): 1.289463e+01 / 6.601800e-02
+2026-12-09 10:19:57,277 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 10:19:57,277 - fossil.scenapp - INFO - Iteration: 161
+2026-12-09 10:19:57,277 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 10:19:57,376 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 10:19:57,377 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 10:19:57,878 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 10:20:06,832 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 10:20:06,832 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 10:20:06,832 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 10:20:06,832 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 10:20:07,198 - fossil.certificate - DEBUG - v3 train: 0.051331 at step 0 (best=0.051331)
+2026-12-09 10:23:47,090 - fossil.certificate - DEBUG - v3 train: 0.051009 at step 500 (best=0.050788)
+2026-12-09 10:27:43,325 - fossil.certificate - DEBUG - v3 train: 0.051185 at step 1000 (best=0.050788)
+2026-12-09 10:31:27,188 - fossil.certificate - DEBUG - v3 train: 0.051403 at step 1500 (best=0.050788)
+2026-12-09 10:35:07,491 - fossil.certificate - DEBUG - v3 train: 0.052760 at step 2000 (best=0.050788)
+2026-12-09 10:39:16,702 - fossil.certificate - DEBUG - v3 train: 0.052528 at step 2500 (best=0.050788)
+2026-12-09 10:43:02,655 - fossil.certificate - DEBUG - v3 train: 0.051520 at step 3000 (best=0.050788)
+2026-12-09 10:46:41,494 - fossil.certificate - DEBUG - v3 train: 0.051083 at step 3500 (best=0.050788)
+2026-12-09 10:50:27,509 - fossil.certificate - DEBUG - v3 train: 0.051222 at step 4000 (best=0.050777)
+2026-12-09 10:54:08,543 - fossil.certificate - DEBUG - v3 train: 0.052154 at step 4500 (best=0.050777)
+2026-12-09 10:57:54,488 - fossil.certificate - DEBUG - v3 train: 0.054610 at step 5000 (best=0.050777)
+2026-12-09 11:01:24,907 - fossil.certificate - DEBUG - v3 train: 0.050955 at step 5500 (best=0.050777)
+2026-12-09 11:04:38,974 - fossil.certificate - DEBUG - v3 train: 0.064566 at step 6000 (best=0.050777)
+2026-12-09 11:07:50,198 - fossil.certificate - DEBUG - v3 train: 0.051341 at step 6500 (best=0.050777)
+2026-12-09 11:10:58,248 - fossil.certificate - DEBUG - v3 train: 0.051005 at step 7000 (best=0.050777)
+2026-12-09 11:14:08,737 - fossil.certificate - DEBUG - v3 train: 0.051316 at step 7500 (best=0.050777)
+2026-12-09 11:17:19,159 - fossil.certificate - DEBUG - v3 train: 0.052015 at step 8000 (best=0.050777)
+2026-12-09 11:20:24,428 - fossil.certificate - DEBUG - v3 train: 0.052757 at step 8500 (best=0.050751)
+2026-12-09 11:23:37,948 - fossil.certificate - DEBUG - v3 train: 0.051239 at step 9000 (best=0.050751)
+2026-12-09 11:26:59,112 - fossil.certificate - DEBUG - v3 train: 0.051398 at step 9500 (best=0.050701)
+2026-12-09 11:30:38,296 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 11:30:38,905 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 11:30:38,905 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 11:30:38,905 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 11:30:38,919 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 11:30:38,919 - fossil.scenapp - INFO - V3 best loss: 0.0507007055
+2026-12-09 11:30:38,919 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 11:30:38,919 - fossil.scenapp - DEBUG - Param delta (rel): 1.166248e+01 / 6.533566e-02
+2026-12-09 11:30:38,931 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 11:30:38,931 - fossil.scenapp - INFO - Iteration: 162
+2026-12-09 11:30:38,931 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 11:30:39,045 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 11:30:39,047 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 11:30:39,655 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 11:30:51,536 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 11:30:51,536 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 11:30:51,536 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 11:30:51,536 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 11:30:51,891 - fossil.certificate - DEBUG - v3 train: 0.051522 at step 0 (best=0.051522)
+2026-12-09 11:34:03,739 - fossil.certificate - DEBUG - v3 train: 0.051397 at step 500 (best=0.050870)
+2026-12-09 11:37:13,807 - fossil.certificate - DEBUG - v3 train: 0.051799 at step 1000 (best=0.050870)
+2026-12-09 11:40:26,521 - fossil.certificate - DEBUG - v3 train: 0.056165 at step 1500 (best=0.050870)
+2026-12-09 11:43:35,867 - fossil.certificate - DEBUG - v3 train: 0.051262 at step 2000 (best=0.050832)
+2026-12-09 11:46:47,107 - fossil.certificate - DEBUG - v3 train: 0.051304 at step 2500 (best=0.050832)
+2026-12-09 11:49:57,956 - fossil.certificate - DEBUG - v3 train: 0.051954 at step 3000 (best=0.050827)
+2026-12-09 11:52:59,518 - fossil.certificate - DEBUG - v3 train: 0.051706 at step 3500 (best=0.050827)
+2026-12-09 11:56:03,090 - fossil.certificate - DEBUG - v3 train: 0.050985 at step 4000 (best=0.050802)
+2026-12-09 11:59:12,539 - fossil.certificate - DEBUG - v3 train: 0.050914 at step 4500 (best=0.050802)
+2026-12-09 12:02:23,923 - fossil.certificate - DEBUG - v3 train: 0.051400 at step 5000 (best=0.050802)
+2026-12-09 12:05:36,237 - fossil.certificate - DEBUG - v3 train: 0.053246 at step 5500 (best=0.050802)
+2026-12-09 12:08:43,908 - fossil.certificate - DEBUG - v3 train: 0.050869 at step 6000 (best=0.050802)
+2026-12-09 12:11:44,794 - fossil.certificate - DEBUG - v3 train: 0.065570 at step 6500 (best=0.050802)
+2026-12-09 12:14:47,771 - fossil.certificate - DEBUG - v3 train: 0.051157 at step 7000 (best=0.050802)
+2026-12-09 12:17:49,247 - fossil.certificate - DEBUG - v3 train: 0.051129 at step 7500 (best=0.050780)
+2026-12-09 12:20:47,767 - fossil.certificate - DEBUG - v3 train: 0.051287 at step 8000 (best=0.050780)
+2026-12-09 12:23:42,322 - fossil.certificate - DEBUG - v3 train: 0.051486 at step 8500 (best=0.050780)
+2026-12-09 12:26:38,362 - fossil.certificate - DEBUG - v3 train: 0.051403 at step 9000 (best=0.050780)
+2026-12-09 12:29:33,954 - fossil.certificate - DEBUG - v3 train: 0.051511 at step 9500 (best=0.050780)
+2026-12-09 12:32:36,086 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 12:32:36,474 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 12:32:36,474 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 12:32:36,474 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 12:32:36,486 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 12:32:36,486 - fossil.scenapp - INFO - V3 best loss: 0.0507801771
+2026-12-09 12:32:36,486 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 12:32:36,486 - fossil.scenapp - DEBUG - Param delta (rel): 8.611174e+00 / 6.548338e-02
+2026-12-09 12:32:36,498 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 12:32:36,498 - fossil.scenapp - INFO - Iteration: 163
+2026-12-09 12:32:36,498 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 12:32:36,612 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 12:32:36,613 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 12:32:37,166 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 12:32:45,206 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 12:32:45,206 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 12:32:45,207 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 12:32:45,207 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 12:32:45,528 - fossil.certificate - DEBUG - v3 train: 0.058413 at step 0 (best=0.058413)
+2026-12-09 12:36:29,275 - fossil.certificate - DEBUG - v3 train: 0.051079 at step 500 (best=0.051036)
+2026-12-09 12:40:11,633 - fossil.certificate - DEBUG - v3 train: 0.051689 at step 1000 (best=0.050816)
+2026-12-09 12:43:14,736 - fossil.certificate - DEBUG - v3 train: 0.051312 at step 1500 (best=0.050770)
+2026-12-09 12:46:22,273 - fossil.certificate - DEBUG - v3 train: 0.052324 at step 2000 (best=0.050770)
+2026-12-09 12:49:55,788 - fossil.certificate - DEBUG - v3 train: 0.051458 at step 2500 (best=0.050766)
+2026-12-09 12:53:32,921 - fossil.certificate - DEBUG - v3 train: 0.052466 at step 3000 (best=0.050766)
+2026-12-09 12:56:38,164 - fossil.certificate - DEBUG - v3 train: 0.059411 at step 3500 (best=0.050766)
+2026-12-09 12:59:50,566 - fossil.certificate - DEBUG - v3 train: 0.051310 at step 4000 (best=0.050766)
+2026-12-09 13:03:30,114 - fossil.certificate - DEBUG - v3 train: 0.051351 at step 4500 (best=0.050766)
+2026-12-09 13:06:45,364 - fossil.certificate - DEBUG - v3 train: 0.052688 at step 5000 (best=0.050766)
+2026-12-09 13:10:34,468 - fossil.certificate - DEBUG - v3 train: 0.051493 at step 5500 (best=0.050766)
+2026-12-09 13:14:29,538 - fossil.certificate - DEBUG - v3 train: 0.051110 at step 6000 (best=0.050744)
+2026-12-09 13:18:16,048 - fossil.certificate - DEBUG - v3 train: 0.055832 at step 6500 (best=0.050744)
+2026-12-09 13:21:56,489 - fossil.certificate - DEBUG - v3 train: 0.051174 at step 7000 (best=0.050744)
+2026-12-09 13:25:43,241 - fossil.certificate - DEBUG - v3 train: 0.052840 at step 7500 (best=0.050744)
+2026-12-09 13:29:17,275 - fossil.certificate - DEBUG - v3 train: 0.051316 at step 8000 (best=0.050744)
+2026-12-09 13:32:47,990 - fossil.certificate - DEBUG - v3 train: 0.051134 at step 8500 (best=0.050744)
+2026-12-09 13:35:58,616 - fossil.certificate - DEBUG - v3 train: 0.052392 at step 9000 (best=0.050744)
+2026-12-09 13:38:58,042 - fossil.certificate - DEBUG - v3 train: 0.051400 at step 9500 (best=0.050744)
+2026-12-09 13:42:07,205 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 13:42:07,605 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 13:42:07,606 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 13:42:07,606 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 13:42:07,620 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 13:42:07,620 - fossil.scenapp - INFO - V3 best loss: 0.0507435761
+2026-12-09 13:42:07,620 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 13:42:07,620 - fossil.scenapp - DEBUG - Param delta (rel): 1.269704e+01 / 6.410522e-02
+2026-12-09 13:42:07,633 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 13:42:07,633 - fossil.scenapp - INFO - Iteration: 164
+2026-12-09 13:42:07,633 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 13:42:07,746 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 13:42:07,747 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 13:42:08,320 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 13:42:17,765 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 13:42:17,765 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 13:42:17,765 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 13:42:17,765 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 13:42:18,118 - fossil.certificate - DEBUG - v3 train: 0.051715 at step 0 (best=0.051715)
+2026-12-09 13:45:18,349 - fossil.certificate - DEBUG - v3 train: 0.053959 at step 500 (best=0.050866)
+2026-12-09 13:48:15,690 - fossil.certificate - DEBUG - v3 train: 0.050931 at step 1000 (best=0.050866)
+2026-12-09 13:51:14,064 - fossil.certificate - DEBUG - v3 train: 0.051078 at step 1500 (best=0.050712)
+2026-12-09 13:54:30,478 - fossil.certificate - DEBUG - v3 train: 0.050856 at step 2000 (best=0.050712)
+2026-12-09 13:57:43,486 - fossil.certificate - DEBUG - v3 train: 0.052301 at step 2500 (best=0.050712)
+2026-12-09 14:00:53,360 - fossil.certificate - DEBUG - v3 train: 0.051042 at step 3000 (best=0.050712)
+2026-12-09 14:04:04,455 - fossil.certificate - DEBUG - v3 train: 0.051344 at step 3500 (best=0.050712)
+2026-12-09 14:07:52,700 - fossil.certificate - DEBUG - v3 train: 0.051047 at step 4000 (best=0.050712)
+2026-12-09 14:11:05,998 - fossil.certificate - DEBUG - v3 train: 0.052121 at step 4500 (best=0.050712)
+2026-12-09 14:13:58,833 - fossil.certificate - DEBUG - v3 train: 0.051695 at step 5000 (best=0.050712)
+2026-12-09 14:16:52,592 - fossil.certificate - DEBUG - v3 train: 0.056425 at step 5500 (best=0.050712)
+2026-12-09 14:19:47,268 - fossil.certificate - DEBUG - v3 train: 0.051342 at step 6000 (best=0.050712)
+2026-12-09 14:23:56,971 - fossil.certificate - DEBUG - v3 train: 0.051402 at step 6500 (best=0.050712)
+2026-12-09 14:27:03,127 - fossil.certificate - DEBUG - v3 train: 0.065534 at step 7000 (best=0.050712)
+2026-12-09 14:30:03,437 - fossil.certificate - DEBUG - v3 train: 0.050876 at step 7500 (best=0.050712)
+2026-12-09 14:33:04,850 - fossil.certificate - DEBUG - v3 train: 0.051218 at step 8000 (best=0.050712)
+2026-12-09 14:36:07,797 - fossil.certificate - DEBUG - v3 train: 0.051257 at step 8500 (best=0.050712)
+2026-12-09 14:39:09,224 - fossil.certificate - DEBUG - v3 train: 0.051113 at step 9000 (best=0.050712)
+2026-12-09 14:42:10,360 - fossil.certificate - DEBUG - v3 train: 0.051304 at step 9500 (best=0.050712)
+2026-12-09 14:45:26,217 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 14:45:26,739 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 14:45:26,739 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 14:45:26,739 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 14:45:26,752 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 14:45:26,753 - fossil.scenapp - INFO - V3 best loss: 0.0507118665
+2026-12-09 14:45:26,753 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 14:45:26,753 - fossil.scenapp - DEBUG - Param delta (rel): 1.083825e+01 / 6.615279e-02
+2026-12-09 14:45:26,764 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 14:45:26,765 - fossil.scenapp - INFO - Iteration: 165
+2026-12-09 14:45:26,765 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 14:45:26,885 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 14:45:26,886 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 14:45:27,436 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 14:45:38,842 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 14:45:38,843 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 14:45:38,843 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 14:45:38,843 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 14:45:39,225 - fossil.certificate - DEBUG - v3 train: 0.054093 at step 0 (best=0.054093)
+2026-12-09 14:48:43,218 - fossil.certificate - DEBUG - v3 train: 0.051183 at step 500 (best=0.050895)
+2026-12-09 14:51:43,710 - fossil.certificate - DEBUG - v3 train: 0.051522 at step 1000 (best=0.050778)
+2026-12-09 14:54:47,029 - fossil.certificate - DEBUG - v3 train: 0.054390 at step 1500 (best=0.050778)
+2026-12-09 14:57:50,847 - fossil.certificate - DEBUG - v3 train: 0.052371 at step 2000 (best=0.050765)
+2026-12-09 15:00:50,443 - fossil.certificate - DEBUG - v3 train: 0.051244 at step 2500 (best=0.050765)
+2026-12-09 15:03:51,642 - fossil.certificate - DEBUG - v3 train: 0.051955 at step 3000 (best=0.050765)
+2026-12-09 15:06:55,239 - fossil.certificate - DEBUG - v3 train: 0.051531 at step 3500 (best=0.050749)
+2026-12-09 15:09:52,361 - fossil.certificate - DEBUG - v3 train: 0.051003 at step 4000 (best=0.050749)
+2026-12-09 15:12:53,027 - fossil.certificate - DEBUG - v3 train: 0.051233 at step 4500 (best=0.050749)
+2026-12-09 15:16:04,333 - fossil.certificate - DEBUG - v3 train: 0.051093 at step 5000 (best=0.050749)
+2026-12-09 15:18:59,972 - fossil.certificate - DEBUG - v3 train: 0.052236 at step 5500 (best=0.050749)
+2026-12-09 15:22:01,439 - fossil.certificate - DEBUG - v3 train: 0.051017 at step 6000 (best=0.050749)
+2026-12-09 15:25:05,226 - fossil.certificate - DEBUG - v3 train: 0.052082 at step 6500 (best=0.050749)
+2026-12-09 15:28:06,132 - fossil.certificate - DEBUG - v3 train: 0.051251 at step 7000 (best=0.050749)
+2026-12-09 15:31:07,037 - fossil.certificate - DEBUG - v3 train: 0.054549 at step 7500 (best=0.050749)
+2026-12-09 15:34:07,769 - fossil.certificate - DEBUG - v3 train: 0.051102 at step 8000 (best=0.050749)
+2026-12-09 15:37:07,657 - fossil.certificate - DEBUG - v3 train: 0.052104 at step 8500 (best=0.050749)
+2026-12-09 15:39:53,108 - fossil.certificate - DEBUG - v3 train: 0.051336 at step 9000 (best=0.050749)
+2026-12-09 15:42:37,135 - fossil.certificate - DEBUG - v3 train: 0.051545 at step 9500 (best=0.050749)
+2026-12-09 15:46:09,329 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 15:46:09,856 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 15:46:09,856 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 15:46:09,856 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 15:46:09,869 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 15:46:09,869 - fossil.scenapp - INFO - V3 best loss: 0.0507491007
+2026-12-09 15:46:09,869 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 15:46:09,870 - fossil.scenapp - DEBUG - Param delta (rel): 1.348133e+01 / 7.086479e-02
+2026-12-09 15:46:09,880 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 15:46:09,881 - fossil.scenapp - INFO - Iteration: 166
+2026-12-09 15:46:09,881 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 15:46:09,997 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 15:46:09,998 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 15:46:10,530 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 15:46:19,946 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 15:46:19,946 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 15:46:19,946 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 15:46:19,946 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 15:46:20,293 - fossil.certificate - DEBUG - v3 train: 0.051350 at step 0 (best=0.051350)
+2026-12-09 15:49:16,417 - fossil.certificate - DEBUG - v3 train: 0.050954 at step 500 (best=0.050734)
+2026-12-09 15:52:18,864 - fossil.certificate - DEBUG - v3 train: 0.050984 at step 1000 (best=0.050734)
+2026-12-09 15:55:21,624 - fossil.certificate - DEBUG - v3 train: 0.051141 at step 1500 (best=0.050734)
+2026-12-09 15:58:20,483 - fossil.certificate - DEBUG - v3 train: 0.051183 at step 2000 (best=0.050734)
+2026-12-09 16:01:19,431 - fossil.certificate - DEBUG - v3 train: 0.051036 at step 2500 (best=0.050734)
+2026-12-09 16:04:18,229 - fossil.certificate - DEBUG - v3 train: 0.052956 at step 3000 (best=0.050734)
+2026-12-09 16:07:18,815 - fossil.certificate - DEBUG - v3 train: 0.051871 at step 3500 (best=0.050734)
+2026-12-09 16:10:16,352 - fossil.certificate - DEBUG - v3 train: 0.051346 at step 4000 (best=0.050700)
+2026-12-09 16:13:13,854 - fossil.certificate - DEBUG - v3 train: 0.053728 at step 4500 (best=0.050700)
+2026-12-09 16:16:11,939 - fossil.certificate - DEBUG - v3 train: 0.051468 at step 5000 (best=0.050700)
+2026-12-09 16:18:56,701 - fossil.certificate - DEBUG - v3 train: 0.052078 at step 5500 (best=0.050700)
+2026-12-09 16:21:41,516 - fossil.certificate - DEBUG - v3 train: 0.051296 at step 6000 (best=0.050700)
+2026-12-09 16:24:25,621 - fossil.certificate - DEBUG - v3 train: 0.051483 at step 6500 (best=0.050700)
+2026-12-09 16:27:09,917 - fossil.certificate - DEBUG - v3 train: 0.050882 at step 7000 (best=0.050700)
+2026-12-09 16:29:55,103 - fossil.certificate - DEBUG - v3 train: 0.052572 at step 7500 (best=0.050700)
+2026-12-09 16:32:39,685 - fossil.certificate - DEBUG - v3 train: 0.051124 at step 8000 (best=0.050700)
+2026-12-09 16:35:23,093 - fossil.certificate - DEBUG - v3 train: 0.051319 at step 8500 (best=0.050700)
+2026-12-09 16:38:04,291 - fossil.certificate - DEBUG - v3 train: 0.052471 at step 9000 (best=0.050700)
+2026-12-09 16:40:45,110 - fossil.certificate - DEBUG - v3 train: 0.051367 at step 9500 (best=0.050700)
+2026-12-09 16:43:35,438 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 16:43:35,945 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 16:43:35,946 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 16:43:35,946 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 16:43:35,958 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 16:43:35,958 - fossil.scenapp - INFO - V3 best loss: 0.0507003292
+2026-12-09 16:43:35,958 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 16:43:35,959 - fossil.scenapp - DEBUG - Param delta (rel): 7.005847e+00 / 6.620129e-02
+2026-12-09 16:43:35,969 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 16:43:35,969 - fossil.scenapp - INFO - Iteration: 167
+2026-12-09 16:43:35,969 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 16:43:36,070 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 16:43:36,071 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 16:43:36,582 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 16:43:43,970 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 16:43:43,970 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 16:43:43,970 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 16:43:43,970 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 16:43:44,304 - fossil.certificate - DEBUG - v3 train: 0.051315 at step 0 (best=0.051315)
+2026-12-09 16:46:25,331 - fossil.certificate - DEBUG - v3 train: 0.051036 at step 500 (best=0.050778)
+2026-12-09 16:49:06,649 - fossil.certificate - DEBUG - v3 train: 0.051629 at step 1000 (best=0.050778)
+2026-12-09 16:51:48,800 - fossil.certificate - DEBUG - v3 train: 0.052447 at step 1500 (best=0.050778)
+2026-12-09 16:54:33,956 - fossil.certificate - DEBUG - v3 train: 0.051183 at step 2000 (best=0.050778)
+2026-12-09 16:57:17,818 - fossil.certificate - DEBUG - v3 train: 0.052683 at step 2500 (best=0.050778)
+2026-12-09 17:00:02,468 - fossil.certificate - DEBUG - v3 train: 0.051075 at step 3000 (best=0.050778)
+2026-12-09 17:03:48,106 - fossil.certificate - DEBUG - v3 train: 0.051118 at step 3500 (best=0.050778)
+2026-12-09 17:07:07,924 - fossil.certificate - DEBUG - v3 train: 0.051650 at step 4000 (best=0.050778)
+2026-12-09 17:10:12,657 - fossil.certificate - DEBUG - v3 train: 0.051258 at step 4500 (best=0.050778)
+2026-12-09 17:13:15,808 - fossil.certificate - DEBUG - v3 train: 0.051605 at step 5000 (best=0.050778)
+2026-12-09 17:16:09,405 - fossil.certificate - DEBUG - v3 train: 0.052787 at step 5500 (best=0.050778)
+2026-12-09 17:18:59,494 - fossil.certificate - DEBUG - v3 train: 0.051726 at step 6000 (best=0.050778)
+2026-12-09 17:21:50,551 - fossil.certificate - DEBUG - v3 train: 0.051122 at step 6500 (best=0.050778)
+2026-12-09 17:24:41,639 - fossil.certificate - DEBUG - v3 train: 0.051576 at step 7000 (best=0.050767)
+2026-12-09 17:27:33,917 - fossil.certificate - DEBUG - v3 train: 0.052476 at step 7500 (best=0.050767)
+2026-12-09 17:30:29,815 - fossil.certificate - DEBUG - v3 train: 0.051100 at step 8000 (best=0.050767)
+2026-12-09 17:33:20,594 - fossil.certificate - DEBUG - v3 train: 0.051079 at step 8500 (best=0.050767)
+2026-12-09 17:36:23,897 - fossil.certificate - DEBUG - v3 train: 0.050779 at step 9000 (best=0.050767)
+2026-12-09 17:39:45,665 - fossil.certificate - DEBUG - v3 train: 0.052608 at step 9500 (best=0.050767)
+2026-12-09 17:43:01,246 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 17:43:01,790 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 17:43:01,790 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 17:43:01,790 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 17:43:01,803 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 17:43:01,804 - fossil.scenapp - INFO - V3 best loss: 0.0507669486
+2026-12-09 17:43:01,804 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 17:43:01,804 - fossil.scenapp - DEBUG - Param delta (rel): 8.917027e+00 / 6.725466e-02
+2026-12-09 17:43:01,815 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 17:43:01,815 - fossil.scenapp - INFO - Iteration: 168
+2026-12-09 17:43:01,815 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 17:43:01,924 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 17:43:01,925 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 17:43:02,455 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 17:43:18,308 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 17:43:18,308 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 17:43:18,308 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 17:43:18,308 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 17:43:18,697 - fossil.certificate - DEBUG - v3 train: 0.050991 at step 0 (best=0.050991)
+2026-12-09 17:46:26,578 - fossil.certificate - DEBUG - v3 train: 0.051285 at step 500 (best=0.050838)
+2026-12-09 17:49:20,694 - fossil.certificate - DEBUG - v3 train: 0.051614 at step 1000 (best=0.050838)
+2026-12-09 17:52:09,578 - fossil.certificate - DEBUG - v3 train: 0.053587 at step 1500 (best=0.050838)
+2026-12-09 17:55:07,393 - fossil.certificate - DEBUG - v3 train: 0.051527 at step 2000 (best=0.050829)
+2026-12-09 17:57:54,074 - fossil.certificate - DEBUG - v3 train: 0.051205 at step 2500 (best=0.050753)
+2026-12-09 18:00:41,014 - fossil.certificate - DEBUG - v3 train: 0.051543 at step 3000 (best=0.050753)
+2026-12-09 18:03:26,870 - fossil.certificate - DEBUG - v3 train: 0.051337 at step 3500 (best=0.050753)
+2026-12-09 18:06:13,791 - fossil.certificate - DEBUG - v3 train: 0.051474 at step 4000 (best=0.050730)
+2026-12-09 18:08:59,705 - fossil.certificate - DEBUG - v3 train: 0.051192 at step 4500 (best=0.050730)
+2026-12-09 18:11:51,736 - fossil.certificate - DEBUG - v3 train: 0.051368 at step 5000 (best=0.050730)
+2026-12-09 18:14:42,875 - fossil.certificate - DEBUG - v3 train: 0.052465 at step 5500 (best=0.050713)
+2026-12-09 18:17:39,909 - fossil.certificate - DEBUG - v3 train: 0.051211 at step 6000 (best=0.050713)
+2026-12-09 18:20:39,871 - fossil.certificate - DEBUG - v3 train: 0.051678 at step 6500 (best=0.050713)
+2026-12-09 18:23:38,597 - fossil.certificate - DEBUG - v3 train: 0.052163 at step 7000 (best=0.050713)
+2026-12-09 18:26:33,791 - fossil.certificate - DEBUG - v3 train: 0.051431 at step 7500 (best=0.050713)
+2026-12-09 18:29:26,561 - fossil.certificate - DEBUG - v3 train: 0.051047 at step 8000 (best=0.050713)
+2026-12-09 18:32:18,882 - fossil.certificate - DEBUG - v3 train: 0.052733 at step 8500 (best=0.050713)
+2026-12-09 18:35:22,865 - fossil.certificate - DEBUG - v3 train: 0.052643 at step 9000 (best=0.050713)
+2026-12-09 18:38:29,300 - fossil.certificate - DEBUG - v3 train: 0.051418 at step 9500 (best=0.050713)
+2026-12-09 18:41:32,404 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 18:41:32,959 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 18:41:32,959 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 18:41:32,959 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 18:41:32,972 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 18:41:32,972 - fossil.scenapp - INFO - V3 best loss: 0.0507129990
+2026-12-09 18:41:32,972 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 18:41:32,973 - fossil.scenapp - DEBUG - Param delta (rel): 9.095214e+00 / 6.423815e-02
+2026-12-09 18:41:32,983 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 18:41:32,983 - fossil.scenapp - INFO - Iteration: 169
+2026-12-09 18:41:32,983 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 18:41:33,085 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 18:41:33,086 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 18:41:33,632 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 18:41:44,035 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 18:41:44,035 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 18:41:44,035 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 18:41:44,035 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 18:41:44,393 - fossil.certificate - DEBUG - v3 train: 0.052053 at step 0 (best=0.052053)
+2026-12-09 18:44:35,423 - fossil.certificate - DEBUG - v3 train: 0.052073 at step 500 (best=0.050810)
+2026-12-09 18:47:32,628 - fossil.certificate - DEBUG - v3 train: 0.050897 at step 1000 (best=0.050781)
+2026-12-09 18:51:18,813 - fossil.certificate - DEBUG - v3 train: 0.051962 at step 1500 (best=0.050781)
+2026-12-09 18:54:27,158 - fossil.certificate - DEBUG - v3 train: 0.051774 at step 2000 (best=0.050781)
+2026-12-09 18:57:55,754 - fossil.certificate - DEBUG - v3 train: 0.051814 at step 2500 (best=0.050781)
+2026-12-09 19:01:43,534 - fossil.certificate - DEBUG - v3 train: 0.051228 at step 3000 (best=0.050781)
+2026-12-09 19:05:25,266 - fossil.certificate - DEBUG - v3 train: 0.051612 at step 3500 (best=0.050781)
+2026-12-09 19:09:11,453 - fossil.certificate - DEBUG - v3 train: 0.051607 at step 4000 (best=0.050781)
+2026-12-09 19:12:59,241 - fossil.certificate - DEBUG - v3 train: 0.054262 at step 4500 (best=0.050781)
+2026-12-09 19:16:43,041 - fossil.certificate - DEBUG - v3 train: 0.052296 at step 5000 (best=0.050781)
+2026-12-09 19:19:58,404 - fossil.certificate - DEBUG - v3 train: 0.051299 at step 5500 (best=0.050781)
+2026-12-09 19:23:04,784 - fossil.certificate - DEBUG - v3 train: 0.051704 at step 6000 (best=0.050781)
+2026-12-09 19:26:15,093 - fossil.certificate - DEBUG - v3 train: 0.054737 at step 6500 (best=0.050781)
+2026-12-09 19:29:21,103 - fossil.certificate - DEBUG - v3 train: 0.050964 at step 7000 (best=0.050781)
+2026-12-09 19:32:29,821 - fossil.certificate - DEBUG - v3 train: 0.057044 at step 7500 (best=0.050781)
+2026-12-09 19:35:28,420 - fossil.certificate - DEBUG - v3 train: 0.052916 at step 8000 (best=0.050781)
+2026-12-09 19:38:33,947 - fossil.certificate - DEBUG - v3 train: 0.052909 at step 8500 (best=0.050781)
+2026-12-09 19:42:03,473 - fossil.certificate - DEBUG - v3 train: 0.051763 at step 9000 (best=0.050781)
+2026-12-09 19:44:56,583 - fossil.certificate - DEBUG - v3 train: 0.069412 at step 9500 (best=0.050781)
+2026-12-09 19:48:12,596 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 19:48:12,972 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 19:48:12,972 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 19:48:12,972 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 19:48:12,984 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 19:48:12,984 - fossil.scenapp - INFO - V3 best loss: 0.0507810190
+2026-12-09 19:48:12,984 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 19:48:12,985 - fossil.scenapp - DEBUG - Param delta (rel): 6.794671e+00 / 6.596774e-02
+2026-12-09 19:48:12,996 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 19:48:12,996 - fossil.scenapp - INFO - Iteration: 170
+2026-12-09 19:48:12,996 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 19:48:13,105 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-09 19:48:13,105 - fossil.certificate - INFO - Direct control margins: V1=0.05, V3=0.05, V1 req_diff_scale=1.0
+2026-12-09 19:48:13,627 - fossil.certificate - INFO - State sol at iteration 1
+2026-12-09 19:48:24,031 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 19:48:24,031 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 19:48:24,031 - fossil.certificate - DEBUG -  - state_acc: 100.000%
+2026-12-09 19:48:24,031 - fossil.certificate - INFO - No supports, max loss is zero
+2026-12-09 19:48:24,383 - fossil.certificate - DEBUG - v3 train: 0.066608 at step 0 (best=0.066608)
+2026-12-09 19:51:42,304 - fossil.certificate - DEBUG - v3 train: 0.051040 at step 500 (best=0.050908)
+2026-12-09 19:55:21,492 - fossil.certificate - DEBUG - v3 train: 0.052685 at step 1000 (best=0.050773)
+2026-12-09 19:59:08,595 - fossil.certificate - DEBUG - v3 train: 0.051061 at step 1500 (best=0.050773)
+2026-12-09 20:02:36,024 - fossil.certificate - DEBUG - v3 train: 0.051151 at step 2000 (best=0.050749)
+2026-12-09 20:05:33,583 - fossil.certificate - DEBUG - v3 train: 0.051171 at step 2500 (best=0.050749)
+2026-12-09 20:08:26,966 - fossil.certificate - DEBUG - v3 train: 0.050953 at step 3000 (best=0.050725)
+2026-12-09 20:11:21,957 - fossil.certificate - DEBUG - v3 train: 0.056115 at step 3500 (best=0.050725)
+2026-12-09 20:14:16,177 - fossil.certificate - DEBUG - v3 train: 0.050840 at step 4000 (best=0.050725)
+2026-12-09 20:17:11,450 - fossil.certificate - DEBUG - v3 train: 0.050723 at step 4500 (best=0.050723)
+2026-12-09 20:20:28,333 - fossil.certificate - DEBUG - v3 train: 0.050905 at step 5000 (best=0.050723)
+2026-12-09 20:24:09,451 - fossil.certificate - DEBUG - v3 train: 0.052044 at step 5500 (best=0.050723)
+2026-12-09 20:27:39,262 - fossil.certificate - DEBUG - v3 train: 0.051673 at step 6000 (best=0.050723)
+2026-12-09 20:31:13,087 - fossil.certificate - DEBUG - v3 train: 0.051491 at step 6500 (best=0.050678)
+2026-12-09 20:34:56,094 - fossil.certificate - DEBUG - v3 train: 0.052128 at step 7000 (best=0.050678)
+2026-12-09 20:38:36,862 - fossil.certificate - DEBUG - v3 train: 0.051383 at step 7500 (best=0.050678)
+2026-12-09 20:42:22,757 - fossil.certificate - DEBUG - v3 train: 0.051042 at step 8000 (best=0.050678)
+2026-12-09 20:46:04,845 - fossil.certificate - DEBUG - v3 train: 0.051621 at step 8500 (best=0.050678)
+2026-12-09 20:49:06,488 - fossil.certificate - DEBUG - v3 train: 0.052315 at step 9000 (best=0.050678)
+2026-12-09 20:52:08,695 - fossil.certificate - DEBUG - v3 train: 0.051322 at step 9500 (best=0.050678)
+2026-12-09 20:55:47,305 - fossil.certificate - INFO - Track loss: 18.0760231018
+2026-12-09 20:55:47,904 - fossil.certificate - INFO - Loss is 0.0482433327
+2026-12-09 20:55:47,904 - fossil.certificate - DEBUG - 1 - loss: 0.04824
+2026-12-09 20:55:47,904 - fossil.certificate - DEBUG -  - traj_acc: 100.000%
+2026-12-09 20:55:47,927 - fossil.scenapp - INFO - V1 best loss below margin
+2026-12-09 20:55:47,928 - fossil.scenapp - INFO - V3 best loss: 0.0506780446
+2026-12-09 20:55:47,928 - fossil.scenapp - INFO - Previous V1 best: 0.0482433327
+2026-12-09 20:55:47,929 - fossil.scenapp - DEBUG - Param delta (rel): 9.081697e+00 / 6.492223e-02
+2026-12-09 20:55:47,940 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (35 supps)
+2026-12-09 20:55:47,940 - fossil.scenapp - INFO - Iteration: 171
+2026-12-09 20:55:47,940 - fossil.scenapp - INFO - Current loss: 0.0482433327
+2026-12-09 20:55:48,314 - fossil.scenapp - WARNING - Out of time (SCENAPP_MAX_TIME_S=216000)
+2026-12-09 20:55:48,411 - fossil.scenapp - INFO - Checkpoint saved [time]: checkpoints/invpend10_latest.pt (iter 171)
+2026-12-09 20:55:48,412 - fossil.scenapp - INFO - Verifier times: total=0s,min=9223372036854775808s,max=0s,avg=0s, N=0
+2026-12-09 20:55:51,547 - fossil.scenapp - INFO - a_post_verify generate_trajs: 3.086s (100 trajs)
+/rds/general/user/lbrickar/home/code/fossil_scenario/experiments/inv_pendulum.py:172: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  x = torch.tensor(x,dtype=torch.float32)

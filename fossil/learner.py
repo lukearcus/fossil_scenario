@@ -5,6 +5,7 @@
 # LICENSE file in the root directory of this source tree.
 from typing import Callable, Literal
 import warnings
+import math
 
 import numpy as np
 import torch
@@ -954,3 +955,60 @@ def get_learner(time_domain: Literal, ctrl: Literal) -> LearnerNN:
         return LearnerDT
     else:
         raise ValueError("Learner not implemented")
+
+
+class PDController(nn.Module):
+    """State-dependent PD feedback controller (gain-scheduled; dynamics-free at deploy).
+
+        u(x) = clip( -( softplus(a(x)) * x[0] + softplus(b(x)) * x[1] ), u_min, u_max )
+
+    where [a(x), b(x)] is a small MLP of the state. Positive (softplus) gains keep the
+    law passive, structurally excluding winding / anti-damping policies.
+
+    Warm start is pure PD (kp0, kd0): the head is zero-weighted, so softplus(head bias)
+    equals (kp0, kd0) exactly at init; training then bends the gains via the head weights.
+
+    Interface mirrors learner.Controller so it can be dropped in as learners[1]:
+    forward(x) -> u using LearnerNN's leading-dim conventions ((N,) for (N,n_vars),
+    (N,1) for (N,1,n_vars)); exposes .u_min/.u_max; nn.Module parameters/state_dict.
+    """
+
+    def __init__(self, input_size, learn_method, n_hidden, activation=(ActivationType.RELU,),
+                 config=None, bias=True, kp0=6.0, kd0=3.0):
+        super().__init__()
+        config = config if config is not None else ScenAppConfig()
+        self.input_size = int(input_size)
+        self.learn_method = learn_method  # interface parity (unused by ScenApp)
+        self.acts = tuple(activation)
+        self.verbose = config.VERBOSE
+        self.u_max = config.SYSTEM[0].u_max
+        self.u_min = config.SYSTEM[0].u_min
+        self.kp0 = float(kp0)
+        self.kd0 = float(kd0)
+        self.layers = nn.ModuleList()
+        n_prev = self.input_size
+        for n_hid in n_hidden:
+            self.layers.append(nn.Linear(n_prev, n_hid, bias=bias))
+            n_prev = n_hid
+        self.head = nn.Linear(n_prev, 2, bias=True)
+        with torch.no_grad():
+            self.head.weight.zero_()
+            inv_softplus = lambda k: math.log(math.exp(k) - 1.0)
+            self.head.bias.copy_(torch.tensor([inv_softplus(self.kp0), inv_softplus(self.kd0)]))
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        y = x
+        for idx, layer in enumerate(self.layers):
+            act = self.acts[idx] if idx < len(self.acts) else self.acts[-1]
+            y = activation(act, layer(y))
+        g = self.head(y)                       # (..., 2)
+        a = torch.nn.functional.softplus(g[..., 0])
+        b = torch.nn.functional.softplus(g[..., 1])
+        th = x[..., 0]
+        thd = x[..., 1]
+        u = -(a * th + b * thd)
+        return torch.clamp(u, self.u_min, self.u_max).unsqueeze(-1)
+
+    @staticmethod
+    def get_timer():
+        return T

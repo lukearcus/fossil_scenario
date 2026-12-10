@@ -61,6 +61,7 @@ def solve(systems, sets, n_data, activations, hidden_neurons, data):
         #CONVEX_NET=True,
         MARGIN=5e-2,
         REQ_DIFF_SCALE=1.0,
+        PD_CONTROLLER=True,
         PARALLEL=True,
         LEARN_LOOPS=10000,
         N_THREADS=4,

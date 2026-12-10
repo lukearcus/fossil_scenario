@@ -221,6 +221,8 @@ class ScenAppConfig:
     V3_MARGIN: float = None  # V3 (frozen-controller certificate) margin; defaults to MARGIN when unset
     REQ_DIFF_SCALE: float = 1.0  # multiplier on V1's required decrease (>1 trains a faster controller); V3 certifies the unscaled rate
     RESET_V3: bool = False  # on resume: re-initialise V3 (weights + optimizer state) for fixed-controller training
+    PD_CONTROLLER: bool = False  # DIRECTCONTROL: state-dependent PD feedback controller + single certificate (2 nets)
+    PD_GAP_ANCHOR: float = 1.0  # pinned V-level gap (V_I.max>=0, beta<=-G, goal<=-1.5G); 0 disables
     PARALLEL: bool = True
     N_THREADS: int = 4  # torch CPU threads; raises utilization across cores (malloc_trim handles fragmentation)
     # Min-controller (controlled-Lyapunov) settings for Direct_control / Direct_control_RWA.

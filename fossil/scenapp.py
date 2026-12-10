@@ -97,7 +97,11 @@ class SingleScenApp:
 
     def _initialise_certificate(self):
         custom_certificate = self.config.CUSTOM_CERTIFICATE
-        certificate_type = certificate.get_certificate(self.config.CERTIFICATE, custom_certificate)
+        if (getattr(self.config, "PD_CONTROLLER", False)
+                and self.config.CERTIFICATE == certificate.CertificateType.DIRECTCONTROL):
+            certificate_type = certificate.Direct_control_PD
+        else:
+            certificate_type = certificate.get_certificate(self.config.CERTIFICATE, custom_certificate)
         if self.config.CERTIFICATE == certificate.CertificateType.STABLESAFE:
             raise ValueError("StableSafe not compatible with default CEGIS")
         return certificate_type(self.domains, self.config)
@@ -151,6 +155,16 @@ class SingleScenApp:
                                )
             return (V, Q, S, R, L)
          elif self.config.CERTIFICATE == certificate.CertificateType.DIRECTCONTROL:
+            if getattr(self.config, "PD_CONTROLLER", False):
+                u = learner.PDController(
+                   self.config.N_VARS,
+                   self.certificate.learn,
+                   self.config.N_HIDDEN_NEURONS["u"],
+                   activation=self.config.ACTIVATION["u"],
+                   bias=self.certificate.bias,
+                   config=self.config,
+                               )
+                return (V, u)
             u = learner.Controller(
                self.config.N_VARS,
                self.config.CONTROL_VARS,
@@ -721,7 +735,10 @@ class SingleScenApp:
             if self.config.CERTIFY_FROZEN:
                 v3_bl = state["best_loss"]
                 v3_val = v3_bl.item() if isinstance(v3_bl, torch.Tensor) else v3_bl
-                scenapp_log.info("V3 best loss: {:.10f}".format(v3_val))
+                if getattr(self.config, "PD_CONTROLLER", False):
+                    scenapp_log.info("Certificate best loss: {:.10f}".format(v3_val))
+                else:
+                    scenapp_log.info("V3 best loss: {:.10f}".format(v3_val))
             if isinstance(old_best, (int, float)):
                 scenapp_log.info("Previous V1 best: {:.10f}".format(old_best))
             else:
@@ -1011,7 +1028,7 @@ class SingleScenApp:
         # u1/V1, the trajectory data and the compression set are untouched; only V3's
         # weights, optimizer moments and its best-loss baseline are re-initialised so
         # it learns a certificate from scratch against the stationary controller.
-        if getattr(self.config, "RESET_V3", False):
+        if getattr(self.config, "RESET_V3", False) and len(self.learner) > 2:
             # The learner registers its weights as bare Parameters ("W1","b1",...), so
             # nn.Linear.reset_parameters is not reachable; re-init manually with the
             # same scheme nn.Linear uses (kaiming_uniform a=sqrt(5) weights, uniform

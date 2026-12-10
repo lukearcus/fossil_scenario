@@ -2025,6 +2025,158 @@ class Direct_control(Certificate):
                 violated += 1
         return violated, true_violated
 
+class Direct_control_PD(Direct_control):
+    """Single-certificate direct synthesis for a state-dependent PD feedback controller.
+
+    learners = (V, pi) where pi is learner.PDController:
+        u(x) = clip(-(softplus(a(x))*x[0] + softplus(b(x))*x[1]), u_min, u_max)
+    V is trained on pi's differentiable successors (joint gradients to both nets);
+    no grid-min proxy and no tracking loss. Deployment uses pi(x) alone (dynamics-free).
+
+    Guards against the self-referential req_diff degeneracy: PD_GAP_ANCHOR G > 0 pins
+        V_I.max >= 0, beta <= -G, V_G.max <= -1.5G
+    so the demanded rate has a real magnitude and cannot collapse towards 0.
+
+    Scenario bookkeeping (support set / best tracking) mirrors Direct_control's main
+    loop; ScenApp's property freeze gate, verification, epsilon and a-posteriori are
+    reused unchanged (get_violations inherits with cert_net = nets[0] for 2 nets).
+    """
+
+    def learn(
+        self,
+        learners: tuple,
+        optimizer: Optimizer,
+        S: list,
+        Sdot: list,
+        Sind: list,
+        f_samples: list,
+        g_samples: list,
+        times: list,
+        best_loss: float,
+        best_nets: learner.LearnerNN,
+        f_torch=None,
+        discrete=False,
+        parallel=True
+    ) -> dict:
+        torch.set_num_threads(self.config.N_THREADS)
+        relu = torch.nn.ReLU()
+        learn_loops = self.config.LEARN_LOOPS
+
+        i1 = S[XD].shape[0]
+        idot1 = Sdot[XD].shape[0]
+        i2 = S[XI].shape[0]
+        idot2 = Sdot[XI].shape[0]
+        i3 = S[XG_BORDER].shape[0]
+        idot3 = len(Sdot[XG_BORDER])
+        i4 = S[XG].shape[0]
+        idot4 = len(Sdot[XG])
+        idot5 = len(Sdot[XS_BORDER])
+
+        samples = torch.cat([S[XD], S[XI], S[XG_BORDER], S[XG], S[XS_BORDER]])
+        f_samples = f_samples[XD]
+        g_samples = g_samples[XD]
+        samples_with_nexts = samples[:idot1]
+        states_only = torch.cat([
+            samples[idot1:i1],
+            samples[i1+idot2:i1+i2],
+            samples[i1+i2+idot3:i1+i2+i3],
+            samples[i1+i2+i3+idot4:i1+i2+i3+i4],
+            samples[i1+i2+i3+i4+idot5:],
+        ])
+        times = times[XD]
+
+        states_only = torch.unsqueeze(states_only, 1)
+        samples_with_nexts = torch.unsqueeze(samples_with_nexts, 1)
+        f_samples = torch.unsqueeze(f_samples[:idot1], 1)
+        n_ctrl = g_samples.shape[1]
+
+        border_mix = 1
+        margin = self.margin
+        G = float(getattr(self.config, "PD_GAP_ANCHOR", 0.0) or 0.0)
+
+        supp_samples = set()
+        best_loss_l = float(best_loss.item()) if torch.is_tensor(best_loss) else float(best_loss)
+        best_nets_l = best_nets
+        max_loss_t = torch.tensor(0.0)
+        cert_log.info("Direct control PD: margin={}, anchor_gap={}".format(margin, G))
+
+        for t in range(learn_loops):
+            for opt in optimizer:
+                opt.zero_grad()
+
+            V_states = learners[0](states_only)
+            V_states = torch.unsqueeze(V_states, 1)
+            V_I = V_states[i1-idot1:i1+i2-idot1-idot2]
+            V_SG = V_states[i1+i2-idot1-idot2:i1+i2+i3-idot1-idot2-idot3]
+            V_D = V_states[:i1-idot1]
+            V_G = V_states[i1+i2+i3-idot1-idot2-idot3:i1+i2+i3+i4-idot1-idot2-idot3-idot4]
+            V_SD = V_states[i1+i2+i3+i4-idot1-idot2-idot3-idot4:]
+            beta = border_mix*V_SG.min()+(1-border_mix)*V_G.min()
+            req_diff = ((V_I.max()-beta)/self.T)
+
+            # pi's differentiable one-step successors. Dynamics are used for TRAINING
+            # only; the deployed controller is the state-feedback law pi(x).
+            u = learners[1](samples_with_nexts)
+            nexts = (f_samples.mT + torch.bmm(g_samples.mT, u.mT)).mT
+            V_next = learners[0](nexts.squeeze(2)).unsqueeze(1).unsqueeze(1)
+            V_cur = learners[0](samples_with_nexts.squeeze(2)).unsqueeze(1).unsqueeze(1)
+
+            losses, _ = self.compute_loss(V_cur, V_next, beta, Sind, req_diff)
+            state_loss, _ = self.compute_state_loss(V_D, V_G, V_I, V_SD, beta)
+            if G > 0:
+                state_loss = (state_loss
+                              + relu(-V_I.max() + margin)
+                              + relu(beta + G + margin)
+                              + relu(V_G.max() + 1.5*G + margin))
+            if state_loss > 0:
+                losses = relu(losses) + state_loss
+            else:
+                losses = relu(losses)
+
+            max_loss = torch.max(losses, 0)
+            ind_max = max_loss[1].item()
+            max_loss_t = max_loss[0]
+
+            if len(supp_samples) == 0:
+                supp_samples.add(ind_max)
+                if discrete and max_loss_t <= margin:
+                    best_loss_l = max_loss_t.item()
+                    best_nets_l = copy.deepcopy(learners)
+                    cert_log.info("No supports, max loss is zero")
+                    break
+                if max_loss_t.item() < best_loss_l:
+                    best_loss_l = max_loss_t.item()
+                    best_nets_l = copy.deepcopy(learners)
+                max_loss_t.backward()
+                for opt in optimizer:
+                    opt.step()
+                continue
+
+            supps = list(supp_samples)
+            supp_loss = torch.max(losses[supps], 0)
+            supp_val = supp_loss[0]
+            if discrete and supp_val <= margin:
+                true_max = torch.max(losses, 0)
+                if true_max[0] <= margin:
+                    best_loss_l = true_max[0].item()
+                    best_nets_l = copy.deepcopy(learners)
+                    cert_log.info("Certificate converged at step {}".format(t))
+                    break
+                supp_samples.add(true_max[1].item())
+                supp_val = true_max[0]
+            if supp_val.item() < best_loss_l:
+                best_loss_l = supp_val.item()
+                best_nets_l = copy.deepcopy(learners)
+            supp_val.backward()
+            for opt in optimizer:
+                opt.step()
+
+        return {ScenAppStateKeys.loss: max_loss_t.detach(),
+                "best_loss": best_loss_l,
+                ScenAppStateKeys.v1_best_loss: best_loss_l,
+                "best_net": best_nets_l,
+                "new_supps": supp_samples}
+
 class Dissipativity(Certificate):
     """
     Certificies stability for CT and DT models

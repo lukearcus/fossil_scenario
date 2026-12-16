@@ -1,0 +1,697 @@
+2026-12-13 20:38:56,635 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-13 20:38:56,635 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-13 21:33:01,920 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-13 21:33:01,920 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-13 21:33:01,920 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-13 21:33:01,920 - fossil.scenapp - DEBUG - Param delta (rel): 5.901667e+01 / 1.372202e-02
+2026-12-13 21:33:01,921 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (1 supps)
+2026-12-13 21:33:01,921 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-13 21:33:01,921 - fossil.scenapp - INFO - Iteration: 1
+2026-12-13 21:33:01,921 - fossil.scenapp - INFO - Current loss: 0.2310978621
+2026-12-13 21:33:02,004 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-13 21:33:02,005 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-13 22:24:52,851 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-13 22:24:52,851 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-13 22:24:52,851 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-13 22:24:52,851 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-13 22:24:52,852 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-13 22:24:52,852 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-13 22:24:52,852 - fossil.scenapp - INFO - Iteration: 2
+2026-12-13 22:24:52,852 - fossil.scenapp - INFO - Current loss: 0.2037559897
+2026-12-13 22:24:52,935 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-13 22:24:52,936 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-13 23:14:43,611 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-13 23:14:43,611 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-13 23:14:43,611 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-13 23:14:43,611 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-13 23:14:43,612 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-13 23:14:43,612 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-13 23:14:43,612 - fossil.scenapp - INFO - Iteration: 3
+2026-12-13 23:14:43,612 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-13 23:14:43,697 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-13 23:14:43,697 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 00:05:22,978 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 00:05:22,978 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 00:05:22,978 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 00:05:22,978 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 00:05:22,979 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 00:05:22,979 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 00:05:22,979 - fossil.scenapp - INFO - Iteration: 4
+2026-12-14 00:05:22,979 - fossil.scenapp - INFO - Current loss: 0.1632436514
+2026-12-14 00:05:23,063 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 00:05:23,064 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 00:55:49,647 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 00:55:49,647 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 00:55:49,647 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 00:55:49,648 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 00:55:49,648 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 00:55:49,648 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 00:55:49,648 - fossil.scenapp - INFO - Iteration: 5
+2026-12-14 00:55:49,649 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 00:55:49,732 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 00:55:49,733 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 01:46:37,896 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 01:46:37,896 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 01:46:37,896 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 01:46:37,896 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 01:46:37,897 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 01:46:37,897 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 01:46:37,897 - fossil.scenapp - INFO - Iteration: 6
+2026-12-14 01:46:37,897 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 01:46:37,982 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 01:46:37,983 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 02:36:53,786 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 02:36:53,786 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 02:36:53,786 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 02:36:53,786 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 02:36:53,787 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 02:36:53,787 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 02:36:53,787 - fossil.scenapp - INFO - Iteration: 7
+2026-12-14 02:36:53,787 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 02:36:53,871 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 02:36:53,872 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 03:27:09,258 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 03:27:09,258 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 03:27:09,258 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 03:27:09,258 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 03:27:09,259 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 03:27:09,259 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 03:27:09,259 - fossil.scenapp - INFO - Iteration: 8
+2026-12-14 03:27:09,259 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 03:27:09,344 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 03:27:09,345 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 04:18:41,384 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 04:18:41,384 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 04:18:41,384 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 04:18:41,384 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 04:18:41,385 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 04:18:41,385 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 04:18:41,385 - fossil.scenapp - INFO - Iteration: 9
+2026-12-14 04:18:41,385 - fossil.scenapp - INFO - Current loss: 0.1347655058
+2026-12-14 04:18:41,470 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 04:18:41,471 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 05:11:57,602 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 05:11:57,602 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 05:11:57,602 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 05:11:57,602 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 05:11:57,603 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 05:11:57,603 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 05:11:57,603 - fossil.scenapp - INFO - Iteration: 10
+2026-12-14 05:11:57,603 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 05:11:57,691 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 05:11:57,692 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 06:03:37,177 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 06:03:37,177 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 06:03:37,177 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 06:03:37,177 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 06:03:37,178 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 06:03:37,178 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 06:03:37,178 - fossil.scenapp - INFO - Iteration: 11
+2026-12-14 06:03:37,178 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-14 06:03:37,266 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 06:03:37,266 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 06:58:02,985 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 06:58:02,985 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 06:58:02,985 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 06:58:02,985 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 06:58:02,986 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 06:58:02,986 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 06:58:02,986 - fossil.scenapp - INFO - Iteration: 12
+2026-12-14 06:58:02,986 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 06:58:03,074 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 06:58:03,075 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 07:51:40,368 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 07:51:40,368 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 07:51:40,368 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 07:51:40,368 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 07:51:40,369 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 07:51:40,369 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 07:51:40,369 - fossil.scenapp - INFO - Iteration: 13
+2026-12-14 07:51:40,369 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 07:51:40,456 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 07:51:40,457 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 08:43:49,067 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 08:43:49,067 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 08:43:49,067 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 08:43:49,067 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 08:43:49,068 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 08:43:49,068 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 08:43:49,068 - fossil.scenapp - INFO - Iteration: 14
+2026-12-14 08:43:49,068 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-14 08:43:49,157 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 08:43:49,158 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 09:36:25,435 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 09:36:25,436 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 09:36:25,436 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 09:36:25,436 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 09:36:25,437 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 09:36:25,437 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 09:36:25,437 - fossil.scenapp - INFO - Iteration: 15
+2026-12-14 09:36:25,437 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-14 09:36:25,529 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 09:36:25,529 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 10:32:20,655 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 10:32:20,655 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 10:32:20,655 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 10:32:20,655 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 10:32:20,656 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 10:32:20,656 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 10:32:20,656 - fossil.scenapp - INFO - Iteration: 16
+2026-12-14 10:32:20,656 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 10:32:20,745 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 10:32:20,746 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 11:24:54,966 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 11:24:54,966 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 11:24:54,966 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 11:24:54,967 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 11:24:54,967 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 11:24:54,967 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 11:24:54,967 - fossil.scenapp - INFO - Iteration: 17
+2026-12-14 11:24:54,968 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 11:24:55,060 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 11:24:55,061 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 12:19:04,187 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 12:19:04,188 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 12:19:04,188 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 12:19:04,188 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 12:19:04,189 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 12:19:04,189 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 12:19:04,189 - fossil.scenapp - INFO - Iteration: 18
+2026-12-14 12:19:04,189 - fossil.scenapp - INFO - Current loss: 0.1619236916
+2026-12-14 12:19:04,279 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 12:19:04,280 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 13:11:01,557 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 13:11:01,557 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 13:11:01,557 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 13:11:01,558 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 13:11:01,558 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 13:11:01,558 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 13:11:01,558 - fossil.scenapp - INFO - Iteration: 19
+2026-12-14 13:11:01,559 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 13:11:01,656 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 13:11:01,656 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 14:03:16,845 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 14:03:16,846 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 14:03:16,846 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 14:03:16,846 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 14:03:16,847 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 14:03:16,847 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 14:03:16,847 - fossil.scenapp - INFO - Iteration: 20
+2026-12-14 14:03:16,847 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-14 14:03:16,973 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 14:03:16,974 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 14:57:25,612 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 14:57:25,612 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 14:57:25,612 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 14:57:25,612 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 14:57:25,613 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 14:57:25,613 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 14:57:25,613 - fossil.scenapp - INFO - Iteration: 21
+2026-12-14 14:57:25,613 - fossil.scenapp - INFO - Current loss: 0.1627435386
+2026-12-14 14:57:25,749 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 14:57:25,750 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 15:50:04,116 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 15:50:04,116 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 15:50:04,116 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 15:50:04,116 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 15:50:04,117 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 15:50:04,117 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 15:50:04,117 - fossil.scenapp - INFO - Iteration: 22
+2026-12-14 15:50:04,117 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 15:50:04,211 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 15:50:04,212 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 16:41:20,972 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 16:41:20,972 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 16:41:20,972 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 16:41:20,972 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 16:41:20,973 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 16:41:20,973 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 16:41:20,973 - fossil.scenapp - INFO - Iteration: 23
+2026-12-14 16:41:20,974 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 16:41:21,075 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 16:41:21,076 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 17:32:38,611 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 17:32:38,612 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 17:32:38,612 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 17:32:38,612 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 17:32:38,612 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 17:32:38,612 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 17:32:38,613 - fossil.scenapp - INFO - Iteration: 24
+2026-12-14 17:32:38,613 - fossil.scenapp - INFO - Current loss: 0.1612652689
+2026-12-14 17:32:38,703 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 17:32:38,704 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 18:23:58,811 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 18:23:58,811 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 18:23:58,811 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 18:23:58,811 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 18:23:58,812 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 18:23:58,812 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 18:23:58,812 - fossil.scenapp - INFO - Iteration: 25
+2026-12-14 18:23:58,812 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 18:23:58,903 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 18:23:58,904 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 19:15:52,115 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 19:15:52,115 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 19:15:52,115 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 19:15:52,115 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 19:15:52,116 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 19:15:52,116 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 19:15:52,116 - fossil.scenapp - INFO - Iteration: 26
+2026-12-14 19:15:52,116 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 19:15:52,216 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 19:15:52,217 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 20:09:23,163 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 20:09:23,163 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 20:09:23,163 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 20:09:23,163 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 20:09:23,164 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 20:09:23,164 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 20:09:23,164 - fossil.scenapp - INFO - Iteration: 27
+2026-12-14 20:09:23,164 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 20:09:23,288 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 20:09:23,289 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 21:03:20,165 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 21:03:20,165 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 21:03:20,166 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 21:03:20,166 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 21:03:20,167 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 21:03:20,167 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 21:03:20,167 - fossil.scenapp - INFO - Iteration: 28
+2026-12-14 21:03:20,167 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 21:03:20,277 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 21:03:20,277 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 21:56:24,696 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 21:56:24,696 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 21:56:24,696 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 21:56:24,696 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 21:56:24,697 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 21:56:24,697 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 21:56:24,697 - fossil.scenapp - INFO - Iteration: 29
+2026-12-14 21:56:24,697 - fossil.scenapp - INFO - Current loss: 0.1042529047
+2026-12-14 21:56:24,790 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 21:56:24,791 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 22:49:08,498 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 22:49:08,498 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 22:49:08,498 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 22:49:08,498 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 22:49:08,499 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 22:49:08,499 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 22:49:08,499 - fossil.scenapp - INFO - Iteration: 30
+2026-12-14 22:49:08,500 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-14 22:49:08,607 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 22:49:08,608 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-14 23:43:09,335 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-14 23:43:09,335 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-14 23:43:09,335 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-14 23:43:09,335 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-14 23:43:09,336 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-14 23:43:09,336 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-14 23:43:09,336 - fossil.scenapp - INFO - Iteration: 31
+2026-12-14 23:43:09,336 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-14 23:43:09,423 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-14 23:43:09,424 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 00:35:43,241 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 00:35:43,241 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 00:35:43,241 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 00:35:43,241 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 00:35:43,242 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 00:35:43,242 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 00:35:43,242 - fossil.scenapp - INFO - Iteration: 32
+2026-12-15 00:35:43,242 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-15 00:35:43,325 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 00:35:43,326 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 01:27:37,980 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 01:27:37,980 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 01:27:37,980 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 01:27:37,980 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 01:27:37,981 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 01:27:37,981 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 01:27:37,981 - fossil.scenapp - INFO - Iteration: 33
+2026-12-15 01:27:37,981 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 01:27:38,067 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 01:27:38,068 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 02:21:56,187 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 02:21:56,187 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 02:21:56,187 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 02:21:56,188 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 02:21:56,188 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 02:21:56,188 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 02:21:56,188 - fossil.scenapp - INFO - Iteration: 34
+2026-12-15 02:21:56,189 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 02:21:56,300 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 02:21:56,300 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 03:16:28,564 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 03:16:28,565 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 03:16:28,565 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 03:16:28,565 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 03:16:28,566 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 03:16:28,566 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 03:16:28,566 - fossil.scenapp - INFO - Iteration: 35
+2026-12-15 03:16:28,566 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-15 03:16:28,666 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 03:16:28,667 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 04:10:49,168 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 04:10:49,168 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 04:10:49,168 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 04:10:49,169 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 04:10:49,169 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 04:10:49,169 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 04:10:49,169 - fossil.scenapp - INFO - Iteration: 36
+2026-12-15 04:10:49,170 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 04:10:49,259 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 04:10:49,260 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 05:05:02,743 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 05:05:02,743 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 05:05:02,743 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 05:05:02,743 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 05:05:02,744 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 05:05:02,744 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 05:05:02,744 - fossil.scenapp - INFO - Iteration: 37
+2026-12-15 05:05:02,744 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 05:05:02,849 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 05:05:02,849 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 05:59:16,701 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 05:59:16,701 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 05:59:16,701 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 05:59:16,701 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 05:59:16,702 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 05:59:16,702 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 05:59:16,702 - fossil.scenapp - INFO - Iteration: 38
+2026-12-15 05:59:16,703 - fossil.scenapp - INFO - Current loss: 0.1096460372
+2026-12-15 05:59:16,806 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 05:59:16,807 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 06:51:33,740 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 06:51:33,740 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 06:51:33,740 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 06:51:33,740 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 06:51:33,741 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 06:51:33,741 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 06:51:33,741 - fossil.scenapp - INFO - Iteration: 39
+2026-12-15 06:51:33,741 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 06:51:33,840 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 06:51:33,840 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 07:45:03,711 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 07:45:03,711 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 07:45:03,711 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 07:45:03,711 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 07:45:03,712 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 07:45:03,712 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 07:45:03,712 - fossil.scenapp - INFO - Iteration: 40
+2026-12-15 07:45:03,712 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 07:45:03,798 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 07:45:03,799 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 08:38:38,361 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 08:38:38,361 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 08:38:38,361 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 08:38:38,361 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 08:38:38,362 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 08:38:38,362 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 08:38:38,362 - fossil.scenapp - INFO - Iteration: 41
+2026-12-15 08:38:38,362 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-15 08:38:38,468 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 08:38:38,469 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 09:33:03,811 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 09:33:03,812 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 09:33:03,812 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 09:33:03,812 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 09:33:03,813 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 09:33:03,813 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 09:33:03,813 - fossil.scenapp - INFO - Iteration: 42
+2026-12-15 09:33:03,813 - fossil.scenapp - INFO - Current loss: 0.1609000862
+2026-12-15 09:33:03,903 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 09:33:03,904 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 10:28:52,577 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 10:28:52,577 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 10:28:52,577 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 10:28:52,577 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 10:28:52,578 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 10:28:52,578 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 10:28:52,578 - fossil.scenapp - INFO - Iteration: 43
+2026-12-15 10:28:52,578 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 10:28:52,677 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 10:28:52,678 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 11:23:52,990 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 11:23:52,991 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 11:23:52,991 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 11:23:52,991 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 11:23:52,992 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 11:23:52,992 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 11:23:52,992 - fossil.scenapp - INFO - Iteration: 44
+2026-12-15 11:23:52,992 - fossil.scenapp - INFO - Current loss: 0.1063009351
+2026-12-15 11:23:53,097 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 11:23:53,098 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 12:17:19,547 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 12:17:19,547 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 12:17:19,547 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 12:17:19,548 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 12:17:19,548 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 12:17:19,548 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 12:17:19,548 - fossil.scenapp - INFO - Iteration: 45
+2026-12-15 12:17:19,549 - fossil.scenapp - INFO - Current loss: 0.1682783663
+2026-12-15 12:17:19,644 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 12:17:19,645 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 13:11:21,997 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 13:11:21,997 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 13:11:21,997 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 13:11:21,998 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 13:11:21,998 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 13:11:21,998 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 13:11:21,998 - fossil.scenapp - INFO - Iteration: 46
+2026-12-15 13:11:21,999 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 13:11:22,097 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 13:11:22,098 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 14:04:48,503 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 14:04:48,503 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 14:04:48,503 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 14:04:48,504 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 14:04:48,504 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 14:04:48,504 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 14:04:48,504 - fossil.scenapp - INFO - Iteration: 47
+2026-12-15 14:04:48,505 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 14:04:48,608 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 14:04:48,609 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 14:57:10,025 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 14:57:10,025 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 14:57:10,025 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 14:57:10,026 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 14:57:10,026 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 14:57:10,027 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 14:57:10,027 - fossil.scenapp - INFO - Iteration: 48
+2026-12-15 14:57:10,027 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 14:57:10,116 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 14:57:10,117 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 15:48:22,731 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 15:48:22,731 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 15:48:22,731 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 15:48:22,732 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 15:48:22,732 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 15:48:22,732 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 15:48:22,732 - fossil.scenapp - INFO - Iteration: 49
+2026-12-15 15:48:22,733 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-15 15:48:22,832 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 15:48:22,833 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 16:39:50,111 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 16:39:50,111 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 16:39:50,111 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 16:39:50,112 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 16:39:50,112 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 16:39:50,112 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 16:39:50,112 - fossil.scenapp - INFO - Iteration: 50
+2026-12-15 16:39:50,113 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 16:39:50,631 - fossil.scenapp - INFO - Checkpoint saved [periodic]: checkpoints/invpend10_latest.pt (iter 50)
+2026-12-15 16:39:50,631 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 16:39:50,631 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 17:31:23,037 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 17:31:23,038 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 17:31:23,038 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 17:31:23,038 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 17:31:23,038 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 17:31:23,039 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 17:31:23,039 - fossil.scenapp - INFO - Iteration: 51
+2026-12-15 17:31:23,039 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 17:31:23,123 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 17:31:23,124 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 18:22:27,030 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 18:22:27,030 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 18:22:27,030 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 18:22:27,030 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 18:22:27,031 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 18:22:27,031 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 18:22:27,031 - fossil.scenapp - INFO - Iteration: 52
+2026-12-15 18:22:27,031 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 18:22:27,121 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 18:22:27,122 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 19:13:54,144 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 19:13:54,144 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 19:13:54,144 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 19:13:54,145 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 19:13:54,145 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 19:13:54,145 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 19:13:54,145 - fossil.scenapp - INFO - Iteration: 53
+2026-12-15 19:13:54,146 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 19:13:54,232 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 19:13:54,233 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 20:06:31,169 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 20:06:31,169 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 20:06:31,169 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 20:06:31,169 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 20:06:31,170 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 20:06:31,170 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 20:06:31,170 - fossil.scenapp - INFO - Iteration: 54
+2026-12-15 20:06:31,170 - fossil.scenapp - INFO - Current loss: 0.1361271441
+2026-12-15 20:06:31,268 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 20:06:31,269 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 20:59:17,291 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 20:59:17,292 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 20:59:17,292 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 20:59:17,292 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 20:59:17,292 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 20:59:17,293 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 20:59:17,293 - fossil.scenapp - INFO - Iteration: 55
+2026-12-15 20:59:17,293 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 20:59:17,382 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 20:59:17,383 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 21:49:57,105 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 21:49:57,105 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 21:49:57,106 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 21:49:57,106 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 21:49:57,106 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 21:49:57,106 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 21:49:57,106 - fossil.scenapp - INFO - Iteration: 56
+2026-12-15 21:49:57,107 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 21:49:57,193 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 21:49:57,194 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 22:40:43,511 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 22:40:43,511 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 22:40:43,511 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 22:40:43,511 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 22:40:43,512 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 22:40:43,512 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 22:40:43,512 - fossil.scenapp - INFO - Iteration: 57
+2026-12-15 22:40:43,512 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-15 22:40:43,598 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 22:40:43,598 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-15 23:32:12,334 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-15 23:32:12,335 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-15 23:32:12,335 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-15 23:32:12,335 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-15 23:32:12,335 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-15 23:32:12,335 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-15 23:32:12,335 - fossil.scenapp - INFO - Iteration: 58
+2026-12-15 23:32:12,336 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-15 23:32:12,425 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-15 23:32:12,425 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 00:24:06,132 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 00:24:06,132 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 00:24:06,132 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 00:24:06,132 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 00:24:06,133 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 00:24:06,133 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 00:24:06,133 - fossil.scenapp - INFO - Iteration: 59
+2026-12-16 00:24:06,133 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-16 00:24:06,222 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-16 00:24:06,222 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 01:15:29,073 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 01:15:29,074 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 01:15:29,074 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 01:15:29,074 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 01:15:29,075 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 01:15:29,075 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 01:15:29,075 - fossil.scenapp - INFO - Iteration: 60
+2026-12-16 01:15:29,075 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-16 01:15:29,174 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-16 01:15:29,175 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 02:07:22,384 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 02:07:22,384 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 02:07:22,384 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 02:07:22,385 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 02:07:22,386 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 02:07:22,386 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 02:07:22,386 - fossil.scenapp - INFO - Iteration: 61
+2026-12-16 02:07:22,386 - fossil.scenapp - INFO - Current loss: 0.1000000015
+2026-12-16 02:07:22,484 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-16 02:07:22,485 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 03:00:02,718 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 03:00:02,718 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 03:00:02,718 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 03:00:02,718 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 03:00:02,719 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 03:00:02,719 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 03:00:02,719 - fossil.scenapp - INFO - Iteration: 62
+2026-12-16 03:00:02,719 - fossil.scenapp - INFO - Current loss: 0.1290179491
+2026-12-16 03:00:02,804 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-16 03:00:02,805 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 03:51:40,242 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 03:51:40,242 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 03:51:40,242 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 03:51:40,243 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 03:51:40,243 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 03:51:40,243 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 03:51:40,243 - fossil.scenapp - INFO - Iteration: 63
+2026-12-16 03:51:40,244 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-16 03:51:40,340 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-16 03:51:40,341 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 04:44:45,113 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 04:44:45,113 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 04:44:45,113 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 04:44:45,114 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 04:44:45,114 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 04:44:45,115 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 04:44:45,115 - fossil.scenapp - INFO - Iteration: 64
+2026-12-16 04:44:45,115 - fossil.scenapp - INFO - Current loss: 0.1024167761
+2026-12-16 04:44:45,214 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-16 04:44:45,215 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 05:37:51,826 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 05:37:51,826 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 05:37:51,826 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 05:37:51,826 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 05:37:51,827 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 05:37:51,827 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 05:37:51,827 - fossil.scenapp - INFO - Iteration: 65
+2026-12-16 05:37:51,827 - fossil.scenapp - INFO - Current loss: 0.1102669910
+2026-12-16 05:37:51,916 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-16 05:37:51,917 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 06:30:58,019 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 06:30:58,019 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 06:30:58,019 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 06:30:58,019 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 06:30:58,020 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 06:30:58,020 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 06:30:58,020 - fossil.scenapp - INFO - Iteration: 66
+2026-12-16 06:30:58,020 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-16 06:30:58,112 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-16 06:30:58,112 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 07:23:55,625 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 07:23:55,625 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 07:23:55,625 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 07:23:55,625 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 07:23:55,626 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 07:23:55,626 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 07:23:55,626 - fossil.scenapp - INFO - Iteration: 67
+2026-12-16 07:23:55,626 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-16 07:23:55,717 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-16 07:23:55,718 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 08:18:09,845 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 08:18:09,845 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 08:18:09,845 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 08:18:09,845 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 08:18:09,846 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 08:18:09,846 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 08:18:09,846 - fossil.scenapp - INFO - Iteration: 68
+2026-12-16 08:18:09,846 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-16 08:18:09,945 - fossil.scenapp - DEBUG - [1m Learner [0m
+2026-12-16 08:18:09,945 - fossil.certificate - INFO - Direct control PD: margin=0.05, anchor_gap=1.0
+2026-12-16 09:10:59,831 - fossil.scenapp - INFO - V1 best loss: 0.0999999940
+2026-12-16 09:10:59,831 - fossil.scenapp - INFO - Certificate best loss: 0.0999999940
+2026-12-16 09:10:59,831 - fossil.scenapp - INFO - Previous V1 best: 0.0999999940
+2026-12-16 09:10:59,832 - fossil.scenapp - DEBUG - Param delta (rel): 0.000000e+00 / 6.122529e-02
+2026-12-16 09:10:59,832 - fossil.scenapp - INFO - Support-traj accuracy: 100.00000% (2 supps)
+2026-12-16 09:10:59,832 - fossil.scenapp - INFO - Convergence reached, but failed to find valid certificate, discarding samples
+2026-12-16 09:10:59,833 - fossil.scenapp - INFO - Iteration: 69
+2026-12-16 09:10:59,833 - fossil.scenapp - INFO - Current loss: 0.0999999940
+2026-12-16 09:10:59,933 - fossil.scenapp - WARNING - Out of time (SCENAPP_MAX_TIME_S=216000)
+2026-12-16 09:10:59,996 - fossil.scenapp - INFO - Checkpoint saved [time]: checkpoints/invpend10_latest.pt (iter 69)
+2026-12-16 09:10:59,996 - fossil.scenapp - INFO - Verifier times: total=0s,min=9223372036854775808s,max=0s,avg=0s, N=0
+2026-12-16 09:11:03,836 - fossil.scenapp - INFO - a_post_verify generate_trajs: 3.783s (100 trajs)
+/rds/general/user/lbrickar/home/code/fossil_scenario/experiments/inv_pendulum.py:173: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  x = torch.tensor(x,dtype=torch.float32)

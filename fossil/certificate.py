@@ -2124,10 +2124,13 @@ class Direct_control_PD(Direct_control):
             losses, _ = self.compute_loss(V_cur, V_next, beta, Sind, req_diff)
             state_loss, _ = self.compute_state_loss(V_D, V_G, V_I, V_SD, beta)
             if G > 0:
+                # Anchors must vanish exactly at their target (floor 0), else they add a
+                # permanent >= margin floor that makes the certificate infeasible and the
+                # update gate unreachable. The gap anchor subsumes beta <= -G because the
+                # existing init condition already pins V_I.max <= 0.
                 state_loss = (state_loss
-                              + relu(-V_I.max() + margin)
-                              + relu(beta + G + margin)
-                              + relu(V_G.max() + 1.5*G + margin))
+                              + relu(G - (V_I.max() - beta))   # gap = V_I.max - beta >= G
+                              + relu(V_G.max() + 1.5*G))       # goal values <= -1.5 G
             if state_loss > 0:
                 losses = relu(losses) + state_loss
             else:
